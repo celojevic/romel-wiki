@@ -476,6 +476,9 @@ const pages = {
   rules: { name: 'EXP & refining', show() {
     page.innerHTML = `<h1>EXP &amp; refining</h1><h2>Refining</h2><p>A weapon's refine adds a share of its own ATK and MATK, stages included: ${(D.refine.find(r => r.PowerPercent)?.PowerPercent || []).map((p, i) => `+${i + 1}: <b>${p}%</b>`).join(', ')}. Every refine on anything else worn adds DEF +${D.refine.find(r => r.DefPerRefine)?.DefPerRefine}.</p><div class="scroll"><table><thead><tr><th>Gear</th><th>Material</th><th class="n">Fee</th>${Array.from({ length: 10 }, (_, i) => `<th class="n">+${i + 1}</th>`).join('')}</tr></thead><tbody>${D.refine.map(r => `<tr><td>${words(r.Id)}</td><td>${r.Material ? itemLink(r.Material) : ''}</td><td class="n">${num(r.Fee)}</td>${r.Rates.map(x => `<td class="n">${x}%</td>`).join('')}</tr>`).join('')}</tbody></table></div>
       <h2>EXP to the next level</h2><div class="cols">${D.exp.map(e => box(words(e.Id), `<div style="max-height:420px;overflow:auto"><table><tbody>${e.Exp.map((x, i) => `<tr><td class="n">${i + 1}</td><td class="n">${num(x)}</td></tr>`).join('')}</tbody></table></div>`)).join('')}</div>`; } },
+
+  ...D.releases && { news: { name: "What's new", show() {
+    page.innerHTML = `<h1>What's new</h1>${D.releases.map(r => `<h2>Version ${esc(r.Version)} <small>${esc(r.Date)}</small></h2><ul>${r.Changes.split('\n').map(c => `<li>${esc(c)}</li>`).join('')}</ul>`).join('')}`; } } },
 };
 
 const shard = id => id.endsWith('_shard') && Card[id.slice(0, -6)] ? { Id: id, DisplayName: Card[id.slice(0, -6)].DisplayName + ' Shard', Kind: 'CardShard' } : null;
