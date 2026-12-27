@@ -39,7 +39,9 @@ const rewardOf = {}, wantedBy = {};
 for (const q of D.quests) { for (const i of q.Items || []) (rewardOf[i.Item] ??= []).push(q); if (q.TargetId) (wantedBy[q.TargetId] ??= []).push(q); }
 const petOfMonster = by(D.pets, 'Monster');
 const upgradeFrom = group(D.items, i => i.UpgradesInto);
-const firstJobs = D.jobs.filter(j => j.Tier === 1), secondJobs = group(D.jobs, j => j.Tier === 2 ? j.FirstJob ?? j.Parent : null);
+// First jobs in the order they came out, then those still to come. Add each one here when it opens.
+const released = ['Merchant', 'Mage'], releasedAs = j => released.includes(j.Job) ? released.indexOf(j.Job) : released.length;
+const firstJobs = D.jobs.filter(j => j.Tier === 1).sort((a, b) => releasedAs(a) - releasedAs(b)), secondJobs = group(D.jobs, j => j.Tier === 2 ? j.FirstJob ?? j.Parent : null);
 
 function url(k, id) { return `#/${k}/${encodeURIComponent(id)}`; }
 function itemUrl(id) { return url('items', id); }
