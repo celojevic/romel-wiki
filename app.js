@@ -381,8 +381,8 @@ const pages = {
   } },
 
   classes: { name: 'Classes', show() {
-    const one = j => j.ComingSoon ? `<div class="card soon">${sprite('jobs/' + j.Job, 56)}<span><b>${esc(j.Name)}</b> <span class="tag">coming soon</span></span></div>` : `<a class="card" href="${url('classes', j.Job)}">${sprite('jobs/' + j.Job, 56)}<span><b>${esc(j.Name)}</b><small>${(buildsOfJob[j.Job] || []).map(b => esc(b.Name)).join(', ')}</small></span></a>`;
-    page.innerHTML = `<h1>Classes</h1><div class="cards">${one(Job.Novice)}</div><div class="cols" style="margin-top:20px">${firstJobs.map(j => `<section class="panel"><div class="list">${one(j)}${(secondJobs[j.Job] || []).map(k => `<div style="margin-left:26px">${one(k)}</div>`).join('')}</div></section>`).join('')}</div>`;
+    const one = j => j.ComingSoon ? `<div class="card soon">${sprite('jobs/' + j.Job, 56)}<span><b>${esc(j.Name)}</b> <span class="tag">coming soon</span></span></div>` : `<a class="card" href="${url('classes', j.Job)}">${sprite('jobs/' + j.Job, 56)}<span><b>${esc(j.Name)}</b>${j.Tier ? `<small>${(buildsOfJob[j.Job] || []).map(b => esc(b.Name)).join(', ')}</small>` : ''}</span></a>`;
+    page.innerHTML = `<h1>Classes</h1><div class="cards">${one(Job.Novice)}</div><div class="cols" style="margin-top:20px">${firstJobs.map(j => `<section class="panel"><div class="list">${one(j)}${(secondJobs[j.Job] || []).filter(k => canPlay(k.Job)).map(k => `<div style="margin-left:26px">${one(k)}</div>`).join('')}</div></section>`).join('')}</div>`;
   }, one(id) {
     const j = Job[id]; if (!j || !canPlay(id)) return missing();
     const line = [j, Job[j.FirstJob], id === 'Novice' ? null : Job.Novice].filter(Boolean), next = (secondJobs[id] || []).filter(k => canPlay(k.Job));
