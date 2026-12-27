@@ -1,6 +1,6 @@
 # Romel Wiki
 
-Everything in the game at a glance: classes and skill trees, skills, monsters, items, maps, quests, cards, crafting, pets, EXP and refining.
+Everything in the game at a glance: classes and skill trees, skills, monsters, items, maps, quests, cards, crafting, pets, mounts, EXP and refining.
 
 - **Open it:** **ROMEL/Open Wiki** in Unity (updates it first if the game data changed), or `index.html` as a bookmark. It needs no server.
 - **Update it:** **ROMEL/Export Wiki** in Unity, or just Open Wiki. That writes `data.js` (the game's `GameData` files) and `img/` (icons, idle animations, maps). Don't edit those two by hand.
