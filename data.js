@@ -432,6 +432,24 @@ window.ROMEL = {
     "Bonus": { "MaxHp": 30 }
   },
   {
+    "Id": "mounts_1",
+    "Name": "No More Blisters",
+    "Description": "Get a mount.",
+    "Group": "Collection",
+    "Count": "Mounts",
+    "Goal": 1
+  },
+  {
+    "Id": "mounts_all",
+    "Name": "Crowded Stable",
+    "Description": "Own all 12 mounts.",
+    "Title": "the Rider",
+    "Group": "Collection",
+    "Count": "Mounts",
+    "Goal": 12,
+    "Bonus": { "MaxSp": 10 }
+  },
+  {
     "Id": "pets_loyal",
     "Name": "Inseparable",
     "Description": "Make a pet Loyal.",
@@ -751,6 +769,20 @@ window.ROMEL = {
     "Class": "Merchant"
   }
 ],
+"boss_things": [
+  {
+    "Id": "warchief_banner",
+    "DisplayName": "Warchief's Banner",
+    "Level": 51,
+    "MaxHp": 1000,
+    "Atk": 1,
+    "Hit": 1,
+    "Flee": 1,
+    "Luk": 0,
+    "MoveSpeed": 0,
+    "Sprites": "WarchiefBanner"
+  }
+],
 "builds": [
   {
     "Id": "Novice",
@@ -802,8 +834,8 @@ window.ROMEL = {
       { "Skill": "FrostDiver", "Level": 10 },
       { "Skill": "SoulStrike", "Level": 10 },
       { "Skill": "ColdBolt", "Level": 10 },
-      { "Skill": "IncreaseSpiritualRecovery", "Level": 7 },
-      { "Skill": "FireBolt", "Level": 5 }
+      { "Skill": "IncreaseSpiritualRecovery", "Level": 10 },
+      { "Skill": "LightningBolt", "Level": 12 }
     ]
   },
   {
@@ -820,12 +852,12 @@ window.ROMEL = {
       { "Skill": "SoulStrike", "Level": 5 },
       { "Skill": "RingOfFire", "Level": 5 },
       { "Skill": "FireBolt", "Level": 10 },
-      { "Skill": "LightningBolt", "Level": 5 },
       { "Skill": "SoulStrike", "Level": 10 },
       { "Skill": "IncreaseSpiritualRecovery", "Level": 5 },
       { "Skill": "RingOfFire", "Level": 10 },
+      { "Skill": "FireBolt", "Level": 15 },
       { "Skill": "IncreaseSpiritualRecovery", "Level": 10 },
-      { "Skill": "ColdBolt", "Level": 7 }
+      { "Skill": "ThickSkull", "Level": 7 }
     ]
   },
   {
@@ -1067,7 +1099,9 @@ window.ROMEL = {
       { "Skill": "LordOfVermilion", "Level": 10 },
       { "Skill": "JupitelThunder", "Level": 10 },
       { "Skill": "SoulDrain", "Level": 10 },
-      { "Skill": "WizardEnergyCoat", "Level": 5 }
+      { "Skill": "WeakSpot", "Level": 9 },
+      { "Skill": "WizardEnergyCoat", "Level": 5 },
+      { "Skill": "WizardEnergyCoat", "Level": 10 }
     ]
   },
   {
@@ -1088,8 +1122,9 @@ window.ROMEL = {
       { "Skill": "FireBall", "Level": 10 },
       { "Skill": "SoulDrain", "Level": 10 },
       { "Skill": "Sightrasher", "Level": 10 },
+      { "Skill": "WeakSpot", "Level": 9 },
       { "Skill": "WizardEnergyCoat", "Level": 5 },
-      { "Skill": "JupitelThunder", "Level": 5 }
+      { "Skill": "WizardEnergyCoat", "Level": 10 }
     ]
   },
   {
@@ -1113,7 +1148,9 @@ window.ROMEL = {
       { "Skill": "Hammerfall", "Level": 5 },
       { "Skill": "WeaponryResearch", "Level": 10 },
       { "Skill": "WeaponPerfection", "Level": 5 },
-      { "Skill": "SkinTempering", "Level": 4 }
+      { "Skill": "SkinTempering", "Level": 4 },
+      { "Skill": "WeaponPerfection", "Level": 10 },
+      { "Skill": "SkinTempering", "Level": 6 }
     ]
   },
   {
@@ -1138,7 +1175,9 @@ window.ROMEL = {
       { "Skill": "WeaponryResearch", "Level": 10 },
       { "Skill": "AdrenalineRush", "Level": 10 },
       { "Skill": "WeaponPerfection", "Level": 10 },
-      { "Skill": "SkinTempering", "Level": 5 }
+      { "Skill": "SkinTempering", "Level": 5 },
+      { "Skill": "SkinTempering", "Level": 10 },
+      { "Skill": "OverPrice", "Level": 10 }
     ]
   },
   {
@@ -1160,7 +1199,10 @@ window.ROMEL = {
       { "Skill": "Hammerfall", "Level": 5 },
       { "Skill": "WeaponPerfection", "Level": 10 },
       { "Skill": "SkinTempering", "Level": 10 },
-      { "Skill": "ChangeCart", "Level": 3 }
+      { "Skill": "ChangeCart", "Level": 3 },
+      { "Skill": "CartRevolution", "Level": 3 },
+      { "Skill": "ChangeCart", "Level": 5 },
+      { "Skill": "OverPrice", "Level": 10 }
     ]
   },
   {
@@ -1318,6 +1360,7 @@ window.ROMEL = {
       { "Skill": "WindField", "Level": 5 },
       { "Skill": "Earthquake", "Level": 10 },
       { "Skill": "FreeCast", "Level": 5 },
+      { "Skill": "MarkedCards", "Level": 9 },
       { "Skill": "SageEnergyCoat", "Level": 10 }
     ]
   },
@@ -1335,11 +1378,12 @@ window.ROMEL = {
     "Skills": [
       { "Skill": "FreeCast", "Level": 1 },
       { "Skill": "AutoSpell", "Level": 10 },
+      { "Skill": "MarkedCards", "Level": 10 },
       { "Skill": "UpgradeBook", "Level": 10 },
       { "Skill": "FireField", "Level": 10 },
       { "Skill": "Earthquake", "Level": 10 },
       { "Skill": "FreeCast", "Level": 5 },
-      { "Skill": "SageEnergyCoat", "Level": 7 }
+      { "Skill": "SageEnergyCoat", "Level": 4 }
     ]
   },
   {
@@ -1409,7 +1453,10 @@ window.ROMEL = {
       { "Skill": "LearningPotion", "Level": 7 },
       { "Skill": "SphereMine", "Level": 5 },
       { "Skill": "SphereParasitism", "Level": 5 },
-      { "Skill": "OverPrice", "Level": 5 }
+      { "Skill": "OverPrice", "Level": 5 },
+      { "Skill": "LearningPotion", "Level": 10 },
+      { "Skill": "OverPrice", "Level": 10 },
+      { "Skill": "BuyingLow", "Level": 5 }
     ]
   },
   {
@@ -1435,7 +1482,10 @@ window.ROMEL = {
       { "Skill": "GeneModification", "Level": 5 },
       { "Skill": "LearningPotion", "Level": 7 },
       { "Skill": "AcidTerror", "Level": 10 },
-      { "Skill": "OverPrice", "Level": 5 }
+      { "Skill": "OverPrice", "Level": 5 },
+      { "Skill": "LearningPotion", "Level": 10 },
+      { "Skill": "OverPrice", "Level": 10 },
+      { "Skill": "BuyingLow", "Level": 5 }
     ]
   },
   {
@@ -3538,6 +3588,21 @@ window.ROMEL = {
     "SoldBy": "tool_dealer",
     "Cures": ["Poison", "Silence", "Blind", "Curse"]
   },
+  { "Id": "seal_orc_warlord", "DisplayName": "Warlord's Seal", "Kind": "Seal", "SellPrice": 200 },
+  { "Id": "seal_elder_oak", "DisplayName": "Old Oak's Seal", "Kind": "Seal", "SellPrice": 260 },
+  { "Id": "seal_rat_king", "DisplayName": "Rat King's Seal", "Kind": "Seal", "SellPrice": 290 },
+  { "Id": "seal_centaur_king", "DisplayName": "Centaur's Seal", "Kind": "Seal", "SellPrice": 320 },
+  { "Id": "seal_frost_mother", "DisplayName": "Frost Mother's Seal", "Kind": "Seal", "SellPrice": 420 },
+  { "Id": "seal_barrow_warden", "DisplayName": "Barrow Seal", "Kind": "Seal", "SellPrice": 440 },
+  { "Id": "seal_grimtusk_warchief", "DisplayName": "Warchief's Seal", "Kind": "Seal", "SellPrice": 510 },
+  { "Id": "seal_sandworm", "DisplayName": "Sandworm's Seal", "Kind": "Seal", "SellPrice": 580 },
+  { "Id": "seal_mummy_king", "DisplayName": "Mummy's Seal", "Kind": "Seal", "SellPrice": 660 },
+  { "Id": "seal_headless_horseman", "DisplayName": "Horseman's Seal", "Kind": "Seal", "SellPrice": 720 },
+  { "Id": "seal_lich", "DisplayName": "Lich's Seal", "Kind": "Seal", "SellPrice": 790 },
+  { "Id": "seal_supreme_necromancer", "DisplayName": "Necromancer's Seal", "Kind": "Seal", "SellPrice": 870 },
+  { "Id": "seal_garm", "DisplayName": "Garm's Seal", "Kind": "Seal", "SellPrice": 920 },
+  { "Id": "seal_krampus", "DisplayName": "Krampus's Seal", "Kind": "Seal", "SellPrice": 970 },
+  { "Id": "seal_stormy_knight", "DisplayName": "Blizzard Seal", "Kind": "Seal", "SellPrice": 990 },
   {
     "Id": "fly_wing",
     "DisplayName": "Map Warp",
@@ -5245,7 +5310,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Sword",
     "WeaponLevel": 3,
-    "Atk": 105,
+    "Atk": 125,
     "CardSlots": 1,
     "RequiredLevel": 40
   },
@@ -5259,7 +5324,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "TwoHandSword",
     "WeaponLevel": 3,
-    "Atk": 145,
+    "Atk": 175,
     "CardSlots": 1,
     "RequiredLevel": 40
   },
@@ -5273,7 +5338,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Spear",
     "WeaponLevel": 3,
-    "Atk": 110,
+    "Atk": 130,
     "CardSlots": 1,
     "RequiredLevel": 40
   },
@@ -5287,7 +5352,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "TwoHandSpear",
     "WeaponLevel": 3,
-    "Atk": 150,
+    "Atk": 180,
     "CardSlots": 1,
     "RequiredLevel": 40
   },
@@ -5301,8 +5366,8 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Rod",
     "WeaponLevel": 3,
-    "Atk": 45,
-    "Matk": 95,
+    "Atk": 55,
+    "Matk": 115,
     "CardSlots": 1,
     "RequiredLevel": 40,
     "EquipBonus": { "Int": 3 }
@@ -5317,8 +5382,8 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Book",
     "WeaponLevel": 3,
-    "Atk": 90,
-    "Matk": 80,
+    "Atk": 110,
+    "Matk": 95,
     "CardSlots": 1,
     "RequiredLevel": 40,
     "EquipBonus": { "Int": 2 }
@@ -5333,7 +5398,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Bow",
     "WeaponLevel": 3,
-    "Atk": 90,
+    "Atk": 110,
     "CardSlots": 1,
     "RequiredLevel": 40,
     "EquipBonus": { "Dex": 2 }
@@ -5348,7 +5413,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Instrument",
     "WeaponLevel": 3,
-    "Atk": 95,
+    "Atk": 115,
     "CardSlots": 1,
     "RequiredLevel": 40,
     "EquipBonus": { "Agi": 1, "Dex": 1 }
@@ -5363,7 +5428,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Whip",
     "WeaponLevel": 3,
-    "Atk": 95,
+    "Atk": 115,
     "CardSlots": 1,
     "RequiredLevel": 40,
     "EquipBonus": { "Agi": 1, "Dex": 1 }
@@ -5378,7 +5443,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Mace",
     "WeaponLevel": 3,
-    "Atk": 120,
+    "Atk": 145,
     "CardSlots": 1,
     "RequiredLevel": 40
   },
@@ -5392,7 +5457,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Knuckle",
     "WeaponLevel": 3,
-    "Atk": 105,
+    "Atk": 125,
     "CardSlots": 1,
     "RequiredLevel": 40,
     "EquipBonus": { "Str": 2 }
@@ -5407,7 +5472,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Axe",
     "WeaponLevel": 3,
-    "Atk": 130,
+    "Atk": 155,
     "CardSlots": 1,
     "RequiredLevel": 40
   },
@@ -5421,7 +5486,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "TwoHandAxe",
     "WeaponLevel": 3,
-    "Atk": 160,
+    "Atk": 190,
     "CardSlots": 1,
     "RequiredLevel": 40
   },
@@ -5435,7 +5500,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Katar",
     "WeaponLevel": 3,
-    "Atk": 135,
+    "Atk": 160,
     "CardSlots": 1,
     "RequiredLevel": 40,
     "EquipBonus": { "Agi": 2 }
@@ -5450,7 +5515,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Dagger",
     "WeaponLevel": 3,
-    "Atk": 118,
+    "Atk": 140,
     "CardSlots": 1,
     "RequiredLevel": 40,
     "EquipBonus": { "Agi": 1 }
@@ -5795,7 +5860,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Sword",
     "WeaponLevel": 3,
-    "Atk": 145,
+    "Atk": 215,
     "CardSlots": 1,
     "RequiredLevel": 45,
     "EquipBonus": {
@@ -5804,18 +5869,18 @@ window.ROMEL = {
     },
     "Upgrades": [
       {
-        "Atk": 10,
+        "Atk": 15,
         "Materials": [{ "Item": "chitin_plate", "Count": 15 }, { "Item": "coyote_hide", "Count": 15 }],
         "Zeny": 8000
       },
       {
-        "Atk": 5,
+        "Atk": 7,
         "Bonus": { "Str": 1 },
         "Materials": [{ "Item": "ancient_bandage", "Count": 15 }, { "Item": "cult_medallion", "Count": 15 }],
         "Zeny": 8000
       },
       {
-        "Atk": 10,
+        "Atk": 15,
         "Materials": [{ "Item": "wraith_shade", "Count": 15 }, { "Item": "dented_helm", "Count": 15 }],
         "Zeny": 8000
       }
@@ -5834,7 +5899,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Sword",
     "WeaponLevel": 3,
-    "Atk": 125,
+    "Atk": 190,
     "RequiredLevel": 55
   },
   {
@@ -5845,7 +5910,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "TwoHandSword",
     "WeaponLevel": 3,
-    "Atk": 200,
+    "Atk": 300,
     "CardSlots": 1,
     "RequiredLevel": 45,
     "EquipBonus": {
@@ -5854,18 +5919,18 @@ window.ROMEL = {
     },
     "Upgrades": [
       {
-        "Atk": 15,
+        "Atk": 22,
         "Materials": [{ "Item": "chitin_plate", "Count": 15 }, { "Item": "coyote_hide", "Count": 15 }],
         "Zeny": 8000
       },
       {
-        "Atk": 10,
+        "Atk": 15,
         "Bonus": { "Str": 1 },
         "Materials": [{ "Item": "ancient_bandage", "Count": 15 }, { "Item": "cult_medallion", "Count": 15 }],
         "Zeny": 8000
       },
       {
-        "Atk": 15,
+        "Atk": 22,
         "Materials": [{ "Item": "wraith_shade", "Count": 15 }, { "Item": "dented_helm", "Count": 15 }],
         "Zeny": 8000
       }
@@ -5884,7 +5949,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "TwoHandSword",
     "WeaponLevel": 3,
-    "Atk": 175,
+    "Atk": 260,
     "RequiredLevel": 55
   },
   {
@@ -5895,7 +5960,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Spear",
     "WeaponLevel": 3,
-    "Atk": 155,
+    "Atk": 230,
     "CardSlots": 1,
     "RequiredLevel": 45,
     "EquipBonus": {
@@ -5904,18 +5969,18 @@ window.ROMEL = {
     },
     "Upgrades": [
       {
-        "Atk": 10,
+        "Atk": 15,
         "Materials": [{ "Item": "chitin_plate", "Count": 15 }, { "Item": "coyote_hide", "Count": 15 }],
         "Zeny": 8000
       },
       {
-        "Atk": 5,
+        "Atk": 7,
         "Bonus": { "Str": 1 },
         "Materials": [{ "Item": "ancient_bandage", "Count": 15 }, { "Item": "cult_medallion", "Count": 15 }],
         "Zeny": 8000
       },
       {
-        "Atk": 10,
+        "Atk": 15,
         "Materials": [{ "Item": "wraith_shade", "Count": 15 }, { "Item": "dented_helm", "Count": 15 }],
         "Zeny": 8000
       }
@@ -5934,7 +5999,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Spear",
     "WeaponLevel": 3,
-    "Atk": 130,
+    "Atk": 195,
     "RequiredLevel": 55
   },
   {
@@ -5945,7 +6010,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "TwoHandSpear",
     "WeaponLevel": 3,
-    "Atk": 210,
+    "Atk": 315,
     "CardSlots": 1,
     "RequiredLevel": 45,
     "EquipBonus": {
@@ -5954,18 +6019,18 @@ window.ROMEL = {
     },
     "Upgrades": [
       {
-        "Atk": 15,
+        "Atk": 22,
         "Materials": [{ "Item": "chitin_plate", "Count": 15 }, { "Item": "coyote_hide", "Count": 15 }],
         "Zeny": 8000
       },
       {
-        "Atk": 10,
+        "Atk": 15,
         "Bonus": { "Str": 1 },
         "Materials": [{ "Item": "ancient_bandage", "Count": 15 }, { "Item": "cult_medallion", "Count": 15 }],
         "Zeny": 8000
       },
       {
-        "Atk": 15,
+        "Atk": 22,
         "Materials": [{ "Item": "wraith_shade", "Count": 15 }, { "Item": "dented_helm", "Count": 15 }],
         "Zeny": 8000
       }
@@ -5984,7 +6049,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "TwoHandSpear",
     "WeaponLevel": 3,
-    "Atk": 180,
+    "Atk": 270,
     "RequiredLevel": 55
   },
   {
@@ -5995,8 +6060,8 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Rod",
     "WeaponLevel": 3,
-    "Atk": 60,
-    "Matk": 130,
+    "Atk": 90,
+    "Matk": 195,
     "CardSlots": 1,
     "RequiredLevel": 45,
     "EquipBonus": {
@@ -6009,18 +6074,18 @@ window.ROMEL = {
     },
     "Upgrades": [
       {
-        "Matk": 10,
+        "Matk": 15,
         "Materials": [{ "Item": "chitin_plate", "Count": 15 }, { "Item": "coyote_hide", "Count": 15 }],
         "Zeny": 8000
       },
       {
-        "Matk": 5,
+        "Matk": 7,
         "Bonus": { "Int": 1 },
         "Materials": [{ "Item": "ancient_bandage", "Count": 15 }, { "Item": "cult_medallion", "Count": 15 }],
         "Zeny": 8000
       },
       {
-        "Matk": 10,
+        "Matk": 15,
         "Materials": [{ "Item": "wraith_shade", "Count": 15 }, { "Item": "dented_helm", "Count": 15 }],
         "Zeny": 8000
       }
@@ -6039,8 +6104,8 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Rod",
     "WeaponLevel": 3,
-    "Atk": 55,
-    "Matk": 115,
+    "Atk": 80,
+    "Matk": 170,
     "RequiredLevel": 55
   },
   {
@@ -6051,8 +6116,8 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Book",
     "WeaponLevel": 3,
-    "Atk": 120,
-    "Matk": 110,
+    "Atk": 180,
+    "Matk": 165,
     "CardSlots": 1,
     "RequiredLevel": 45,
     "EquipBonus": {
@@ -6061,21 +6126,21 @@ window.ROMEL = {
     },
     "Upgrades": [
       {
-        "Atk": 10,
-        "Matk": 10,
+        "Atk": 15,
+        "Matk": 15,
         "Materials": [{ "Item": "chitin_plate", "Count": 15 }, { "Item": "coyote_hide", "Count": 15 }],
         "Zeny": 8000
       },
       {
-        "Atk": 5,
-        "Matk": 5,
+        "Atk": 7,
+        "Matk": 7,
         "Bonus": { "Int": 1 },
         "Materials": [{ "Item": "ancient_bandage", "Count": 15 }, { "Item": "cult_medallion", "Count": 15 }],
         "Zeny": 8000
       },
       {
-        "Atk": 10,
-        "Matk": 10,
+        "Atk": 15,
+        "Matk": 15,
         "Materials": [{ "Item": "wraith_shade", "Count": 15 }, { "Item": "dented_helm", "Count": 15 }],
         "Zeny": 8000
       }
@@ -6094,8 +6159,8 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Book",
     "WeaponLevel": 3,
-    "Atk": 110,
-    "Matk": 95,
+    "Atk": 165,
+    "Matk": 140,
     "RequiredLevel": 55
   },
   {
@@ -6106,7 +6171,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Bow",
     "WeaponLevel": 3,
-    "Atk": 120,
+    "Atk": 180,
     "CardSlots": 1,
     "RequiredLevel": 45,
     "EquipBonus": {
@@ -6115,18 +6180,18 @@ window.ROMEL = {
     },
     "Upgrades": [
       {
-        "Atk": 10,
+        "Atk": 15,
         "Materials": [{ "Item": "chitin_plate", "Count": 15 }, { "Item": "coyote_hide", "Count": 15 }],
         "Zeny": 8000
       },
       {
-        "Atk": 5,
+        "Atk": 7,
         "Bonus": { "Dex": 1 },
         "Materials": [{ "Item": "ancient_bandage", "Count": 15 }, { "Item": "cult_medallion", "Count": 15 }],
         "Zeny": 8000
       },
       {
-        "Atk": 10,
+        "Atk": 15,
         "Materials": [{ "Item": "wraith_shade", "Count": 15 }, { "Item": "dented_helm", "Count": 15 }],
         "Zeny": 8000
       }
@@ -6145,7 +6210,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Bow",
     "WeaponLevel": 3,
-    "Atk": 110,
+    "Atk": 165,
     "RequiredLevel": 55
   },
   {
@@ -6156,7 +6221,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Instrument",
     "WeaponLevel": 3,
-    "Atk": 130,
+    "Atk": 195,
     "CardSlots": 1,
     "RequiredLevel": 45,
     "EquipBonus": {
@@ -6165,18 +6230,18 @@ window.ROMEL = {
     },
     "Upgrades": [
       {
-        "Atk": 10,
+        "Atk": 15,
         "Materials": [{ "Item": "chitin_plate", "Count": 15 }, { "Item": "coyote_hide", "Count": 15 }],
         "Zeny": 8000
       },
       {
-        "Atk": 5,
+        "Atk": 7,
         "Bonus": { "Dex": 1 },
         "Materials": [{ "Item": "ancient_bandage", "Count": 15 }, { "Item": "cult_medallion", "Count": 15 }],
         "Zeny": 8000
       },
       {
-        "Atk": 10,
+        "Atk": 15,
         "Materials": [{ "Item": "wraith_shade", "Count": 15 }, { "Item": "dented_helm", "Count": 15 }],
         "Zeny": 8000
       }
@@ -6195,7 +6260,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Instrument",
     "WeaponLevel": 3,
-    "Atk": 115,
+    "Atk": 170,
     "RequiredLevel": 55
   },
   {
@@ -6206,7 +6271,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Whip",
     "WeaponLevel": 3,
-    "Atk": 130,
+    "Atk": 195,
     "CardSlots": 1,
     "RequiredLevel": 45,
     "EquipBonus": {
@@ -6215,18 +6280,18 @@ window.ROMEL = {
     },
     "Upgrades": [
       {
-        "Atk": 10,
+        "Atk": 15,
         "Materials": [{ "Item": "chitin_plate", "Count": 15 }, { "Item": "coyote_hide", "Count": 15 }],
         "Zeny": 8000
       },
       {
-        "Atk": 5,
+        "Atk": 7,
         "Bonus": { "Dex": 1 },
         "Materials": [{ "Item": "ancient_bandage", "Count": 15 }, { "Item": "cult_medallion", "Count": 15 }],
         "Zeny": 8000
       },
       {
-        "Atk": 10,
+        "Atk": 15,
         "Materials": [{ "Item": "wraith_shade", "Count": 15 }, { "Item": "dented_helm", "Count": 15 }],
         "Zeny": 8000
       }
@@ -6245,7 +6310,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Whip",
     "WeaponLevel": 3,
-    "Atk": 115,
+    "Atk": 170,
     "RequiredLevel": 55
   },
   {
@@ -6256,7 +6321,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Mace",
     "WeaponLevel": 3,
-    "Atk": 165,
+    "Atk": 245,
     "CardSlots": 1,
     "RequiredLevel": 45,
     "EquipBonus": {
@@ -6265,18 +6330,18 @@ window.ROMEL = {
     },
     "Upgrades": [
       {
-        "Atk": 10,
+        "Atk": 15,
         "Materials": [{ "Item": "chitin_plate", "Count": 15 }, { "Item": "coyote_hide", "Count": 15 }],
         "Zeny": 8000
       },
       {
-        "Atk": 5,
+        "Atk": 7,
         "Bonus": { "Str": 1 },
         "Materials": [{ "Item": "ancient_bandage", "Count": 15 }, { "Item": "cult_medallion", "Count": 15 }],
         "Zeny": 8000
       },
       {
-        "Atk": 10,
+        "Atk": 15,
         "Materials": [{ "Item": "wraith_shade", "Count": 15 }, { "Item": "dented_helm", "Count": 15 }],
         "Zeny": 8000
       }
@@ -6295,7 +6360,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Mace",
     "WeaponLevel": 3,
-    "Atk": 145,
+    "Atk": 220,
     "RequiredLevel": 55
   },
   {
@@ -6306,7 +6371,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Knuckle",
     "WeaponLevel": 3,
-    "Atk": 145,
+    "Atk": 215,
     "CardSlots": 1,
     "RequiredLevel": 45,
     "EquipBonus": {
@@ -6315,18 +6380,18 @@ window.ROMEL = {
     },
     "Upgrades": [
       {
-        "Atk": 10,
+        "Atk": 15,
         "Materials": [{ "Item": "chitin_plate", "Count": 15 }, { "Item": "coyote_hide", "Count": 15 }],
         "Zeny": 8000
       },
       {
-        "Atk": 5,
+        "Atk": 7,
         "Bonus": { "Str": 1 },
         "Materials": [{ "Item": "ancient_bandage", "Count": 15 }, { "Item": "cult_medallion", "Count": 15 }],
         "Zeny": 8000
       },
       {
-        "Atk": 10,
+        "Atk": 15,
         "Materials": [{ "Item": "wraith_shade", "Count": 15 }, { "Item": "dented_helm", "Count": 15 }],
         "Zeny": 8000
       }
@@ -6345,7 +6410,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Knuckle",
     "WeaponLevel": 3,
-    "Atk": 125,
+    "Atk": 190,
     "RequiredLevel": 55
   },
   {
@@ -6356,7 +6421,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Axe",
     "WeaponLevel": 3,
-    "Atk": 180,
+    "Atk": 270,
     "CardSlots": 1,
     "RequiredLevel": 45,
     "EquipBonus": {
@@ -6365,18 +6430,18 @@ window.ROMEL = {
     },
     "Upgrades": [
       {
-        "Atk": 15,
+        "Atk": 22,
         "Materials": [{ "Item": "chitin_plate", "Count": 15 }, { "Item": "coyote_hide", "Count": 15 }],
         "Zeny": 8000
       },
       {
-        "Atk": 10,
+        "Atk": 15,
         "Bonus": { "Str": 1 },
         "Materials": [{ "Item": "ancient_bandage", "Count": 15 }, { "Item": "cult_medallion", "Count": 15 }],
         "Zeny": 8000
       },
       {
-        "Atk": 15,
+        "Atk": 22,
         "Materials": [{ "Item": "wraith_shade", "Count": 15 }, { "Item": "dented_helm", "Count": 15 }],
         "Zeny": 8000
       }
@@ -6395,7 +6460,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Axe",
     "WeaponLevel": 3,
-    "Atk": 155,
+    "Atk": 230,
     "RequiredLevel": 55
   },
   {
@@ -6406,7 +6471,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "TwoHandAxe",
     "WeaponLevel": 3,
-    "Atk": 225,
+    "Atk": 335,
     "CardSlots": 1,
     "RequiredLevel": 45,
     "EquipBonus": {
@@ -6415,18 +6480,18 @@ window.ROMEL = {
     },
     "Upgrades": [
       {
-        "Atk": 15,
+        "Atk": 22,
         "Materials": [{ "Item": "chitin_plate", "Count": 15 }, { "Item": "coyote_hide", "Count": 15 }],
         "Zeny": 8000
       },
       {
-        "Atk": 10,
+        "Atk": 15,
         "Bonus": { "Str": 1 },
         "Materials": [{ "Item": "ancient_bandage", "Count": 15 }, { "Item": "cult_medallion", "Count": 15 }],
         "Zeny": 8000
       },
       {
-        "Atk": 15,
+        "Atk": 22,
         "Materials": [{ "Item": "wraith_shade", "Count": 15 }, { "Item": "dented_helm", "Count": 15 }],
         "Zeny": 8000
       }
@@ -6445,7 +6510,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "TwoHandAxe",
     "WeaponLevel": 3,
-    "Atk": 190,
+    "Atk": 285,
     "RequiredLevel": 55
   },
   {
@@ -6456,7 +6521,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Katar",
     "WeaponLevel": 3,
-    "Atk": 185,
+    "Atk": 275,
     "CardSlots": 1,
     "RequiredLevel": 45,
     "EquipBonus": {
@@ -6465,18 +6530,18 @@ window.ROMEL = {
     },
     "Upgrades": [
       {
-        "Atk": 15,
+        "Atk": 22,
         "Materials": [{ "Item": "chitin_plate", "Count": 15 }, { "Item": "coyote_hide", "Count": 15 }],
         "Zeny": 8000
       },
       {
-        "Atk": 10,
+        "Atk": 15,
         "Bonus": { "Agi": 1 },
         "Materials": [{ "Item": "ancient_bandage", "Count": 15 }, { "Item": "cult_medallion", "Count": 15 }],
         "Zeny": 8000
       },
       {
-        "Atk": 15,
+        "Atk": 22,
         "Materials": [{ "Item": "wraith_shade", "Count": 15 }, { "Item": "dented_helm", "Count": 15 }],
         "Zeny": 8000
       }
@@ -6495,7 +6560,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Katar",
     "WeaponLevel": 3,
-    "Atk": 160,
+    "Atk": 240,
     "RequiredLevel": 55
   },
   {
@@ -6506,7 +6571,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Dagger",
     "WeaponLevel": 3,
-    "Atk": 140,
+    "Atk": 210,
     "CardSlots": 1,
     "RequiredLevel": 45,
     "EquipBonus": {
@@ -6515,18 +6580,18 @@ window.ROMEL = {
     },
     "Upgrades": [
       {
-        "Atk": 10,
+        "Atk": 15,
         "Materials": [{ "Item": "chitin_plate", "Count": 15 }, { "Item": "coyote_hide", "Count": 15 }],
         "Zeny": 8000
       },
       {
-        "Atk": 5,
+        "Atk": 7,
         "Bonus": { "Agi": 1 },
         "Materials": [{ "Item": "ancient_bandage", "Count": 15 }, { "Item": "cult_medallion", "Count": 15 }],
         "Zeny": 8000
       },
       {
-        "Atk": 10,
+        "Atk": 15,
         "Materials": [{ "Item": "wraith_shade", "Count": 15 }, { "Item": "dented_helm", "Count": 15 }],
         "Zeny": 8000
       }
@@ -6545,7 +6610,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Dagger",
     "WeaponLevel": 3,
-    "Atk": 120,
+    "Atk": 180,
     "RequiredLevel": 55
   },
   {
@@ -6795,7 +6860,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Sword",
     "WeaponLevel": 4,
-    "Atk": 185,
+    "Atk": 405,
     "CardSlots": 1,
     "RequiredLevel": 70,
     "EquipBonus": {
@@ -6804,18 +6869,18 @@ window.ROMEL = {
     },
     "Upgrades": [
       {
-        "Atk": 15,
+        "Atk": 33,
         "Materials": [{ "Item": "cracked_ribcage", "Count": 15 }, { "Item": "vampire_fang", "Count": 15 }],
         "Zeny": 16000
       },
       {
-        "Atk": 10,
+        "Atk": 22,
         "Bonus": { "Str": 1 },
         "Materials": [{ "Item": "mimic_tongue", "Count": 15 }, { "Item": "demon_grimoire", "Count": 15 }],
         "Zeny": 16000
       },
       {
-        "Atk": 15,
+        "Atk": 33,
         "Materials": [{ "Item": "bone_rosary", "Count": 15 }, { "Item": "preserved_brain", "Count": 15 }],
         "Zeny": 16000
       }
@@ -6834,7 +6899,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Sword",
     "WeaponLevel": 4,
-    "Atk": 150,
+    "Atk": 285,
     "RequiredLevel": 70
   },
   {
@@ -6845,7 +6910,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "TwoHandSword",
     "WeaponLevel": 4,
-    "Atk": 255,
+    "Atk": 555,
     "CardSlots": 1,
     "RequiredLevel": 70,
     "EquipBonus": {
@@ -6854,18 +6919,18 @@ window.ROMEL = {
     },
     "Upgrades": [
       {
-        "Atk": 15,
+        "Atk": 33,
         "Materials": [{ "Item": "cracked_ribcage", "Count": 15 }, { "Item": "vampire_fang", "Count": 15 }],
         "Zeny": 16000
       },
       {
-        "Atk": 10,
+        "Atk": 22,
         "Bonus": { "Str": 1 },
         "Materials": [{ "Item": "mimic_tongue", "Count": 15 }, { "Item": "demon_grimoire", "Count": 15 }],
         "Zeny": 16000
       },
       {
-        "Atk": 15,
+        "Atk": 33,
         "Materials": [{ "Item": "bone_rosary", "Count": 15 }, { "Item": "preserved_brain", "Count": 15 }],
         "Zeny": 16000
       }
@@ -6884,7 +6949,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "TwoHandSword",
     "WeaponLevel": 4,
-    "Atk": 210,
+    "Atk": 400,
     "RequiredLevel": 70
   },
   {
@@ -6895,7 +6960,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Spear",
     "WeaponLevel": 4,
-    "Atk": 190,
+    "Atk": 415,
     "CardSlots": 1,
     "RequiredLevel": 70,
     "EquipBonus": {
@@ -6904,18 +6969,18 @@ window.ROMEL = {
     },
     "Upgrades": [
       {
-        "Atk": 15,
+        "Atk": 33,
         "Materials": [{ "Item": "cracked_ribcage", "Count": 15 }, { "Item": "vampire_fang", "Count": 15 }],
         "Zeny": 16000
       },
       {
-        "Atk": 10,
+        "Atk": 22,
         "Bonus": { "Str": 1 },
         "Materials": [{ "Item": "mimic_tongue", "Count": 15 }, { "Item": "demon_grimoire", "Count": 15 }],
         "Zeny": 16000
       },
       {
-        "Atk": 15,
+        "Atk": 33,
         "Materials": [{ "Item": "bone_rosary", "Count": 15 }, { "Item": "preserved_brain", "Count": 15 }],
         "Zeny": 16000
       }
@@ -6934,7 +6999,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Spear",
     "WeaponLevel": 4,
-    "Atk": 160,
+    "Atk": 305,
     "RequiredLevel": 70
   },
   {
@@ -6945,7 +7010,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "TwoHandSpear",
     "WeaponLevel": 4,
-    "Atk": 265,
+    "Atk": 580,
     "CardSlots": 1,
     "RequiredLevel": 70,
     "EquipBonus": {
@@ -6954,18 +7019,18 @@ window.ROMEL = {
     },
     "Upgrades": [
       {
-        "Atk": 20,
+        "Atk": 44,
         "Materials": [{ "Item": "cracked_ribcage", "Count": 15 }, { "Item": "vampire_fang", "Count": 15 }],
         "Zeny": 16000
       },
       {
-        "Atk": 10,
+        "Atk": 22,
         "Bonus": { "Str": 1 },
         "Materials": [{ "Item": "mimic_tongue", "Count": 15 }, { "Item": "demon_grimoire", "Count": 15 }],
         "Zeny": 16000
       },
       {
-        "Atk": 20,
+        "Atk": 44,
         "Materials": [{ "Item": "bone_rosary", "Count": 15 }, { "Item": "preserved_brain", "Count": 15 }],
         "Zeny": 16000
       }
@@ -6984,7 +7049,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "TwoHandSpear",
     "WeaponLevel": 4,
-    "Atk": 220,
+    "Atk": 420,
     "RequiredLevel": 70
   },
   {
@@ -6995,8 +7060,8 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Rod",
     "WeaponLevel": 4,
-    "Atk": 80,
-    "Matk": 165,
+    "Atk": 175,
+    "Matk": 360,
     "CardSlots": 1,
     "RequiredLevel": 70,
     "EquipBonus": {
@@ -7009,18 +7074,18 @@ window.ROMEL = {
     },
     "Upgrades": [
       {
-        "Matk": 10,
+        "Matk": 22,
         "Materials": [{ "Item": "cracked_ribcage", "Count": 15 }, { "Item": "vampire_fang", "Count": 15 }],
         "Zeny": 16000
       },
       {
-        "Matk": 10,
+        "Matk": 22,
         "Bonus": { "Int": 1 },
         "Materials": [{ "Item": "mimic_tongue", "Count": 15 }, { "Item": "demon_grimoire", "Count": 15 }],
         "Zeny": 16000
       },
       {
-        "Matk": 10,
+        "Matk": 22,
         "Materials": [{ "Item": "bone_rosary", "Count": 15 }, { "Item": "preserved_brain", "Count": 15 }],
         "Zeny": 16000
       }
@@ -7039,8 +7104,8 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Rod",
     "WeaponLevel": 4,
-    "Atk": 65,
-    "Matk": 140,
+    "Atk": 125,
+    "Matk": 265,
     "RequiredLevel": 70
   },
   {
@@ -7051,8 +7116,8 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Book",
     "WeaponLevel": 4,
-    "Atk": 160,
-    "Matk": 140,
+    "Atk": 350,
+    "Matk": 305,
     "CardSlots": 1,
     "RequiredLevel": 70,
     "EquipBonus": {
@@ -7061,21 +7126,21 @@ window.ROMEL = {
     },
     "Upgrades": [
       {
-        "Atk": 10,
-        "Matk": 10,
+        "Atk": 22,
+        "Matk": 22,
         "Materials": [{ "Item": "cracked_ribcage", "Count": 15 }, { "Item": "vampire_fang", "Count": 15 }],
         "Zeny": 16000
       },
       {
-        "Atk": 5,
-        "Matk": 5,
+        "Atk": 11,
+        "Matk": 11,
         "Bonus": { "Int": 1 },
         "Materials": [{ "Item": "mimic_tongue", "Count": 15 }, { "Item": "demon_grimoire", "Count": 15 }],
         "Zeny": 16000
       },
       {
-        "Atk": 10,
-        "Matk": 10,
+        "Atk": 22,
+        "Matk": 22,
         "Materials": [{ "Item": "bone_rosary", "Count": 15 }, { "Item": "preserved_brain", "Count": 15 }],
         "Zeny": 16000
       }
@@ -7094,8 +7159,8 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Book",
     "WeaponLevel": 4,
-    "Atk": 130,
-    "Matk": 115,
+    "Atk": 245,
+    "Matk": 220,
     "RequiredLevel": 70
   },
   {
@@ -7106,7 +7171,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Bow",
     "WeaponLevel": 4,
-    "Atk": 155,
+    "Atk": 340,
     "CardSlots": 1,
     "RequiredLevel": 70,
     "EquipBonus": {
@@ -7115,18 +7180,18 @@ window.ROMEL = {
     },
     "Upgrades": [
       {
-        "Atk": 10,
+        "Atk": 22,
         "Materials": [{ "Item": "cracked_ribcage", "Count": 15 }, { "Item": "vampire_fang", "Count": 15 }],
         "Zeny": 16000
       },
       {
-        "Atk": 5,
+        "Atk": 11,
         "Bonus": { "Dex": 1 },
         "Materials": [{ "Item": "mimic_tongue", "Count": 15 }, { "Item": "demon_grimoire", "Count": 15 }],
         "Zeny": 16000
       },
       {
-        "Atk": 10,
+        "Atk": 22,
         "Materials": [{ "Item": "bone_rosary", "Count": 15 }, { "Item": "preserved_brain", "Count": 15 }],
         "Zeny": 16000
       }
@@ -7145,7 +7210,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Bow",
     "WeaponLevel": 4,
-    "Atk": 130,
+    "Atk": 245,
     "RequiredLevel": 70
   },
   {
@@ -7156,7 +7221,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Instrument",
     "WeaponLevel": 4,
-    "Atk": 165,
+    "Atk": 360,
     "CardSlots": 1,
     "RequiredLevel": 70,
     "EquipBonus": {
@@ -7165,18 +7230,18 @@ window.ROMEL = {
     },
     "Upgrades": [
       {
-        "Atk": 10,
+        "Atk": 22,
         "Materials": [{ "Item": "cracked_ribcage", "Count": 15 }, { "Item": "vampire_fang", "Count": 15 }],
         "Zeny": 16000
       },
       {
-        "Atk": 10,
+        "Atk": 22,
         "Bonus": { "Dex": 1 },
         "Materials": [{ "Item": "mimic_tongue", "Count": 15 }, { "Item": "demon_grimoire", "Count": 15 }],
         "Zeny": 16000
       },
       {
-        "Atk": 10,
+        "Atk": 22,
         "Materials": [{ "Item": "bone_rosary", "Count": 15 }, { "Item": "preserved_brain", "Count": 15 }],
         "Zeny": 16000
       }
@@ -7195,7 +7260,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Instrument",
     "WeaponLevel": 4,
-    "Atk": 140,
+    "Atk": 265,
     "RequiredLevel": 70
   },
   {
@@ -7206,7 +7271,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Whip",
     "WeaponLevel": 4,
-    "Atk": 165,
+    "Atk": 360,
     "CardSlots": 1,
     "RequiredLevel": 70,
     "EquipBonus": {
@@ -7215,18 +7280,18 @@ window.ROMEL = {
     },
     "Upgrades": [
       {
-        "Atk": 10,
+        "Atk": 22,
         "Materials": [{ "Item": "cracked_ribcage", "Count": 15 }, { "Item": "vampire_fang", "Count": 15 }],
         "Zeny": 16000
       },
       {
-        "Atk": 10,
+        "Atk": 22,
         "Bonus": { "Dex": 1 },
         "Materials": [{ "Item": "mimic_tongue", "Count": 15 }, { "Item": "demon_grimoire", "Count": 15 }],
         "Zeny": 16000
       },
       {
-        "Atk": 10,
+        "Atk": 22,
         "Materials": [{ "Item": "bone_rosary", "Count": 15 }, { "Item": "preserved_brain", "Count": 15 }],
         "Zeny": 16000
       }
@@ -7245,7 +7310,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Whip",
     "WeaponLevel": 4,
-    "Atk": 140,
+    "Atk": 265,
     "RequiredLevel": 70
   },
   {
@@ -7256,7 +7321,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Mace",
     "WeaponLevel": 4,
-    "Atk": 210,
+    "Atk": 460,
     "CardSlots": 1,
     "RequiredLevel": 70,
     "EquipBonus": {
@@ -7265,18 +7330,18 @@ window.ROMEL = {
     },
     "Upgrades": [
       {
-        "Atk": 15,
+        "Atk": 33,
         "Materials": [{ "Item": "cracked_ribcage", "Count": 15 }, { "Item": "vampire_fang", "Count": 15 }],
         "Zeny": 16000
       },
       {
-        "Atk": 10,
+        "Atk": 22,
         "Bonus": { "Str": 1 },
         "Materials": [{ "Item": "mimic_tongue", "Count": 15 }, { "Item": "demon_grimoire", "Count": 15 }],
         "Zeny": 16000
       },
       {
-        "Atk": 15,
+        "Atk": 33,
         "Materials": [{ "Item": "bone_rosary", "Count": 15 }, { "Item": "preserved_brain", "Count": 15 }],
         "Zeny": 16000
       }
@@ -7295,7 +7360,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Mace",
     "WeaponLevel": 4,
-    "Atk": 175,
+    "Atk": 330,
     "RequiredLevel": 70
   },
   {
@@ -7306,7 +7371,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Knuckle",
     "WeaponLevel": 4,
-    "Atk": 185,
+    "Atk": 405,
     "CardSlots": 1,
     "RequiredLevel": 70,
     "EquipBonus": {
@@ -7315,18 +7380,18 @@ window.ROMEL = {
     },
     "Upgrades": [
       {
-        "Atk": 15,
+        "Atk": 33,
         "Materials": [{ "Item": "cracked_ribcage", "Count": 15 }, { "Item": "vampire_fang", "Count": 15 }],
         "Zeny": 16000
       },
       {
-        "Atk": 10,
+        "Atk": 22,
         "Bonus": { "Str": 1 },
         "Materials": [{ "Item": "mimic_tongue", "Count": 15 }, { "Item": "demon_grimoire", "Count": 15 }],
         "Zeny": 16000
       },
       {
-        "Atk": 15,
+        "Atk": 33,
         "Materials": [{ "Item": "bone_rosary", "Count": 15 }, { "Item": "preserved_brain", "Count": 15 }],
         "Zeny": 16000
       }
@@ -7345,7 +7410,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Knuckle",
     "WeaponLevel": 4,
-    "Atk": 150,
+    "Atk": 285,
     "RequiredLevel": 70
   },
   {
@@ -7356,7 +7421,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Axe",
     "WeaponLevel": 4,
-    "Atk": 230,
+    "Atk": 505,
     "CardSlots": 1,
     "RequiredLevel": 70,
     "EquipBonus": {
@@ -7365,18 +7430,18 @@ window.ROMEL = {
     },
     "Upgrades": [
       {
-        "Atk": 15,
+        "Atk": 33,
         "Materials": [{ "Item": "cracked_ribcage", "Count": 15 }, { "Item": "vampire_fang", "Count": 15 }],
         "Zeny": 16000
       },
       {
-        "Atk": 10,
+        "Atk": 22,
         "Bonus": { "Str": 1 },
         "Materials": [{ "Item": "mimic_tongue", "Count": 15 }, { "Item": "demon_grimoire", "Count": 15 }],
         "Zeny": 16000
       },
       {
-        "Atk": 15,
+        "Atk": 33,
         "Materials": [{ "Item": "bone_rosary", "Count": 15 }, { "Item": "preserved_brain", "Count": 15 }],
         "Zeny": 16000
       }
@@ -7395,7 +7460,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Axe",
     "WeaponLevel": 4,
-    "Atk": 190,
+    "Atk": 360,
     "RequiredLevel": 70
   },
   {
@@ -7406,7 +7471,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "TwoHandAxe",
     "WeaponLevel": 4,
-    "Atk": 285,
+    "Atk": 625,
     "CardSlots": 1,
     "RequiredLevel": 70,
     "EquipBonus": {
@@ -7415,18 +7480,18 @@ window.ROMEL = {
     },
     "Upgrades": [
       {
-        "Atk": 20,
+        "Atk": 44,
         "Materials": [{ "Item": "cracked_ribcage", "Count": 15 }, { "Item": "vampire_fang", "Count": 15 }],
         "Zeny": 16000
       },
       {
-        "Atk": 15,
+        "Atk": 33,
         "Bonus": { "Str": 1 },
         "Materials": [{ "Item": "mimic_tongue", "Count": 15 }, { "Item": "demon_grimoire", "Count": 15 }],
         "Zeny": 16000
       },
       {
-        "Atk": 20,
+        "Atk": 44,
         "Materials": [{ "Item": "bone_rosary", "Count": 15 }, { "Item": "preserved_brain", "Count": 15 }],
         "Zeny": 16000
       }
@@ -7445,7 +7510,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "TwoHandAxe",
     "WeaponLevel": 4,
-    "Atk": 230,
+    "Atk": 435,
     "RequiredLevel": 70
   },
   {
@@ -7456,7 +7521,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Katar",
     "WeaponLevel": 4,
-    "Atk": 240,
+    "Atk": 525,
     "CardSlots": 1,
     "RequiredLevel": 70,
     "EquipBonus": {
@@ -7465,18 +7530,18 @@ window.ROMEL = {
     },
     "Upgrades": [
       {
-        "Atk": 15,
+        "Atk": 33,
         "Materials": [{ "Item": "cracked_ribcage", "Count": 15 }, { "Item": "vampire_fang", "Count": 15 }],
         "Zeny": 16000
       },
       {
-        "Atk": 10,
+        "Atk": 22,
         "Bonus": { "Agi": 1 },
         "Materials": [{ "Item": "mimic_tongue", "Count": 15 }, { "Item": "demon_grimoire", "Count": 15 }],
         "Zeny": 16000
       },
       {
-        "Atk": 15,
+        "Atk": 33,
         "Materials": [{ "Item": "bone_rosary", "Count": 15 }, { "Item": "preserved_brain", "Count": 15 }],
         "Zeny": 16000
       }
@@ -7495,7 +7560,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Katar",
     "WeaponLevel": 4,
-    "Atk": 195,
+    "Atk": 370,
     "RequiredLevel": 70
   },
   {
@@ -7506,7 +7571,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Dagger",
     "WeaponLevel": 4,
-    "Atk": 175,
+    "Atk": 380,
     "CardSlots": 1,
     "RequiredLevel": 70,
     "EquipBonus": {
@@ -7515,18 +7580,18 @@ window.ROMEL = {
     },
     "Upgrades": [
       {
-        "Atk": 10,
+        "Atk": 22,
         "Materials": [{ "Item": "cracked_ribcage", "Count": 15 }, { "Item": "vampire_fang", "Count": 15 }],
         "Zeny": 16000
       },
       {
-        "Atk": 10,
+        "Atk": 22,
         "Bonus": { "Agi": 1 },
         "Materials": [{ "Item": "mimic_tongue", "Count": 15 }, { "Item": "demon_grimoire", "Count": 15 }],
         "Zeny": 16000
       },
       {
-        "Atk": 10,
+        "Atk": 22,
         "Materials": [{ "Item": "bone_rosary", "Count": 15 }, { "Item": "preserved_brain", "Count": 15 }],
         "Zeny": 16000
       }
@@ -7545,7 +7610,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Dagger",
     "WeaponLevel": 4,
-    "Atk": 145,
+    "Atk": 275,
     "RequiredLevel": 70
   },
   {
@@ -7795,7 +7860,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Sword",
     "WeaponLevel": 4,
-    "Atk": 260,
+    "Atk": 750,
     "CardSlots": 1,
     "RequiredLevel": 85,
     "EquipBonus": {
@@ -7804,12 +7869,12 @@ window.ROMEL = {
     },
     "Upgrades": [
       {
-        "Atk": 15,
+        "Atk": 43,
         "Materials": [{ "Item": "curved_antler", "Count": 15 }, { "Item": "frost_tail", "Count": 15 }],
         "Zeny": 32000
       },
       {
-        "Atk": 15,
+        "Atk": 43,
         "Bonus": { "Str": 1 },
         "Materials": [{ "Item": "cotton_stuffing", "Count": 15 }, { "Item": "garland", "Count": 15 }],
         "Zeny": 32000
@@ -7831,7 +7896,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Sword",
     "WeaponLevel": 4,
-    "Atk": 190,
+    "Atk": 475,
     "RequiredLevel": 85
   },
   {
@@ -7842,7 +7907,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "TwoHandSword",
     "WeaponLevel": 4,
-    "Atk": 360,
+    "Atk": 1035,
     "CardSlots": 1,
     "RequiredLevel": 85,
     "EquipBonus": {
@@ -7851,12 +7916,12 @@ window.ROMEL = {
     },
     "Upgrades": [
       {
-        "Atk": 20,
+        "Atk": 58,
         "Materials": [{ "Item": "curved_antler", "Count": 15 }, { "Item": "frost_tail", "Count": 15 }],
         "Zeny": 32000
       },
       {
-        "Atk": 15,
+        "Atk": 43,
         "Bonus": { "Str": 1 },
         "Materials": [{ "Item": "cotton_stuffing", "Count": 15 }, { "Item": "garland", "Count": 15 }],
         "Zeny": 32000
@@ -7878,7 +7943,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "TwoHandSword",
     "WeaponLevel": 4,
-    "Atk": 260,
+    "Atk": 650,
     "RequiredLevel": 85
   },
   {
@@ -7889,7 +7954,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Spear",
     "WeaponLevel": 4,
-    "Atk": 275,
+    "Atk": 790,
     "CardSlots": 1,
     "RequiredLevel": 85,
     "EquipBonus": {
@@ -7898,12 +7963,12 @@ window.ROMEL = {
     },
     "Upgrades": [
       {
-        "Atk": 15,
+        "Atk": 43,
         "Materials": [{ "Item": "curved_antler", "Count": 15 }, { "Item": "frost_tail", "Count": 15 }],
         "Zeny": 32000
       },
       {
-        "Atk": 15,
+        "Atk": 43,
         "Bonus": { "Str": 1 },
         "Materials": [{ "Item": "cotton_stuffing", "Count": 15 }, { "Item": "garland", "Count": 15 }],
         "Zeny": 32000
@@ -7925,7 +7990,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Spear",
     "WeaponLevel": 4,
-    "Atk": 200,
+    "Atk": 500,
     "RequiredLevel": 85
   },
   {
@@ -7936,7 +8001,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "TwoHandSpear",
     "WeaponLevel": 4,
-    "Atk": 380,
+    "Atk": 1090,
     "CardSlots": 1,
     "RequiredLevel": 85,
     "EquipBonus": {
@@ -7945,12 +8010,12 @@ window.ROMEL = {
     },
     "Upgrades": [
       {
-        "Atk": 25,
+        "Atk": 72,
         "Materials": [{ "Item": "curved_antler", "Count": 15 }, { "Item": "frost_tail", "Count": 15 }],
         "Zeny": 32000
       },
       {
-        "Atk": 20,
+        "Atk": 58,
         "Bonus": { "Str": 1 },
         "Materials": [{ "Item": "cotton_stuffing", "Count": 15 }, { "Item": "garland", "Count": 15 }],
         "Zeny": 32000
@@ -7972,7 +8037,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "TwoHandSpear",
     "WeaponLevel": 4,
-    "Atk": 270,
+    "Atk": 675,
     "RequiredLevel": 85
   },
   {
@@ -7983,8 +8048,8 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Rod",
     "WeaponLevel": 4,
-    "Atk": 110,
-    "Matk": 240,
+    "Atk": 315,
+    "Matk": 690,
     "CardSlots": 1,
     "RequiredLevel": 85,
     "EquipBonus": {
@@ -7997,12 +8062,12 @@ window.ROMEL = {
     },
     "Upgrades": [
       {
-        "Matk": 15,
+        "Matk": 43,
         "Materials": [{ "Item": "curved_antler", "Count": 15 }, { "Item": "frost_tail", "Count": 15 }],
         "Zeny": 32000
       },
       {
-        "Matk": 10,
+        "Matk": 29,
         "Bonus": { "Int": 1 },
         "Materials": [{ "Item": "cotton_stuffing", "Count": 15 }, { "Item": "garland", "Count": 15 }],
         "Zeny": 32000
@@ -8024,8 +8089,8 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Rod",
     "WeaponLevel": 4,
-    "Atk": 80,
-    "Matk": 200,
+    "Atk": 200,
+    "Matk": 500,
     "RequiredLevel": 85
   },
   {
@@ -8036,8 +8101,8 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Book",
     "WeaponLevel": 4,
-    "Atk": 225,
-    "Matk": 200,
+    "Atk": 645,
+    "Matk": 575,
     "CardSlots": 1,
     "RequiredLevel": 85,
     "EquipBonus": {
@@ -8046,14 +8111,14 @@ window.ROMEL = {
     },
     "Upgrades": [
       {
-        "Atk": 15,
-        "Matk": 15,
+        "Atk": 43,
+        "Matk": 43,
         "Materials": [{ "Item": "curved_antler", "Count": 15 }, { "Item": "frost_tail", "Count": 15 }],
         "Zeny": 32000
       },
       {
-        "Atk": 10,
-        "Matk": 10,
+        "Atk": 29,
+        "Matk": 29,
         "Bonus": { "Int": 1 },
         "Materials": [{ "Item": "cotton_stuffing", "Count": 15 }, { "Item": "garland", "Count": 15 }],
         "Zeny": 32000
@@ -8075,8 +8140,8 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Book",
     "WeaponLevel": 4,
-    "Atk": 160,
-    "Matk": 145,
+    "Atk": 400,
+    "Matk": 360,
     "RequiredLevel": 85
   },
   {
@@ -8087,7 +8152,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Bow",
     "WeaponLevel": 4,
-    "Atk": 225,
+    "Atk": 645,
     "CardSlots": 1,
     "RequiredLevel": 85,
     "EquipBonus": {
@@ -8096,12 +8161,12 @@ window.ROMEL = {
     },
     "Upgrades": [
       {
-        "Atk": 15,
+        "Atk": 43,
         "Materials": [{ "Item": "curved_antler", "Count": 15 }, { "Item": "frost_tail", "Count": 15 }],
         "Zeny": 32000
       },
       {
-        "Atk": 10,
+        "Atk": 29,
         "Bonus": { "Dex": 1 },
         "Materials": [{ "Item": "cotton_stuffing", "Count": 15 }, { "Item": "garland", "Count": 15 }],
         "Zeny": 32000
@@ -8123,7 +8188,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Bow",
     "WeaponLevel": 4,
-    "Atk": 160,
+    "Atk": 400,
     "RequiredLevel": 85
   },
   {
@@ -8134,7 +8199,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Instrument",
     "WeaponLevel": 4,
-    "Atk": 240,
+    "Atk": 690,
     "CardSlots": 1,
     "RequiredLevel": 85,
     "EquipBonus": {
@@ -8143,12 +8208,12 @@ window.ROMEL = {
     },
     "Upgrades": [
       {
-        "Atk": 15,
+        "Atk": 43,
         "Materials": [{ "Item": "curved_antler", "Count": 15 }, { "Item": "frost_tail", "Count": 15 }],
         "Zeny": 32000
       },
       {
-        "Atk": 10,
+        "Atk": 29,
         "Bonus": { "Dex": 1 },
         "Materials": [{ "Item": "cotton_stuffing", "Count": 15 }, { "Item": "garland", "Count": 15 }],
         "Zeny": 32000
@@ -8170,7 +8235,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Instrument",
     "WeaponLevel": 4,
-    "Atk": 170,
+    "Atk": 425,
     "RequiredLevel": 85
   },
   {
@@ -8181,7 +8246,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Whip",
     "WeaponLevel": 4,
-    "Atk": 240,
+    "Atk": 690,
     "CardSlots": 1,
     "RequiredLevel": 85,
     "EquipBonus": {
@@ -8190,12 +8255,12 @@ window.ROMEL = {
     },
     "Upgrades": [
       {
-        "Atk": 15,
+        "Atk": 43,
         "Materials": [{ "Item": "curved_antler", "Count": 15 }, { "Item": "frost_tail", "Count": 15 }],
         "Zeny": 32000
       },
       {
-        "Atk": 10,
+        "Atk": 29,
         "Bonus": { "Dex": 1 },
         "Materials": [{ "Item": "cotton_stuffing", "Count": 15 }, { "Item": "garland", "Count": 15 }],
         "Zeny": 32000
@@ -8217,7 +8282,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Whip",
     "WeaponLevel": 4,
-    "Atk": 170,
+    "Atk": 425,
     "RequiredLevel": 85
   },
   {
@@ -8228,7 +8293,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Mace",
     "WeaponLevel": 4,
-    "Atk": 300,
+    "Atk": 860,
     "CardSlots": 1,
     "RequiredLevel": 85,
     "EquipBonus": {
@@ -8237,12 +8302,12 @@ window.ROMEL = {
     },
     "Upgrades": [
       {
-        "Atk": 20,
+        "Atk": 58,
         "Materials": [{ "Item": "curved_antler", "Count": 15 }, { "Item": "frost_tail", "Count": 15 }],
         "Zeny": 32000
       },
       {
-        "Atk": 15,
+        "Atk": 43,
         "Bonus": { "Str": 1 },
         "Materials": [{ "Item": "cotton_stuffing", "Count": 15 }, { "Item": "garland", "Count": 15 }],
         "Zeny": 32000
@@ -8264,7 +8329,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Mace",
     "WeaponLevel": 4,
-    "Atk": 215,
+    "Atk": 540,
     "RequiredLevel": 85
   },
   {
@@ -8275,7 +8340,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Knuckle",
     "WeaponLevel": 4,
-    "Atk": 260,
+    "Atk": 750,
     "CardSlots": 1,
     "RequiredLevel": 85,
     "EquipBonus": {
@@ -8284,12 +8349,12 @@ window.ROMEL = {
     },
     "Upgrades": [
       {
-        "Atk": 15,
+        "Atk": 43,
         "Materials": [{ "Item": "curved_antler", "Count": 15 }, { "Item": "frost_tail", "Count": 15 }],
         "Zeny": 32000
       },
       {
-        "Atk": 15,
+        "Atk": 43,
         "Bonus": { "Str": 1 },
         "Materials": [{ "Item": "cotton_stuffing", "Count": 15 }, { "Item": "garland", "Count": 15 }],
         "Zeny": 32000
@@ -8311,7 +8376,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Knuckle",
     "WeaponLevel": 4,
-    "Atk": 190,
+    "Atk": 475,
     "RequiredLevel": 85
   },
   {
@@ -8322,7 +8387,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Axe",
     "WeaponLevel": 4,
-    "Atk": 325,
+    "Atk": 935,
     "CardSlots": 1,
     "RequiredLevel": 85,
     "EquipBonus": {
@@ -8331,12 +8396,12 @@ window.ROMEL = {
     },
     "Upgrades": [
       {
-        "Atk": 20,
+        "Atk": 58,
         "Materials": [{ "Item": "curved_antler", "Count": 15 }, { "Item": "frost_tail", "Count": 15 }],
         "Zeny": 32000
       },
       {
-        "Atk": 15,
+        "Atk": 43,
         "Bonus": { "Str": 1 },
         "Materials": [{ "Item": "cotton_stuffing", "Count": 15 }, { "Item": "garland", "Count": 15 }],
         "Zeny": 32000
@@ -8358,7 +8423,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Axe",
     "WeaponLevel": 4,
-    "Atk": 235,
+    "Atk": 590,
     "RequiredLevel": 85
   },
   {
@@ -8369,7 +8434,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "TwoHandAxe",
     "WeaponLevel": 4,
-    "Atk": 400,
+    "Atk": 1150,
     "CardSlots": 1,
     "RequiredLevel": 85,
     "EquipBonus": {
@@ -8378,12 +8443,12 @@ window.ROMEL = {
     },
     "Upgrades": [
       {
-        "Atk": 25,
+        "Atk": 72,
         "Materials": [{ "Item": "curved_antler", "Count": 15 }, { "Item": "frost_tail", "Count": 15 }],
         "Zeny": 32000
       },
       {
-        "Atk": 20,
+        "Atk": 58,
         "Bonus": { "Str": 1 },
         "Materials": [{ "Item": "cotton_stuffing", "Count": 15 }, { "Item": "garland", "Count": 15 }],
         "Zeny": 32000
@@ -8405,7 +8470,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "TwoHandAxe",
     "WeaponLevel": 4,
-    "Atk": 290,
+    "Atk": 725,
     "RequiredLevel": 85
   },
   {
@@ -8416,7 +8481,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Katar",
     "WeaponLevel": 4,
-    "Atk": 335,
+    "Atk": 965,
     "CardSlots": 1,
     "RequiredLevel": 85,
     "EquipBonus": {
@@ -8425,12 +8490,12 @@ window.ROMEL = {
     },
     "Upgrades": [
       {
-        "Atk": 20,
+        "Atk": 58,
         "Materials": [{ "Item": "curved_antler", "Count": 15 }, { "Item": "frost_tail", "Count": 15 }],
         "Zeny": 32000
       },
       {
-        "Atk": 15,
+        "Atk": 43,
         "Bonus": { "Agi": 1 },
         "Materials": [{ "Item": "cotton_stuffing", "Count": 15 }, { "Item": "garland", "Count": 15 }],
         "Zeny": 32000
@@ -8452,7 +8517,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Katar",
     "WeaponLevel": 4,
-    "Atk": 245,
+    "Atk": 610,
     "RequiredLevel": 85
   },
   {
@@ -8463,7 +8528,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Dagger",
     "WeaponLevel": 4,
-    "Atk": 250,
+    "Atk": 720,
     "CardSlots": 1,
     "RequiredLevel": 85,
     "EquipBonus": {
@@ -8472,12 +8537,12 @@ window.ROMEL = {
     },
     "Upgrades": [
       {
-        "Atk": 15,
+        "Atk": 43,
         "Materials": [{ "Item": "curved_antler", "Count": 15 }, { "Item": "frost_tail", "Count": 15 }],
         "Zeny": 32000
       },
       {
-        "Atk": 10,
+        "Atk": 29,
         "Bonus": { "Agi": 1 },
         "Materials": [{ "Item": "cotton_stuffing", "Count": 15 }, { "Item": "garland", "Count": 15 }],
         "Zeny": 32000
@@ -8499,7 +8564,7 @@ window.ROMEL = {
     "Part": "Weapon",
     "WeaponType": "Dagger",
     "WeaponLevel": 4,
-    "Atk": 180,
+    "Atk": 450,
     "RequiredLevel": 85
   },
   {
@@ -9675,6 +9740,24 @@ window.ROMEL = {
     "SellPrice": 2350,
     "SoldBy": "tool_dealer"
   },
+  {
+    "Id": "wargo_saddle",
+    "DisplayName": "Wargo Saddle",
+    "Kind": "Taming",
+    "BuyPrice": 2800,
+    "SellPrice": 700,
+    "SoldBy": "tool_dealer"
+  },
+  {
+    "Id": "bear_saddle",
+    "DisplayName": "Bear Saddle",
+    "Kind": "Taming",
+    "BuyPrice": 3400,
+    "SellPrice": 850,
+    "SoldBy": "tool_dealer"
+  },
+  { "Id": "saddled_wargo", "DisplayName": "Saddled Wargo", "Kind": "Mount" },
+  { "Id": "saddled_bear", "DisplayName": "Saddled Bear", "Kind": "Mount" },
   { "Id": "bee_egg", "DisplayName": "Bee Egg", "Kind": "PetEgg" },
   { "Id": "bulldog_egg", "DisplayName": "Bulldog Egg", "Kind": "PetEgg" },
   { "Id": "cactus_egg", "DisplayName": "Cactus Egg", "Kind": "PetEgg" },
@@ -10293,11 +10376,11 @@ window.ROMEL = {
       "####............................######..............#....#...................####",
       "####............................######.#..............#.....#....#...........####",
       "####.........................................................................####",
-      "####........##...................................#..............#..#######...####",
-      "####........##..............................#........#.......#..#..#######...####",
-      "####...............................................................#######...####",
-      "####...............................#...............................#######...####",
-      "####.............................#..........................#......#######...####",
+      "####........##...................................#..............#..~~~~~~~...####",
+      "####........##..............................#........#.......#..#..~~~~~~~...####",
+      "####...............................................................~~~~~~~...####",
+      "####...............................#...............................~~~~~~~...####",
+      "####.............................#..........................#......~~~~~~~...####",
       "####.....................................................#................#..####",
       "####.................................................................#.......####",
       "####.................................................#.......................####",
@@ -10320,11 +10403,11 @@ window.ROMEL = {
       "####...............................................................######....####",
       "####........................####...####...###................................####",
       "####.............................#........#########........................#.####",
-      "####..########..................###.......#########..........................####",
-      "####..########............................#########..........................####",
-      "####..#########..............##.....##....#########...............#.#..#.....####",
-      "####..########................###.........................................#..####",
-      "####..########...............#########.................###...................####",
+      "####..~~~~~~~~..................###.......#########..........................####",
+      "####..~~~~~~~~............................#########..........................####",
+      "####..~~~~~~~~#..............##.....##....#########...............#.#..#.....####",
+      "####..~~~~~~~~................###.........................................#..####",
+      "####..~~~~~~~~...............#########.................###...................####",
       "####......#......#..........###########............##.####........#.....#....####",
       "####...............................................#######...#.......#.......####",
       "####...............................................#####.....................####",
@@ -10450,16 +10533,16 @@ window.ROMEL = {
       ".................#....#...#..................................#..#..##.........#.",
       "......................#...#..............#......................#...............",
       ".............................................##.................................",
-      "..................####.......#########.......##.###.....................###.....",
-      "..................####......##########...........#......................###.....",
-      "..........#.......####.###############......##............#.................##..",
-      "..................####################....................#......#..........###.",
-      "..................####################...........................#..............",
-      "..................###################......##....#######........................",
-      ".#.....................##########...........##.....###..........................",
-      ".......................##########.........................#..#..................",
-      "...........................#####..........#####.....#.....#...............##....",
-      "............................####.........######.................................",
+      "..................~~~~.......~~~~~~~~~.......##.###.....................###.....",
+      "..................~~~~......~~~~~##~~~...........#......................###.....",
+      "..........#.......~~~~.##~~~~~~~~##~~~......##............#.................##..",
+      "..................~~~~~##~##~~~~~~~~~~....................#......#..........###.",
+      "..................~~~~~~~~##~##~~~~~~~...........................#..............",
+      "..................~~~~~~~##~~##~~~~~~......##....#######........................",
+      ".#.....................~~~~~###~#...........##.....###..........................",
+      ".......................~~~~~##~##.........................#..#..................",
+      "...........................~~~~~..........#####.....#.....#...............##....",
+      "............................~~~~.........######.................................",
       ".........................................#####.........###########..............",
       ".............................#...........#####...........#######..........###...",
       ".............##....###..###.........##########.............###...........#####..",
@@ -10777,8 +10860,8 @@ window.ROMEL = {
       "############......................##################################......................##############",
       "###############...................##################################......................##############",
       "###############...................##################################......................##############",
-      "###############........#..........########..###.......############........................##############",
-      "###############........#..........########..###.......############........................##############",
+      "###############........#..........########............############........................##############",
+      "###############........#..........########............############........................##############",
       "################.....###..........########..............########.................##....#################",
       "################...#####..........########..............########.................##..###################",
       "################...#####................................######...............###########################",
@@ -10805,66 +10888,66 @@ window.ROMEL = {
       { "X": 95.5, "Y": 17.5, "To": "grimtusk", "ToX": 40.5, "ToY": 5.5 }
     ],
     "Walls": [
-      "########################################..########....##########......##############################",
-      "########################################..########....##########......##############################",
-      "##################..............######....########....########..............########################",
-      "##################......#.......######....########....########..#...........########################",
-      "##########................................########....########......................################",
-      "##########................................########....########..........#...........################",
-      "########........................######....########....##########......#.#.............##############",
-      "########......#.................########..########....##########........##............##############",
-      "######....#.....#...............######....########....##########........##..............############",
-      "######..........................######....########....##########........................############",
-      "######..........................######......######........######........................############",
-      "######..........................######......######......................................############",
+      "########################################..~~~~~~~~....##########......##############################",
+      "########################################..~~~~~~~~....##########......##############################",
+      "##################..............######....~~~~~~~~....########..............########################",
+      "##################......#.......######....~~~~~~~~....########..#...........########################",
+      "##########................................~~~~~~~~....########......................################",
+      "##########................................~~~~~~~~....########..........#...........################",
+      "########........................######....~~~~~~~~....##########......#.#.............##############",
+      "########......#.................########..~~~~~~~~....##########........##............##############",
+      "######....#.....#...............######....~~~~~~~~....##########........##..............############",
+      "######..........................######....~~~~~~~~....##########........................############",
+      "######..........................######......~~~~~~........######........................############",
+      "######..........................######......~~~~~~......................................############",
       "####.........................#....####..................................................############",
       "####........................................................................###.........############",
       "############.................................................................##...................##",
       "############........................................................................................",
-      "############......................................####..............................................",
-      "############......................................####..............................................",
-      "############....................................########............................................",
-      "##....######....................................########............................................",
-      "##......####........................######......########............................................",
-      "##......####........................######......########............................................",
-      "##..............................##########........########....................##########..........##",
-      "##..............................##########........########....................##########..........##",
-      "##............................############........########....................##########.....###..##",
-      "##....###.....................############........########....................##########......##..##",
-      "....................######################........########....................##########......##..##",
-      "....................######################...###..########....................##########..........##",
-      "....................##############..............########....................########..............##",
-      "....................##############..........##..########....................########..............##",
-      "....................##############.....#....##..########....................########..............##",
-      "....................##############..........#...########....................########..............##",
-      "....................##########..................######......................########............####",
-      "....................##########..................######..........................................####",
+      "############......................................~~~~..............................................",
+      "############......................................~~~~..............................................",
+      "############....................................~~~~~~~~............................................",
+      "##....######....................................~~~~~~~~............................................",
+      "##......####........................######......~~~~~~~~............................................",
+      "##......####........................######......~~~~~~~~............................................",
+      "##..............................##########........~~~~~~~~....................##########..........##",
+      "##..............................##########........~~~~~~~~....................##########..........##",
+      "##............................############........~~~~~~~~....................##########.....###..##",
+      "##....###.....................############........~~~~~~~~....................##########......##..##",
+      "....................######################........~~~~~~~~....................##########......##..##",
+      "....................######################...###..~~~~~~~~....................##########..........##",
+      "....................##############..............~~~~~~~~....................########..............##",
+      "....................##############..........##..~~~~~~~~....................########..............##",
+      "....................##############.....#....##..~~~~~~~~....................########..............##",
+      "....................##############..........#...~~~~~~~~....................########..............##",
+      "....................##########..................~~~~~~......................########............####",
+      "....................##########..................~~~~~~..........................................####",
       "##..............................................................................................####",
       "##..............................................................................................####",
       "##............................................................####....................##############",
       "##............................................................####....................##############",
       "##..........................................................######..................################",
       "##........##................................................######..................################",
-      "##......######..................########....########........######..................################",
-      "##......######..................########....########........######..................########..######",
-      "........######..................########....########........######..................########..######",
-      "........######..................########....########........######..................########..######",
-      "##......######..................########....########.###....######...............#..########..######",
-      "##......######..................########....########............##............................######",
-      "##......######..................########....########........#...####...........#............########",
-      "##......######...............#..########....########......#.....####........................########",
-      "####....######..................########......########..........######..............#.....##########",
-      "####..#.######....##..............######......########..........######....................##########",
-      "######............##..............######......########..........######..................############",
-      "######............##..........................########..........######.#................############",
-      "########................................####....########........######..................############",
-      "########..........................#...#.####....########........######...........#......############",
-      "############............................####....########......########..................############",
-      "############....#................#......####....########......########..................############",
-      "################......................######....########....##############..........################",
-      "################......................######....########....##############.........#################",
-      "################..................##########....########....########################################",
-      "################..................##########....########....########################################"
+      "##......######..................########....~~~~~~~~........######..................################",
+      "##......######..................########....~~~~~~~~........######..................########..######",
+      "........######..................########....~~~~~~~~........######..................########..######",
+      "........######..................########....~~~~~~~~........######..................########..######",
+      "##......######..................########....~~~~~~~~.###....######...............#..########..######",
+      "##......######..................########....~~~~~~~~............##............................######",
+      "##......######..................########....~~~~~~~~........#...####...........#............########",
+      "##......######...............#..########....~~~~~~~~......#.....####........................########",
+      "####....######..................########......~~~~~~~~..........######..............#.....##########",
+      "####..#.######....##..............######......~~~~~~~~..........######....................##########",
+      "######............##..............######......~~~~~~~~..........######..................############",
+      "######............##..........................~~~~~~~~..........######.#................############",
+      "########................................####....~~~~~~~~........######..................############",
+      "########..........................#...#.####....~~~~~~~~........######...........#......############",
+      "############............................####....~~~~~~~~......########..................############",
+      "############....#................#......####....~~~~~~~~......########..................############",
+      "################......................######....~~~~~~~~....##############..........################",
+      "################......................######....~~~~~~~~....##############.........#################",
+      "################..................##########....~~~~~~~~....########################################",
+      "################..................##########....~~~~~~~~....########################################"
     ]
   },
   {
@@ -11786,7 +11869,8 @@ window.ROMEL = {
       { "Item": "slime_gel", "RateBasisPoints": 7000 },
       { "Item": "apple", "RateBasisPoints": 1500 },
       { "Item": "red_potion", "RateBasisPoints": 300 },
-      { "Item": "cotton_shirt_1", "RateBasisPoints": 100 }
+      { "Item": "cotton_shirt_1", "RateBasisPoints": 100 },
+      { "Item": "seal_orc_warlord", "RateBasisPoints": 100 }
     ],
     "Card": "green_slime_card",
     "Sprites": "GreenSlime"
@@ -11819,7 +11903,8 @@ window.ROMEL = {
       { "Item": "grape", "RateBasisPoints": 800 },
       { "Item": "blue_herb", "RateBasisPoints": 400 },
       { "Item": "sandals_1", "RateBasisPoints": 100 },
-      { "Item": "wand_1", "RateBasisPoints": 100 }
+      { "Item": "wand_1", "RateBasisPoints": 100 },
+      { "Item": "seal_orc_warlord", "RateBasisPoints": 100 }
     ],
     "Card": "blue_slime_card",
     "Sprites": "BlueSlime"
@@ -11852,7 +11937,8 @@ window.ROMEL = {
       { "Item": "blue_potion", "RateBasisPoints": 100 },
       { "Item": "cutter_1", "RateBasisPoints": 150 },
       { "Item": "composite_bow_1", "RateBasisPoints": 100 },
-      { "Item": "clip_1", "RateBasisPoints": 50 }
+      { "Item": "clip_1", "RateBasisPoints": 50 },
+      { "Item": "seal_orc_warlord", "RateBasisPoints": 100 }
     ],
     "Card": "goblin_card",
     "Sprites": "Goblin"
@@ -11888,7 +11974,8 @@ window.ROMEL = {
       { "Item": "falchion_1", "RateBasisPoints": 100 },
       { "Item": "chain_1", "RateBasisPoints": 100 },
       { "Item": "elunium", "RateBasisPoints": 200 },
-      { "Item": "oridecon", "RateBasisPoints": 100 }
+      { "Item": "oridecon", "RateBasisPoints": 100 },
+      { "Item": "seal_orc_warlord", "RateBasisPoints": 100 }
     ],
     "Card": "orc_card",
     "Sprites": "Orc"
@@ -11960,7 +12047,8 @@ window.ROMEL = {
       { "Item": "creeper_vine", "RateBasisPoints": 5000 },
       { "Item": "wild_greens", "RateBasisPoints": 2500 },
       { "Item": "green_herb", "RateBasisPoints": 800 },
-      { "Item": "yellow_potion", "RateBasisPoints": 200 }
+      { "Item": "yellow_potion", "RateBasisPoints": 200 },
+      { "Item": "seal_elder_oak", "RateBasisPoints": 100 }
     ],
     "Card": "creeperling_card",
     "Sprites": "Creeperling"
@@ -11992,7 +12080,8 @@ window.ROMEL = {
     "Drops": [
       { "Item": "spore_cap", "RateBasisPoints": 5000 },
       { "Item": "green_herb", "RateBasisPoints": 1000 },
-      { "Item": "yellow_potion", "RateBasisPoints": 250 }
+      { "Item": "yellow_potion", "RateBasisPoints": 250 },
+      { "Item": "seal_elder_oak", "RateBasisPoints": 100 }
     ],
     "Card": "predatory_mushroom_card",
     "Sprites": "PredatoryMushroom"
@@ -12025,7 +12114,8 @@ window.ROMEL = {
     "Drops": [
       { "Item": "rotten_bandage", "RateBasisPoints": 5000 },
       { "Item": "green_potion", "RateBasisPoints": 300 },
-      { "Item": "yellow_potion", "RateBasisPoints": 300 }
+      { "Item": "yellow_potion", "RateBasisPoints": 300 },
+      { "Item": "seal_elder_oak", "RateBasisPoints": 100 }
     ],
     "Card": "fungified_corpse_card",
     "Sprites": "FungifiedCorpse"
@@ -12060,7 +12150,8 @@ window.ROMEL = {
       { "Item": "creeper_vine", "RateBasisPoints": 6000 },
       { "Item": "wild_greens", "RateBasisPoints": 2500 },
       { "Item": "yellow_potion", "RateBasisPoints": 400 },
-      { "Item": "elunium", "RateBasisPoints": 50 }
+      { "Item": "elunium", "RateBasisPoints": 50 },
+      { "Item": "seal_elder_oak", "RateBasisPoints": 100 }
     ],
     "Card": "alpha_creeper_card",
     "Sprites": "AlphaCreeper"
@@ -12126,7 +12217,8 @@ window.ROMEL = {
     "Drops": [
       { "Item": "gnoll_tooth", "RateBasisPoints": 5000 },
       { "Item": "yellow_potion", "RateBasisPoints": 300 },
-      { "Item": "stiletto", "RateBasisPoints": 30 }
+      { "Item": "stiletto", "RateBasisPoints": 30 },
+      { "Item": "seal_centaur_king", "RateBasisPoints": 100 }
     ],
     "Card": "gnoll_card",
     "Sprites": "Gnoll"
@@ -12158,7 +12250,8 @@ window.ROMEL = {
     "Drops": [
       { "Item": "hyena_pelt", "RateBasisPoints": 5000 },
       { "Item": "prairie_chop", "RateBasisPoints": 2500 },
-      { "Item": "yellow_potion", "RateBasisPoints": 300 }
+      { "Item": "yellow_potion", "RateBasisPoints": 300 },
+      { "Item": "seal_centaur_king", "RateBasisPoints": 100 }
     ],
     "Card": "hyena_card",
     "Sprites": "Hyena"
@@ -12188,7 +12281,8 @@ window.ROMEL = {
     "Drops": [
       { "Item": "horseshoe", "RateBasisPoints": 5000 },
       { "Item": "yellow_potion", "RateBasisPoints": 400 },
-      { "Item": "crossbow_1", "RateBasisPoints": 50 }
+      { "Item": "crossbow_1", "RateBasisPoints": 50 },
+      { "Item": "seal_centaur_king", "RateBasisPoints": 100 }
     ],
     "Card": "centaur_card",
     "Sprites": "Centaur"
@@ -12224,7 +12318,8 @@ window.ROMEL = {
       { "Item": "prairie_chop", "RateBasisPoints": 2500 },
       { "Item": "yellow_potion", "RateBasisPoints": 500 },
       { "Item": "chain_mail_1", "RateBasisPoints": 50 },
-      { "Item": "oridecon", "RateBasisPoints": 50 }
+      { "Item": "oridecon", "RateBasisPoints": 50 },
+      { "Item": "seal_centaur_king", "RateBasisPoints": 100 }
     ],
     "Card": "wargo_card",
     "Sprites": "Wargo"
@@ -12421,7 +12516,7 @@ window.ROMEL = {
     "Id": "ghost",
     "DisplayName": "Wailing Ghost",
     "Level": 34,
-    "MaxHp": 1176,
+    "MaxHp": 1249,
     "Atk": 72,
     "Hit": 84,
     "Flee": 42,
@@ -12454,7 +12549,7 @@ window.ROMEL = {
     "Id": "zombie_warrior",
     "DisplayName": "Barrow Zombie",
     "Level": 36,
-    "MaxHp": 3290,
+    "MaxHp": 3905,
     "Atk": 76,
     "Hit": 88,
     "Flee": 44,
@@ -12463,8 +12558,8 @@ window.ROMEL = {
     "Element": "Undead",
     "ElementLevel": 2,
     "Race": "Undead",
-    "BaseExp": 926,
-    "JobExp": 1114,
+    "BaseExp": 1019,
+    "JobExp": 1225,
     "Mdef": 18,
     "Vit": 18,
     "Int": 12,
@@ -12479,7 +12574,8 @@ window.ROMEL = {
     "Drops": [
       { "Item": "rotten_flesh", "RateBasisPoints": 5000 },
       { "Item": "green_potion", "RateBasisPoints": 500 },
-      { "Item": "white_potion", "RateBasisPoints": 200 }
+      { "Item": "white_potion", "RateBasisPoints": 200 },
+      { "Item": "seal_barrow_warden", "RateBasisPoints": 100 }
     ],
     "Card": "zombie_warrior_card",
     "Sprites": "ZombieWarrior"
@@ -12488,7 +12584,7 @@ window.ROMEL = {
     "Id": "skeleton_mage",
     "DisplayName": "Skeleton Mage",
     "Level": 37,
-    "MaxHp": 2778,
+    "MaxHp": 3470,
     "Atk": 78,
     "Hit": 91,
     "Flee": 45,
@@ -12497,8 +12593,8 @@ window.ROMEL = {
     "Element": "Undead",
     "ElementLevel": 2,
     "Race": "Undead",
-    "BaseExp": 1433,
-    "JobExp": 689,
+    "BaseExp": 1505,
+    "JobExp": 723,
     "Mdef": 18,
     "Vit": 18,
     "Int": 12,
@@ -12513,7 +12609,8 @@ window.ROMEL = {
     "Drops": [
       { "Item": "cursed_page", "RateBasisPoints": 5000 },
       { "Item": "green_potion", "RateBasisPoints": 500 },
-      { "Item": "white_potion", "RateBasisPoints": 200 }
+      { "Item": "white_potion", "RateBasisPoints": 200 },
+      { "Item": "seal_barrow_warden", "RateBasisPoints": 100 }
     ],
     "Card": "skeleton_mage_card",
     "Sprites": "SkeletonMage"
@@ -12522,7 +12619,7 @@ window.ROMEL = {
     "Id": "zombie_bear",
     "DisplayName": "Zombie Bear",
     "Level": 39,
-    "MaxHp": 7512,
+    "MaxHp": 6880,
     "Atk": 94,
     "Hit": 96,
     "Flee": 47,
@@ -12548,7 +12645,8 @@ window.ROMEL = {
     "Drops": [
       { "Item": "bear_claw", "RateBasisPoints": 5000 },
       { "Item": "white_potion", "RateBasisPoints": 300 },
-      { "Item": "oridecon", "RateBasisPoints": 100 }
+      { "Item": "oridecon", "RateBasisPoints": 100 },
+      { "Item": "seal_barrow_warden", "RateBasisPoints": 100 }
     ],
     "Card": "zombie_bear_card",
     "Sprites": "ZombieBear"
@@ -12615,7 +12713,8 @@ window.ROMEL = {
     "Drops": [
       { "Item": "fox_fur", "RateBasisPoints": 5000 },
       { "Item": "frost_salmon", "RateBasisPoints": 2500 },
-      { "Item": "yellow_potion", "RateBasisPoints": 400 }
+      { "Item": "yellow_potion", "RateBasisPoints": 400 },
+      { "Item": "seal_frost_mother", "RateBasisPoints": 100 }
     ],
     "Card": "polar_fox_card",
     "Sprites": "PolarFox"
@@ -12624,7 +12723,7 @@ window.ROMEL = {
     "Id": "polar_bear",
     "DisplayName": "Polar Bear",
     "Level": 34,
-    "MaxHp": 3822,
+    "MaxHp": 4060,
     "Atk": 83,
     "Hit": 84,
     "Flee": 42,
@@ -12634,8 +12733,8 @@ window.ROMEL = {
     "ElementLevel": 2,
     "Size": "Large",
     "Race": "Brute",
-    "BaseExp": 1306,
-    "JobExp": 628,
+    "BaseExp": 1358,
+    "JobExp": 653,
     "Mdef": 8,
     "Vit": 17,
     "Int": 11,
@@ -12651,7 +12750,8 @@ window.ROMEL = {
       { "Item": "polar_pelt", "RateBasisPoints": 5000 },
       { "Item": "frost_salmon", "RateBasisPoints": 2500 },
       { "Item": "white_potion", "RateBasisPoints": 200 },
-      { "Item": "chain_mail_1", "RateBasisPoints": 50 }
+      { "Item": "chain_mail_1", "RateBasisPoints": 50 },
+      { "Item": "seal_frost_mother", "RateBasisPoints": 100 }
     ],
     "Card": "polar_bear_card",
     "Sprites": "PolarBear"
@@ -12660,7 +12760,7 @@ window.ROMEL = {
     "Id": "yeti",
     "DisplayName": "Yeti",
     "Level": 38,
-    "MaxHp": 7137,
+    "MaxHp": 6240,
     "Atk": 92,
     "Hit": 93,
     "Flee": 46,
@@ -12686,7 +12786,8 @@ window.ROMEL = {
     "Drops": [
       { "Item": "yeti_fur", "RateBasisPoints": 5000 },
       { "Item": "white_potion", "RateBasisPoints": 300 },
-      { "Item": "chain_mail_1", "RateBasisPoints": 100 }
+      { "Item": "chain_mail_1", "RateBasisPoints": 100 },
+      { "Item": "seal_frost_mother", "RateBasisPoints": 100 }
     ],
     "Card": "yeti_card",
     "Sprites": "Yeti"
@@ -12750,7 +12851,8 @@ window.ROMEL = {
     "Drops": [
       { "Item": "matted_fur", "RateBasisPoints": 5000 },
       { "Item": "green_herb", "RateBasisPoints": 800 },
-      { "Item": "yellow_potion", "RateBasisPoints": 200 }
+      { "Item": "yellow_potion", "RateBasisPoints": 200 },
+      { "Item": "seal_rat_king", "RateBasisPoints": 100 }
     ],
     "Card": "culvert_rat_card",
     "Sprites": "CulvertRat"
@@ -12780,7 +12882,11 @@ window.ROMEL = {
     "Aggressive": true,
     "AttackRange": 1,
     "AttackIntervalSeconds": 1.75,
-    "Drops": [{ "Item": "bat_wing", "RateBasisPoints": 5000 }, { "Item": "yellow_potion", "RateBasisPoints": 300 }],
+    "Drops": [
+      { "Item": "bat_wing", "RateBasisPoints": 5000 },
+      { "Item": "yellow_potion", "RateBasisPoints": 300 },
+      { "Item": "seal_rat_king", "RateBasisPoints": 100 }
+    ],
     "Card": "familiar_card",
     "Sprites": "Familiar"
   },
@@ -12813,7 +12919,8 @@ window.ROMEL = {
       { "Item": "scorpion_stinger", "RateBasisPoints": 5000 },
       { "Item": "scorpion_meat", "RateBasisPoints": 2500 },
       { "Item": "green_potion", "RateBasisPoints": 400 },
-      { "Item": "yellow_potion", "RateBasisPoints": 300 }
+      { "Item": "yellow_potion", "RateBasisPoints": 300 },
+      { "Item": "seal_rat_king", "RateBasisPoints": 100 }
     ],
     "Card": "sewer_scorpion_card",
     "Sprites": "SewerScorpion"
@@ -12848,7 +12955,8 @@ window.ROMEL = {
       { "Item": "gator_scale", "RateBasisPoints": 5000 },
       { "Item": "gator_tail", "RateBasisPoints": 2500 },
       { "Item": "yellow_potion", "RateBasisPoints": 400 },
-      { "Item": "elunium", "RateBasisPoints": 50 }
+      { "Item": "elunium", "RateBasisPoints": 50 },
+      { "Item": "seal_rat_king", "RateBasisPoints": 100 }
     ],
     "Card": "sewer_gator_card",
     "Sprites": "SewerGator"
@@ -12893,7 +13001,7 @@ window.ROMEL = {
     "Id": "grimtusk_scout",
     "DisplayName": "Grimtusk Scout",
     "Level": 41,
-    "MaxHp": 5040,
+    "MaxHp": 5034,
     "Atk": 86,
     "Hit": 100,
     "Flee": 49,
@@ -12901,8 +13009,8 @@ window.ROMEL = {
     "SoftDef": 29,
     "Element": "Earth",
     "Race": "DemiHuman",
-    "BaseExp": 1453,
-    "JobExp": 699,
+    "BaseExp": 1121,
+    "JobExp": 539,
     "Mdef": 10,
     "Vit": 20,
     "Int": 13,
@@ -12913,7 +13021,8 @@ window.ROMEL = {
     "AttackIntervalSeconds": 1.75,
     "Drops": [
       { "Item": "barbed_arrowhead", "RateBasisPoints": 5000 },
-      { "Item": "white_potion", "RateBasisPoints": 300 }
+      { "Item": "white_potion", "RateBasisPoints": 300 },
+      { "Item": "seal_grimtusk_warchief", "RateBasisPoints": 100 }
     ],
     "Card": "grimtusk_scout_card",
     "Sprites": "GrimtuskScout"
@@ -12922,18 +13031,18 @@ window.ROMEL = {
     "Id": "grimtusk_raider",
     "DisplayName": "Grimtusk Raider",
     "Level": 43,
-    "MaxHp": 6750,
+    "MaxHp": 7304,
     "Atk": 90,
     "Hit": 105,
     "Flee": 51,
-    "HardDef": 30,
+    "HardDef": 220,
     "SoftDef": 30,
     "Element": "Earth",
     "ElementLevel": 2,
     "Race": "DemiHuman",
-    "BaseExp": 1176,
-    "JobExp": 905,
-    "Mdef": 10,
+    "BaseExp": 1566,
+    "JobExp": 1205,
+    "Mdef": 8,
     "Vit": 21,
     "Int": 14,
     "Luk": 10,
@@ -12947,7 +13056,8 @@ window.ROMEL = {
     "Drops": [
       { "Item": "raider_buckle", "RateBasisPoints": 5000 },
       { "Item": "white_potion", "RateBasisPoints": 300 },
-      { "Item": "oridecon", "RateBasisPoints": 100 }
+      { "Item": "oridecon", "RateBasisPoints": 100 },
+      { "Item": "seal_grimtusk_warchief", "RateBasisPoints": 100 }
     ],
     "Card": "grimtusk_raider_card",
     "Sprites": "GrimtuskRaider"
@@ -12956,18 +13066,18 @@ window.ROMEL = {
     "Id": "dire_warg",
     "DisplayName": "Dire Warg",
     "Level": 45,
-    "MaxHp": 7956,
+    "MaxHp": 9270,
     "Atk": 108,
     "Hit": 110,
     "Flee": 53,
-    "HardDef": 32,
+    "HardDef": 15,
     "SoftDef": 32,
     "ElementLevel": 2,
     "Size": "Large",
     "Race": "Brute",
-    "BaseExp": 1156,
-    "JobExp": 890,
-    "Mdef": 11,
+    "BaseExp": 1683,
+    "JobExp": 1296,
+    "Mdef": 38,
     "Vit": 22,
     "Int": 15,
     "Luk": 11,
@@ -12982,7 +13092,8 @@ window.ROMEL = {
       { "Item": "dire_claw", "RateBasisPoints": 5000 },
       { "Item": "warg_steak", "RateBasisPoints": 2500 },
       { "Item": "white_potion", "RateBasisPoints": 300 },
-      { "Item": "elunium", "RateBasisPoints": 100 }
+      { "Item": "elunium", "RateBasisPoints": 100 },
+      { "Item": "seal_grimtusk_warchief", "RateBasisPoints": 100 }
     ],
     "Card": "dire_warg_card",
     "Sprites": "DireWarg"
@@ -12991,7 +13102,7 @@ window.ROMEL = {
     "Id": "grimtusk_berserker",
     "DisplayName": "Grimtusk Berserker",
     "Level": 47,
-    "MaxHp": 9945,
+    "MaxHp": 12133,
     "Atk": 113,
     "Hit": 115,
     "Flee": 55,
@@ -13001,8 +13112,8 @@ window.ROMEL = {
     "ElementLevel": 2,
     "Size": "Large",
     "Race": "DemiHuman",
-    "BaseExp": 916,
-    "JobExp": 1101,
+    "BaseExp": 1500,
+    "JobExp": 1803,
     "Mdef": 11,
     "Vit": 23,
     "Int": 15,
@@ -13017,7 +13128,8 @@ window.ROMEL = {
     "Drops": [
       { "Item": "grimtusk_banner", "RateBasisPoints": 5000 },
       { "Item": "white_potion", "RateBasisPoints": 400 },
-      { "Item": "oridecon", "RateBasisPoints": 150 }
+      { "Item": "oridecon", "RateBasisPoints": 150 },
+      { "Item": "seal_grimtusk_warchief", "RateBasisPoints": 100 }
     ],
     "Card": "grimtusk_berserker_card",
     "Sprites": "GrimtuskBerserker"
@@ -13068,7 +13180,7 @@ window.ROMEL = {
     "Id": "cactus_slime",
     "DisplayName": "Cactus Slime",
     "Level": 48,
-    "MaxHp": 6300,
+    "MaxHp": 7749,
     "Atk": 100,
     "Hit": 117,
     "Flee": 56,
@@ -13078,8 +13190,8 @@ window.ROMEL = {
     "ElementLevel": 2,
     "Size": "Small",
     "Race": "Plant",
-    "BaseExp": 914,
-    "JobExp": 1099,
+    "BaseExp": 879,
+    "JobExp": 1057,
     "Mdef": 12,
     "Vit": 24,
     "Int": 16,
@@ -13089,7 +13201,8 @@ window.ROMEL = {
     "Drops": [
       { "Item": "cactus_flower", "RateBasisPoints": 5000 },
       { "Item": "green_herb", "RateBasisPoints": 1500 },
-      { "Item": "white_potion", "RateBasisPoints": 300 }
+      { "Item": "white_potion", "RateBasisPoints": 300 },
+      { "Item": "seal_sandworm", "RateBasisPoints": 100 }
     ],
     "Card": "cactus_slime_card",
     "Sprites": "CactusSlime"
@@ -13098,17 +13211,17 @@ window.ROMEL = {
     "Id": "giant_scorpion",
     "DisplayName": "Giant Scorpion",
     "Level": 49,
-    "MaxHp": 8100,
+    "MaxHp": 10044,
     "Atk": 102,
     "Hit": 120,
     "Flee": 57,
-    "HardDef": 34,
+    "HardDef": 220,
     "SoftDef": 34,
     "Element": "Fire",
     "Race": "Insect",
-    "BaseExp": 1140,
-    "JobExp": 877,
-    "Mdef": 12,
+    "BaseExp": 1142,
+    "JobExp": 879,
+    "Mdef": 8,
     "Vit": 24,
     "Int": 16,
     "Luk": 12,
@@ -13122,7 +13235,8 @@ window.ROMEL = {
       { "Item": "chitin_plate", "RateBasisPoints": 5000 },
       { "Item": "scorpion_meat", "RateBasisPoints": 2500 },
       { "Item": "green_potion", "RateBasisPoints": 800 },
-      { "Item": "white_potion", "RateBasisPoints": 300 }
+      { "Item": "white_potion", "RateBasisPoints": 300 },
+      { "Item": "seal_sandworm", "RateBasisPoints": 100 }
     ],
     "Card": "giant_scorpion_card",
     "Sprites": "GiantScorpion"
@@ -13131,7 +13245,7 @@ window.ROMEL = {
     "Id": "coyote",
     "DisplayName": "Coyote",
     "Level": 51,
-    "MaxHp": 8550,
+    "MaxHp": 10773,
     "Atk": 106,
     "Hit": 124,
     "Flee": 59,
@@ -13139,8 +13253,8 @@ window.ROMEL = {
     "SoftDef": 36,
     "Element": "Fire",
     "Race": "Brute",
-    "BaseExp": 1142,
-    "JobExp": 879,
+    "BaseExp": 1547,
+    "JobExp": 1191,
     "Mdef": 12,
     "Vit": 25,
     "Int": 17,
@@ -13155,7 +13269,8 @@ window.ROMEL = {
     "Drops": [
       { "Item": "coyote_hide", "RateBasisPoints": 5000 },
       { "Item": "raw_meat", "RateBasisPoints": 3000 },
-      { "Item": "white_potion", "RateBasisPoints": 400 }
+      { "Item": "white_potion", "RateBasisPoints": 400 },
+      { "Item": "seal_sandworm", "RateBasisPoints": 100 }
     ],
     "Card": "coyote_card",
     "Sprites": "Coyote"
@@ -13164,18 +13279,18 @@ window.ROMEL = {
     "Id": "desert_serpent",
     "DisplayName": "Desert Serpent",
     "Level": 53,
-    "MaxHp": 9000,
-    "Atk": 110,
+    "MaxHp": 11520,
+    "Atk": 112,
     "Hit": 129,
     "Flee": 61,
-    "HardDef": 37,
+    "HardDef": 15,
     "SoftDef": 37,
     "Element": "Poison",
     "ElementLevel": 2,
     "Race": "Brute",
-    "BaseExp": 1376,
-    "JobExp": 662,
-    "Mdef": 13,
+    "BaseExp": 1428,
+    "JobExp": 687,
+    "Mdef": 38,
     "Vit": 26,
     "Int": 17,
     "Luk": 13,
@@ -13189,7 +13304,8 @@ window.ROMEL = {
     "Drops": [
       { "Item": "serpent_scale", "RateBasisPoints": 5000 },
       { "Item": "green_potion", "RateBasisPoints": 800 },
-      { "Item": "white_potion", "RateBasisPoints": 400 }
+      { "Item": "white_potion", "RateBasisPoints": 400 },
+      { "Item": "seal_sandworm", "RateBasisPoints": 100 }
     ],
     "Card": "desert_serpent_card",
     "Sprites": "DesertSerpent"
@@ -13198,18 +13314,18 @@ window.ROMEL = {
     "Id": "dune_elemental",
     "DisplayName": "Dune Elemental",
     "Level": 55,
-    "MaxHp": 12285,
-    "Atk": 131,
+    "MaxHp": 15970,
+    "Atk": 137,
     "Hit": 134,
     "Flee": 63,
-    "HardDef": 38,
+    "HardDef": 220,
     "SoftDef": 38,
     "Element": "Earth",
     "ElementLevel": 3,
     "Size": "Large",
-    "BaseExp": 1155,
-    "JobExp": 889,
-    "Mdef": 13,
+    "BaseExp": 1603,
+    "JobExp": 1234,
+    "Mdef": 8,
     "Vit": 27,
     "Int": 18,
     "Luk": 13,
@@ -13220,7 +13336,8 @@ window.ROMEL = {
     "Drops": [
       { "Item": "sandstone_shard", "RateBasisPoints": 5000 },
       { "Item": "elunium", "RateBasisPoints": 200 },
-      { "Item": "oridecon", "RateBasisPoints": 150 }
+      { "Item": "oridecon", "RateBasisPoints": 150 },
+      { "Item": "seal_sandworm", "RateBasisPoints": 100 }
     ],
     "Card": "dune_elemental_card",
     "Sprites": "DuneElemental"
@@ -13271,19 +13388,19 @@ window.ROMEL = {
     "Id": "tomb_scarab",
     "DisplayName": "Tomb Scarab",
     "Level": 57,
-    "MaxHp": 7920,
-    "Atk": 118,
+    "MaxHp": 10454,
+    "Atk": 127,
     "Hit": 139,
     "Flee": 65,
-    "HardDef": 40,
+    "HardDef": 220,
     "SoftDef": 40,
     "Element": "Wind",
     "ElementLevel": 2,
     "Size": "Small",
     "Race": "Insect",
-    "BaseExp": 933,
-    "JobExp": 1121,
-    "Mdef": 14,
+    "BaseExp": 1089,
+    "JobExp": 1308,
+    "Mdef": 8,
     "Vit": 28,
     "Int": 19,
     "Luk": 14,
@@ -13292,7 +13409,8 @@ window.ROMEL = {
     "Drops": [
       { "Item": "scarab_gear", "RateBasisPoints": 5000 },
       { "Item": "oridecon", "RateBasisPoints": 200 },
-      { "Item": "white_potion", "RateBasisPoints": 400 }
+      { "Item": "white_potion", "RateBasisPoints": 400 },
+      { "Item": "seal_mummy_king", "RateBasisPoints": 100 }
     ],
     "Card": "tomb_scarab_card",
     "Sprites": "TombScarab"
@@ -13301,18 +13419,18 @@ window.ROMEL = {
     "Id": "lesser_mummy",
     "DisplayName": "Lesser Mummy",
     "Level": 59,
-    "MaxHp": 10350,
-    "Atk": 122,
+    "MaxHp": 13869,
+    "Atk": 135,
     "Hit": 144,
     "Flee": 67,
-    "HardDef": 41,
+    "HardDef": 15,
     "SoftDef": 41,
     "Element": "Undead",
     "ElementLevel": 2,
     "Race": "Undead",
-    "BaseExp": 1180,
-    "JobExp": 908,
-    "Mdef": 29,
+    "BaseExp": 1645,
+    "JobExp": 1266,
+    "Mdef": 38,
     "Vit": 29,
     "Int": 19,
     "Luk": 14,
@@ -13326,7 +13444,8 @@ window.ROMEL = {
     "Drops": [
       { "Item": "ancient_bandage", "RateBasisPoints": 5000 },
       { "Item": "panacea", "RateBasisPoints": 300 },
-      { "Item": "white_potion", "RateBasisPoints": 500 }
+      { "Item": "white_potion", "RateBasisPoints": 500 },
+      { "Item": "seal_mummy_king", "RateBasisPoints": 100 }
     ],
     "Card": "lesser_mummy_card",
     "Sprites": "LesserMummy"
@@ -13335,18 +13454,18 @@ window.ROMEL = {
     "Id": "tomb_cultist",
     "DisplayName": "Tomb Cultist",
     "Level": 61,
-    "MaxHp": 10800,
-    "Atk": 129,
+    "MaxHp": 14634,
+    "Atk": 146,
     "Hit": 148,
     "Flee": 69,
-    "HardDef": 43,
+    "HardDef": 15,
     "SoftDef": 43,
     "Element": "Shadow",
     "ElementLevel": 2,
     "Race": "DemiHuman",
-    "BaseExp": 1195,
-    "JobExp": 920,
-    "Mdef": 15,
+    "BaseExp": 1617,
+    "JobExp": 1245,
+    "Mdef": 38,
     "Vit": 30,
     "Int": 20,
     "Luk": 15,
@@ -13360,7 +13479,8 @@ window.ROMEL = {
     "Drops": [
       { "Item": "cult_medallion", "RateBasisPoints": 5000 },
       { "Item": "blue_potion", "RateBasisPoints": 100 },
-      { "Item": "white_potion", "RateBasisPoints": 500 }
+      { "Item": "white_potion", "RateBasisPoints": 500 },
+      { "Item": "seal_mummy_king", "RateBasisPoints": 100 }
     ],
     "Card": "tomb_cultist_card",
     "Sprites": "TombCultist"
@@ -13369,19 +13489,19 @@ window.ROMEL = {
     "Id": "tomb_gargoyle",
     "DisplayName": "Tomb Gargoyle",
     "Level": 63,
-    "MaxHp": 14625,
-    "Atk": 151,
+    "MaxHp": 19963,
+    "Atk": 175,
     "Hit": 153,
     "Flee": 71,
-    "HardDef": 44,
+    "HardDef": 220,
     "SoftDef": 44,
     "Element": "Earth",
     "ElementLevel": 3,
     "Size": "Large",
     "Race": "Demon",
-    "BaseExp": 1453,
-    "JobExp": 699,
-    "Mdef": 31,
+    "BaseExp": 1814,
+    "JobExp": 873,
+    "Mdef": 8,
     "Vit": 31,
     "Int": 21,
     "Luk": 15,
@@ -13395,7 +13515,8 @@ window.ROMEL = {
     "Drops": [
       { "Item": "gargoyle_stone", "RateBasisPoints": 5000 },
       { "Item": "elunium", "RateBasisPoints": 250 },
-      { "Item": "white_potion", "RateBasisPoints": 500 }
+      { "Item": "white_potion", "RateBasisPoints": 500 },
+      { "Item": "seal_mummy_king", "RateBasisPoints": 100 }
     ],
     "Card": "tomb_gargoyle_card",
     "Sprites": "TombGargoyle"
@@ -13449,16 +13570,16 @@ window.ROMEL = {
     "Id": "pumpkin_horror",
     "DisplayName": "Pumpkin Horror",
     "Level": 64,
-    "MaxHp": 11475,
-    "Atk": 133,
+    "MaxHp": 15721,
+    "Atk": 156,
     "Hit": 156,
     "Flee": 72,
     "HardDef": 45,
     "SoftDef": 45,
     "Element": "Shadow",
     "Race": "Plant",
-    "BaseExp": 1464,
-    "JobExp": 704,
+    "BaseExp": 1644,
+    "JobExp": 790,
     "Mdef": 16,
     "Vit": 32,
     "Int": 21,
@@ -13472,7 +13593,8 @@ window.ROMEL = {
     "AttackIntervalSeconds": 1.75,
     "Drops": [
       { "Item": "pumpkin_pulp", "RateBasisPoints": 5000 },
-      { "Item": "white_potion", "RateBasisPoints": 500 }
+      { "Item": "white_potion", "RateBasisPoints": 500 },
+      { "Item": "seal_headless_horseman", "RateBasisPoints": 100 }
     ],
     "Card": "pumpkin_horror_card",
     "Sprites": "PumpkinHorror"
@@ -13481,19 +13603,19 @@ window.ROMEL = {
     "Id": "grave_giant",
     "DisplayName": "Grave Giant",
     "Level": 66,
-    "MaxHp": 15502,
-    "Atk": 157,
+    "MaxHp": 21393,
+    "Atk": 188,
     "Hit": 160,
     "Flee": 74,
-    "HardDef": 46,
+    "HardDef": 15,
     "SoftDef": 46,
     "Element": "Undead",
     "ElementLevel": 2,
     "Size": "Large",
     "Race": "Undead",
-    "BaseExp": 1239,
-    "JobExp": 954,
-    "Mdef": 33,
+    "BaseExp": 1370,
+    "JobExp": 1055,
+    "Mdef": 38,
     "Vit": 33,
     "Int": 22,
     "Luk": 16,
@@ -13506,7 +13628,8 @@ window.ROMEL = {
     "Drops": [
       { "Item": "grave_soil", "RateBasisPoints": 5000 },
       { "Item": "white_potion", "RateBasisPoints": 500 },
-      { "Item": "elunium", "RateBasisPoints": 250 }
+      { "Item": "elunium", "RateBasisPoints": 250 },
+      { "Item": "seal_headless_horseman", "RateBasisPoints": 100 }
     ],
     "Card": "grave_giant_card",
     "Sprites": "GraveGiant"
@@ -13515,16 +13638,16 @@ window.ROMEL = {
     "Id": "wraith",
     "DisplayName": "Wraith",
     "Level": 68,
-    "MaxHp": 4950,
-    "Atk": 140,
+    "MaxHp": 6880,
+    "Atk": 172,
     "Hit": 165,
     "Flee": 76,
     "HardDef": 48,
     "SoftDef": 48,
     "Element": "Ghost",
     "Race": "Undead",
-    "BaseExp": 1006,
-    "JobExp": 1210,
+    "BaseExp": 1439,
+    "JobExp": 1731,
     "Mdef": 34,
     "Vit": 34,
     "Int": 22,
@@ -13539,7 +13662,8 @@ window.ROMEL = {
     "Drops": [
       { "Item": "wraith_shade", "RateBasisPoints": 5000 },
       { "Item": "panacea", "RateBasisPoints": 400 },
-      { "Item": "white_potion", "RateBasisPoints": 500 }
+      { "Item": "white_potion", "RateBasisPoints": 500 },
+      { "Item": "seal_headless_horseman", "RateBasisPoints": 100 }
     ],
     "Card": "wraith_card",
     "Sprites": "Wraith"
@@ -13548,18 +13672,18 @@ window.ROMEL = {
     "Id": "undead_knight",
     "DisplayName": "Undead Knight",
     "Level": 70,
-    "MaxHp": 12825,
-    "Atk": 144,
+    "MaxHp": 17955,
+    "Atk": 180,
     "Hit": 170,
     "Flee": 78,
-    "HardDef": 49,
+    "HardDef": 220,
     "SoftDef": 49,
     "Element": "Shadow",
     "ElementLevel": 3,
     "Race": "Undead",
-    "BaseExp": 1279,
-    "JobExp": 984,
-    "Mdef": 35,
+    "BaseExp": 1965,
+    "JobExp": 1512,
+    "Mdef": 8,
     "Vit": 35,
     "Int": 23,
     "Luk": 17,
@@ -13570,7 +13694,8 @@ window.ROMEL = {
     "Drops": [
       { "Item": "dented_helm", "RateBasisPoints": 5000 },
       { "Item": "oridecon", "RateBasisPoints": 250 },
-      { "Item": "slim_white_potion", "RateBasisPoints": 300 }
+      { "Item": "slim_white_potion", "RateBasisPoints": 300 },
+      { "Item": "seal_headless_horseman", "RateBasisPoints": 100 }
     ],
     "Card": "undead_knight_card",
     "Sprites": "UndeadKnight"
@@ -13622,8 +13747,8 @@ window.ROMEL = {
     "Id": "spectre",
     "DisplayName": "Spectre",
     "Level": 71,
-    "MaxHp": 5220,
-    "Atk": 146,
+    "MaxHp": 7308,
+    "Atk": 185,
     "Hit": 172,
     "Flee": 79,
     "HardDef": 50,
@@ -13631,8 +13756,8 @@ window.ROMEL = {
     "Element": "Ghost",
     "ElementLevel": 2,
     "Race": "Demon",
-    "BaseExp": 1031,
-    "JobExp": 1240,
+    "BaseExp": 1365,
+    "JobExp": 1642,
     "Mdef": 35,
     "Vit": 35,
     "Int": 23,
@@ -13647,7 +13772,8 @@ window.ROMEL = {
     "Drops": [
       { "Item": "spectral_orb", "RateBasisPoints": 5000 },
       { "Item": "slim_white_potion", "RateBasisPoints": 300 },
-      { "Item": "blue_potion", "RateBasisPoints": 100 }
+      { "Item": "blue_potion", "RateBasisPoints": 100 },
+      { "Item": "seal_lich", "RateBasisPoints": 100 }
     ],
     "Card": "spectre_card",
     "Sprites": "Spectre"
@@ -13656,18 +13782,18 @@ window.ROMEL = {
     "Id": "headless_skeleton",
     "DisplayName": "Headless Skeleton",
     "Level": 73,
-    "MaxHp": 13500,
-    "Atk": 150,
+    "MaxHp": 18900,
+    "Atk": 194,
     "Hit": 177,
     "Flee": 81,
-    "HardDef": 51,
+    "HardDef": 220,
     "SoftDef": 51,
     "Element": "Undead",
     "ElementLevel": 3,
     "Race": "Undead",
-    "BaseExp": 1573,
-    "JobExp": 757,
-    "Mdef": 36,
+    "BaseExp": 1271,
+    "JobExp": 612,
+    "Mdef": 8,
     "Vit": 36,
     "Int": 24,
     "Luk": 18,
@@ -13677,7 +13803,8 @@ window.ROMEL = {
     "Drops": [
       { "Item": "cracked_ribcage", "RateBasisPoints": 5000 },
       { "Item": "slim_white_potion", "RateBasisPoints": 300 },
-      { "Item": "oridecon", "RateBasisPoints": 250 }
+      { "Item": "oridecon", "RateBasisPoints": 250 },
+      { "Item": "seal_lich", "RateBasisPoints": 100 }
     ],
     "Card": "headless_skeleton_card",
     "Sprites": "HeadlessSkeleton"
@@ -13686,18 +13813,18 @@ window.ROMEL = {
     "Id": "ancient_vampire",
     "DisplayName": "Ancient Vampire",
     "Level": 75,
-    "MaxHp": 13950,
-    "Atk": 154,
+    "MaxHp": 19530,
+    "Atk": 203,
     "Hit": 182,
     "Flee": 83,
-    "HardDef": 52,
+    "HardDef": 15,
     "SoftDef": 52,
     "Element": "Shadow",
     "ElementLevel": 3,
     "Race": "Demon",
-    "BaseExp": 1333,
-    "JobExp": 1026,
-    "Mdef": 37,
+    "BaseExp": 1636,
+    "JobExp": 1259,
+    "Mdef": 38,
     "Vit": 37,
     "Int": 25,
     "Luk": 18,
@@ -13710,7 +13837,8 @@ window.ROMEL = {
     "AttackIntervalSeconds": 1.75,
     "Drops": [
       { "Item": "vampire_fang", "RateBasisPoints": 5000 },
-      { "Item": "slim_white_potion", "RateBasisPoints": 400 }
+      { "Item": "slim_white_potion", "RateBasisPoints": 400 },
+      { "Item": "seal_lich", "RateBasisPoints": 100 }
     ],
     "Card": "ancient_vampire_card",
     "Sprites": "AncientVampire"
@@ -13719,18 +13847,18 @@ window.ROMEL = {
     "Id": "grim_reaper",
     "DisplayName": "Grim Reaper",
     "Level": 77,
-    "MaxHp": 18720,
-    "Atk": 182,
+    "MaxHp": 26208,
+    "Atk": 242,
     "Hit": 187,
     "Flee": 85,
-    "HardDef": 54,
+    "HardDef": 15,
     "SoftDef": 54,
     "Element": "Shadow",
     "ElementLevel": 3,
     "Size": "Large",
     "Race": "Demon",
-    "BaseExp": 1356,
-    "JobExp": 1044,
+    "BaseExp": 2871,
+    "JobExp": 2210,
     "Mdef": 38,
     "Vit": 38,
     "Int": 25,
@@ -13745,7 +13873,8 @@ window.ROMEL = {
     "Drops": [
       { "Item": "broken_sickle", "RateBasisPoints": 5000 },
       { "Item": "slim_white_potion", "RateBasisPoints": 400 },
-      { "Item": "elunium", "RateBasisPoints": 300 }
+      { "Item": "elunium", "RateBasisPoints": 300 },
+      { "Item": "seal_lich", "RateBasisPoints": 100 }
     ],
     "Card": "grim_reaper_card",
     "Sprites": "GrimReaper"
@@ -13796,17 +13925,17 @@ window.ROMEL = {
     "Id": "orb_sentinel",
     "DisplayName": "Orb Sentinel",
     "Level": 77,
-    "MaxHp": 11520,
-    "Atk": 158,
+    "MaxHp": 16128,
+    "Atk": 210,
     "Hit": 187,
     "Flee": 85,
-    "HardDef": 54,
+    "HardDef": 15,
     "SoftDef": 54,
     "Element": "Wind",
     "ElementLevel": 3,
-    "BaseExp": 1627,
-    "JobExp": 783,
-    "Mdef": 19,
+    "BaseExp": 1586,
+    "JobExp": 763,
+    "Mdef": 38,
     "Vit": 38,
     "Int": 25,
     "Luk": 19,
@@ -13815,7 +13944,8 @@ window.ROMEL = {
     "AttackIntervalSeconds": 1.75,
     "Drops": [
       { "Item": "arcane_lens", "RateBasisPoints": 5000 },
-      { "Item": "slim_white_potion", "RateBasisPoints": 400 }
+      { "Item": "slim_white_potion", "RateBasisPoints": 400 },
+      { "Item": "seal_supreme_necromancer", "RateBasisPoints": 100 }
     ],
     "Card": "orb_sentinel_card",
     "Sprites": "OrbSentinel"
@@ -13824,16 +13954,16 @@ window.ROMEL = {
     "Id": "mimic",
     "DisplayName": "Mimic",
     "Level": 79,
-    "MaxHp": 14850,
-    "Atk": 162,
+    "MaxHp": 20790,
+    "Atk": 218,
     "Hit": 192,
     "Flee": 87,
-    "HardDef": 55,
+    "HardDef": 220,
     "SoftDef": 55,
     "ElementLevel": 2,
-    "BaseExp": 1104,
-    "JobExp": 1328,
-    "Mdef": 19,
+    "BaseExp": 1753,
+    "JobExp": 2108,
+    "Mdef": 8,
     "Vit": 39,
     "Int": 26,
     "Luk": 19,
@@ -13848,7 +13978,8 @@ window.ROMEL = {
       { "Item": "mimic_tongue", "RateBasisPoints": 5000 },
       { "Item": "elunium", "RateBasisPoints": 500 },
       { "Item": "oridecon", "RateBasisPoints": 500 },
-      { "Item": "slim_white_potion", "RateBasisPoints": 800 }
+      { "Item": "slim_white_potion", "RateBasisPoints": 800 },
+      { "Item": "seal_supreme_necromancer", "RateBasisPoints": 100 }
     ],
     "Card": "mimic_card",
     "Sprites": "Mimic"
@@ -13857,18 +13988,18 @@ window.ROMEL = {
     "Id": "demonologist",
     "DisplayName": "Demonologist",
     "Level": 81,
-    "MaxHp": 15300,
-    "Atk": 167,
+    "MaxHp": 21420,
+    "Atk": 226,
     "Hit": 196,
     "Flee": 89,
-    "HardDef": 57,
+    "HardDef": 15,
     "SoftDef": 57,
     "Element": "Fire",
     "ElementLevel": 3,
     "Race": "DemiHuman",
-    "BaseExp": 1404,
-    "JobExp": 1081,
-    "Mdef": 20,
+    "BaseExp": 2152,
+    "JobExp": 1657,
+    "Mdef": 38,
     "Vit": 40,
     "Int": 27,
     "Luk": 20,
@@ -13882,7 +14013,8 @@ window.ROMEL = {
     "Drops": [
       { "Item": "demon_grimoire", "RateBasisPoints": 5000 },
       { "Item": "slim_white_potion", "RateBasisPoints": 500 },
-      { "Item": "blue_potion", "RateBasisPoints": 150 }
+      { "Item": "blue_potion", "RateBasisPoints": 150 },
+      { "Item": "seal_supreme_necromancer", "RateBasisPoints": 100 }
     ],
     "Card": "demonologist_card",
     "Sprites": "Demonologist"
@@ -13891,18 +14023,18 @@ window.ROMEL = {
     "Id": "dark_priest",
     "DisplayName": "Dark Priest",
     "Level": 83,
-    "MaxHp": 15750,
-    "Atk": 172,
+    "MaxHp": 22050,
+    "Atk": 235,
     "Hit": 201,
     "Flee": 91,
-    "HardDef": 58,
+    "HardDef": 15,
     "SoftDef": 58,
     "Element": "Shadow",
     "ElementLevel": 3,
     "Race": "Demon",
-    "BaseExp": 1428,
-    "JobExp": 1099,
-    "Mdef": 41,
+    "BaseExp": 1953,
+    "JobExp": 1503,
+    "Mdef": 38,
     "Vit": 41,
     "Int": 27,
     "Luk": 20,
@@ -13916,7 +14048,8 @@ window.ROMEL = {
     "Drops": [
       { "Item": "bone_rosary", "RateBasisPoints": 5000 },
       { "Item": "slim_white_potion", "RateBasisPoints": 500 },
-      { "Item": "panacea", "RateBasisPoints": 500 }
+      { "Item": "panacea", "RateBasisPoints": 500 },
+      { "Item": "seal_supreme_necromancer", "RateBasisPoints": 100 }
     ],
     "Card": "dark_priest_card",
     "Sprites": "DarkPriest"
@@ -13925,19 +14058,19 @@ window.ROMEL = {
     "Id": "brain_slayer",
     "DisplayName": "Brain Slayer",
     "Level": 85,
-    "MaxHp": 21060,
-    "Atk": 204,
+    "MaxHp": 29484,
+    "Atk": 282,
     "Hit": 206,
     "Flee": 93,
-    "HardDef": 60,
+    "HardDef": 15,
     "SoftDef": 60,
     "Element": "Water",
     "ElementLevel": 3,
     "Size": "Large",
     "Race": "Demon",
-    "BaseExp": 1453,
-    "JobExp": 1118,
-    "Mdef": 42,
+    "BaseExp": 2254,
+    "JobExp": 1735,
+    "Mdef": 38,
     "Vit": 42,
     "Int": 28,
     "Luk": 21,
@@ -13951,7 +14084,8 @@ window.ROMEL = {
     "Drops": [
       { "Item": "preserved_brain", "RateBasisPoints": 5000 },
       { "Item": "slim_white_potion", "RateBasisPoints": 500 },
-      { "Item": "oridecon", "RateBasisPoints": 400 }
+      { "Item": "oridecon", "RateBasisPoints": 400 },
+      { "Item": "seal_supreme_necromancer", "RateBasisPoints": 100 }
     ],
     "Card": "brain_slayer_card",
     "Sprites": "BrainSlayer"
@@ -14003,8 +14137,8 @@ window.ROMEL = {
     "Id": "snow_wolf",
     "DisplayName": "Snow Wolf",
     "Level": 85,
-    "MaxHp": 16200,
-    "Atk": 177,
+    "MaxHp": 22680,
+    "Atk": 244,
     "Hit": 206,
     "Flee": 93,
     "HardDef": 60,
@@ -14012,8 +14146,8 @@ window.ROMEL = {
     "Element": "Water",
     "ElementLevel": 2,
     "Race": "Brute",
-    "BaseExp": 1744,
-    "JobExp": 838,
+    "BaseExp": 1783,
+    "JobExp": 856,
     "Mdef": 21,
     "Vit": 42,
     "Int": 28,
@@ -14028,7 +14162,8 @@ window.ROMEL = {
     "Drops": [
       { "Item": "ice_fang", "RateBasisPoints": 5000 },
       { "Item": "warg_steak", "RateBasisPoints": 2500 },
-      { "Item": "slim_white_potion", "RateBasisPoints": 500 }
+      { "Item": "slim_white_potion", "RateBasisPoints": 500 },
+      { "Item": "seal_garm", "RateBasisPoints": 100 }
     ],
     "Card": "snow_wolf_card",
     "Sprites": "SnowWolf"
@@ -14037,16 +14172,16 @@ window.ROMEL = {
     "Id": "evil_snowman",
     "DisplayName": "Evil Snowman",
     "Level": 87,
-    "MaxHp": 13320,
-    "Atk": 182,
+    "MaxHp": 18648,
+    "Atk": 251,
     "Hit": 211,
     "Flee": 95,
     "HardDef": 61,
     "SoftDef": 61,
     "Element": "Water",
     "ElementLevel": 3,
-    "BaseExp": 1183,
-    "JobExp": 1422,
+    "BaseExp": 1369,
+    "JobExp": 1646,
     "Mdef": 21,
     "Vit": 43,
     "Int": 29,
@@ -14059,7 +14194,8 @@ window.ROMEL = {
     "AttackIntervalSeconds": 1.75,
     "Drops": [
       { "Item": "frozen_heart", "RateBasisPoints": 5000 },
-      { "Item": "slim_white_potion", "RateBasisPoints": 500 }
+      { "Item": "slim_white_potion", "RateBasisPoints": 500 },
+      { "Item": "seal_garm", "RateBasisPoints": 100 }
     ],
     "Card": "evil_snowman_card",
     "Sprites": "EvilSnowman"
@@ -14068,19 +14204,19 @@ window.ROMEL = {
     "Id": "wild_reindeer",
     "DisplayName": "Wild Reindeer",
     "Level": 88,
-    "MaxHp": 21938,
-    "Atk": 213,
+    "MaxHp": 30713,
+    "Atk": 294,
     "Hit": 213,
     "Flee": 96,
-    "HardDef": 62,
+    "HardDef": 220,
     "SoftDef": 62,
     "Element": "Water",
     "ElementLevel": 2,
     "Size": "Large",
     "Race": "Brute",
-    "BaseExp": 1492,
-    "JobExp": 1148,
-    "Mdef": 22,
+    "BaseExp": 1803,
+    "JobExp": 1387,
+    "Mdef": 8,
     "Vit": 44,
     "Int": 29,
     "Luk": 22,
@@ -14094,7 +14230,8 @@ window.ROMEL = {
       { "Item": "curved_antler", "RateBasisPoints": 5000 },
       { "Item": "venison", "RateBasisPoints": 2500 },
       { "Item": "slim_white_potion", "RateBasisPoints": 500 },
-      { "Item": "oridecon", "RateBasisPoints": 400 }
+      { "Item": "oridecon", "RateBasisPoints": 400 },
+      { "Item": "seal_garm", "RateBasisPoints": 100 }
     ],
     "Card": "wild_reindeer_card",
     "Sprites": "WildReindeer"
@@ -14103,8 +14240,8 @@ window.ROMEL = {
     "Id": "frost_werewolf",
     "DisplayName": "Frost Werewolf",
     "Level": 90,
-    "MaxHp": 22522,
-    "Atk": 219,
+    "MaxHp": 31531,
+    "Atk": 302,
     "Hit": 218,
     "Flee": 98,
     "HardDef": 63,
@@ -14113,8 +14250,8 @@ window.ROMEL = {
     "ElementLevel": 4,
     "Size": "Large",
     "Race": "Brute",
-    "BaseExp": 1517,
-    "JobExp": 1168,
+    "BaseExp": 2176,
+    "JobExp": 1675,
     "Mdef": 22,
     "Vit": 45,
     "Int": 30,
@@ -14129,7 +14266,8 @@ window.ROMEL = {
     "Drops": [
       { "Item": "frost_tail", "RateBasisPoints": 5000 },
       { "Item": "slim_white_potion", "RateBasisPoints": 500 },
-      { "Item": "elunium", "RateBasisPoints": 400 }
+      { "Item": "elunium", "RateBasisPoints": 400 },
+      { "Item": "seal_garm", "RateBasisPoints": 100 }
     ],
     "Card": "frost_werewolf_card",
     "Sprites": "FrostWerewolf"
@@ -14181,16 +14319,16 @@ window.ROMEL = {
     "Id": "myst_case",
     "DisplayName": "Living Present",
     "Level": 89,
-    "MaxHp": 17100,
-    "Atk": 188,
+    "MaxHp": 23940,
+    "Atk": 259,
     "Hit": 216,
     "Flee": 97,
-    "HardDef": 62,
+    "HardDef": 220,
     "SoftDef": 62,
     "ElementLevel": 3,
-    "BaseExp": 1504,
-    "JobExp": 1158,
-    "Mdef": 22,
+    "BaseExp": 1277,
+    "JobExp": 983,
+    "Mdef": 8,
     "Vit": 44,
     "Int": 29,
     "Luk": 22,
@@ -14200,7 +14338,8 @@ window.ROMEL = {
     "Drops": [
       { "Item": "box_wrapper", "RateBasisPoints": 5000 },
       { "Item": "slim_white_potion", "RateBasisPoints": 600 },
-      { "Item": "elunium", "RateBasisPoints": 400 }
+      { "Item": "elunium", "RateBasisPoints": 400 },
+      { "Item": "seal_krampus", "RateBasisPoints": 100 }
     ],
     "Card": "myst_case_card",
     "Sprites": "MystCase"
@@ -14209,18 +14348,18 @@ window.ROMEL = {
     "Id": "cookie",
     "DisplayName": "Cookie",
     "Level": 90,
-    "MaxHp": 13860,
-    "Atk": 190,
+    "MaxHp": 19404,
+    "Atk": 262,
     "Hit": 218,
     "Flee": 98,
-    "HardDef": 63,
+    "HardDef": 15,
     "SoftDef": 63,
     "ElementLevel": 3,
     "Size": "Small",
     "Race": "DemiHuman",
-    "BaseExp": 1214,
-    "JobExp": 1460,
-    "Mdef": 22,
+    "BaseExp": 1139,
+    "JobExp": 1369,
+    "Mdef": 38,
     "Vit": 45,
     "Int": 30,
     "Luk": 22,
@@ -14228,7 +14367,8 @@ window.ROMEL = {
     "AttackIntervalSeconds": 1.75,
     "Drops": [
       { "Item": "christmas_socks", "RateBasisPoints": 5000 },
-      { "Item": "slim_white_potion", "RateBasisPoints": 600 }
+      { "Item": "slim_white_potion", "RateBasisPoints": 600 },
+      { "Item": "seal_krampus", "RateBasisPoints": 100 }
     ],
     "Card": "cookie_card",
     "Sprites": "Cookie"
@@ -14237,17 +14377,17 @@ window.ROMEL = {
     "Id": "teddy_bear",
     "DisplayName": "Teddy Bear",
     "Level": 91,
-    "MaxHp": 14040,
-    "Atk": 193,
+    "MaxHp": 19656,
+    "Atk": 266,
     "Hit": 220,
     "Flee": 99,
-    "HardDef": 64,
+    "HardDef": 15,
     "SoftDef": 64,
     "ElementLevel": 3,
     "Size": "Small",
-    "BaseExp": 1836,
-    "JobExp": 884,
-    "Mdef": 22,
+    "BaseExp": 1679,
+    "JobExp": 809,
+    "Mdef": 38,
     "Vit": 45,
     "Int": 30,
     "Luk": 22,
@@ -14259,7 +14399,8 @@ window.ROMEL = {
     "AttackIntervalSeconds": 1.75,
     "Drops": [
       { "Item": "cotton_stuffing", "RateBasisPoints": 5000 },
-      { "Item": "slim_white_potion", "RateBasisPoints": 600 }
+      { "Item": "slim_white_potion", "RateBasisPoints": 600 },
+      { "Item": "seal_krampus", "RateBasisPoints": 100 }
     ],
     "Card": "teddy_bear_card",
     "Sprites": "TeddyBear"
@@ -14268,17 +14409,17 @@ window.ROMEL = {
     "Id": "cruiser",
     "DisplayName": "Toy Soldier",
     "Level": 92,
-    "MaxHp": 12798,
-    "Atk": 196,
+    "MaxHp": 17917,
+    "Atk": 270,
     "Hit": 223,
     "Flee": 100,
-    "HardDef": 64,
+    "HardDef": 220,
     "SoftDef": 64,
     "ElementLevel": 3,
     "Size": "Small",
-    "BaseExp": 1544,
-    "JobExp": 1188,
-    "Mdef": 23,
+    "BaseExp": 2018,
+    "JobExp": 1553,
+    "Mdef": 8,
     "Vit": 46,
     "Int": 30,
     "Luk": 23,
@@ -14288,7 +14429,8 @@ window.ROMEL = {
     "Drops": [
       { "Item": "garland", "RateBasisPoints": 5000 },
       { "Item": "slim_white_potion", "RateBasisPoints": 600 },
-      { "Item": "oridecon", "RateBasisPoints": 400 }
+      { "Item": "oridecon", "RateBasisPoints": 400 },
+      { "Item": "seal_krampus", "RateBasisPoints": 100 }
     ],
     "Card": "cruiser_card",
     "Sprites": "Cruiser"
@@ -14340,17 +14482,17 @@ window.ROMEL = {
     "Id": "zipper_bear",
     "DisplayName": "Torn Teddy",
     "Level": 93,
-    "MaxHp": 18000,
-    "Atk": 199,
+    "MaxHp": 25200,
+    "Atk": 275,
     "Hit": 225,
     "Flee": 101,
-    "HardDef": 65,
+    "HardDef": 220,
     "SoftDef": 65,
     "Element": "Shadow",
     "ElementLevel": 3,
-    "BaseExp": 1246,
-    "JobExp": 1498,
-    "Mdef": 23,
+    "BaseExp": 2168,
+    "JobExp": 2606,
+    "Mdef": 8,
     "Vit": 46,
     "Int": 31,
     "Luk": 23,
@@ -14363,7 +14505,8 @@ window.ROMEL = {
     "AttackIntervalSeconds": 1.75,
     "Drops": [
       { "Item": "zipper", "RateBasisPoints": 5000 },
-      { "Item": "slim_white_potion", "RateBasisPoints": 600 }
+      { "Item": "slim_white_potion", "RateBasisPoints": 600 },
+      { "Item": "seal_stormy_knight", "RateBasisPoints": 100 }
     ],
     "Card": "zipper_bear_card",
     "Sprites": "ZipperBear"
@@ -14372,8 +14515,8 @@ window.ROMEL = {
     "Id": "christmas_cookie",
     "DisplayName": "Christmas Cookie",
     "Level": 94,
-    "MaxHp": 14580,
-    "Atk": 202,
+    "MaxHp": 20412,
+    "Atk": 279,
     "Hit": 228,
     "Flee": 102,
     "HardDef": 66,
@@ -14382,8 +14525,8 @@ window.ROMEL = {
     "ElementLevel": 3,
     "Size": "Small",
     "Race": "DemiHuman",
-    "BaseExp": 1884,
-    "JobExp": 906,
+    "BaseExp": 1988,
+    "JobExp": 956,
     "Mdef": 23,
     "Vit": 47,
     "Int": 31,
@@ -14394,7 +14537,8 @@ window.ROMEL = {
     "Drops": [
       { "Item": "gingerbread_crumb", "RateBasisPoints": 5000 },
       { "Item": "slim_white_potion", "RateBasisPoints": 600 },
-      { "Item": "mastela_fruit", "RateBasisPoints": 150 }
+      { "Item": "mastela_fruit", "RateBasisPoints": 150 },
+      { "Item": "seal_stormy_knight", "RateBasisPoints": 100 }
     ],
     "Card": "christmas_cookie_card",
     "Sprites": "ChristmasCookie"
@@ -14403,19 +14547,19 @@ window.ROMEL = {
     "Id": "candy_slime",
     "DisplayName": "Candy Slime",
     "Level": 95,
-    "MaxHp": 14760,
-    "Atk": 205,
+    "MaxHp": 20664,
+    "Atk": 283,
     "Hit": 230,
     "Flee": 103,
-    "HardDef": 66,
+    "HardDef": 15,
     "SoftDef": 66,
     "Element": "Poison",
     "ElementLevel": 3,
     "Size": "Small",
     "Race": "Plant",
-    "BaseExp": 1583,
-    "JobExp": 1218,
-    "Mdef": 23,
+    "BaseExp": 1412,
+    "JobExp": 1088,
+    "Mdef": 38,
     "Vit": 47,
     "Int": 31,
     "Luk": 23,
@@ -14427,7 +14571,8 @@ window.ROMEL = {
     "Drops": [
       { "Item": "candy_cane", "RateBasisPoints": 5000 },
       { "Item": "slim_white_potion", "RateBasisPoints": 600 },
-      { "Item": "mastela_fruit", "RateBasisPoints": 150 }
+      { "Item": "mastela_fruit", "RateBasisPoints": 150 },
+      { "Item": "seal_stormy_knight", "RateBasisPoints": 100 }
     ],
     "Card": "candy_slime_card",
     "Sprites": "CandySlime"
@@ -14436,19 +14581,19 @@ window.ROMEL = {
     "Id": "carat",
     "DisplayName": "Gem Thief",
     "Level": 96,
-    "MaxHp": 14940,
-    "Atk": 208,
+    "MaxHp": 20916,
+    "Atk": 287,
     "Hit": 232,
     "Flee": 104,
-    "HardDef": 67,
+    "HardDef": 220,
     "SoftDef": 67,
     "Element": "Wind",
     "ElementLevel": 3,
     "Size": "Small",
     "Race": "Demon",
-    "BaseExp": 1597,
-    "JobExp": 1229,
-    "Mdef": 48,
+    "BaseExp": 2059,
+    "JobExp": 1584,
+    "Mdef": 8,
     "Vit": 48,
     "Int": 32,
     "Luk": 24,
@@ -14461,7 +14606,8 @@ window.ROMEL = {
     "Drops": [
       { "Item": "carat_diamond", "RateBasisPoints": 5000 },
       { "Item": "slim_white_potion", "RateBasisPoints": 600 },
-      { "Item": "blue_potion", "RateBasisPoints": 200 }
+      { "Item": "blue_potion", "RateBasisPoints": 200 },
+      { "Item": "seal_stormy_knight", "RateBasisPoints": 100 }
     ],
     "Card": "carat_card",
     "Sprites": "Carat"
@@ -14509,12 +14655,84 @@ window.ROMEL = {
     "Sprites": "StormyKnight"
   }
 ],
+"mount_milestones": [
+  { "Mounts": 4, "Speed": 5 },
+  { "Mounts": 8, "Speed": 5 },
+  { "Mounts": 12, "Speed": 5 }
+],
+"mounts": [
+  { "Id": "horse", "Name": "Horse", "Bonus": { "MaxHp": 10 }, "Quest": "side_mount" },
+  { "Id": "goat", "Name": "Goat", "Bonus": { "MaxSp": 4 }, "Seller": "stablemaster", "Zeny": 40000 },
+  {
+    "Id": "wargo",
+    "Name": "Wargo",
+    "Bonus": { "Atk": 1, "Matk": 1 },
+    "Monster": "wargo",
+    "Saddle": "wargo_saddle",
+    "Item": "saddled_wargo",
+    "CatchPercent": 10
+  },
+  {
+    "Id": "polar_bear",
+    "Name": "Polar Bear",
+    "Bonus": { "MaxHp": 20 },
+    "Monster": "polar_bear",
+    "Saddle": "bear_saddle",
+    "Item": "saddled_bear",
+    "CatchPercent": 8
+  },
+  {
+    "Id": "camel",
+    "Name": "Camel",
+    "Bonus": { "MaxHp": 20 },
+    "Seller": "tool_dealer_camp",
+    "Costs": [{ "Item": "cactus_flower", "Count": 60 }, { "Item": "coyote_hide", "Count": 60 }]
+  },
+  { "Id": "ostrich", "Name": "Ostrich", "Bonus": { "Flee": 1 }, "Seller": "stablemaster", "Zeny": 250000 },
+  {
+    "Id": "magic_carpet",
+    "Name": "Magic Carpet",
+    "Bonus": { "Atk": 1, "Matk": 1 },
+    "Goal": 3,
+    "StrongBoss": "mummy_king"
+  },
+  {
+    "Id": "giant_snail",
+    "Name": "Giant Snail",
+    "Bonus": { "MaxSp": 8 },
+    "Goal": 22,
+    "Count": "Dishes"
+  },
+  {
+    "Id": "tiger",
+    "Name": "Tiger",
+    "Bonus": { "Atk": 1, "Matk": 1 },
+    "Goal": 30,
+    "Count": "TowerFloor"
+  },
+  {
+    "Id": "bicycle",
+    "Name": "Bicycle",
+    "Bonus": { "Hit": 1 },
+    "Seller": "craftsman_gingerbread",
+    "Zeny": 150000,
+    "Costs": [{ "Item": "zipper", "Count": 100 }, { "Item": "carat_diamond", "Count": 50 }]
+  },
+  { "Id": "unicorn", "Name": "Unicorn", "Bonus": { "MaxHp": 25 }, "Goal": 50, "Count": "Cards" },
+  {
+    "Id": "war_horse",
+    "Name": "War Horse",
+    "Bonus": { "Atk": 1, "Matk": 1 },
+    "Seller": "stablemaster",
+    "Zeny": 3000000
+  }
+],
 "npcs": [
   {
     "Id": "guide",
     "Name": "Guide Fabio",
     "Roles": "Guide",
-    "Sprites": "npc_halfling",
+    "Sprites": "npc_halfling_explorer",
     "Map": "southgate",
     "X": 36.5,
     "Y": 36.5,
@@ -14524,7 +14742,7 @@ window.ROMEL = {
     "Id": "job_master",
     "Name": "Job Master Fung",
     "Roles": "JobMaster",
-    "Sprites": "npc_dwarf",
+    "Sprites": "npc_captain",
     "Map": "southgate",
     "X": 35.5,
     "Y": 38.5,
@@ -14534,7 +14752,7 @@ window.ROMEL = {
     "Id": "tool_dealer",
     "Name": "Peddler Chris",
     "Roles": "ToolDealer",
-    "Sprites": "npc_elf",
+    "Sprites": "npc_elf_explorer",
     "Map": "southgate",
     "X": 53.5,
     "Y": 39.5,
@@ -14564,7 +14782,7 @@ window.ROMEL = {
     "Id": "craftsman",
     "Name": "Craftsman Robin",
     "Roles": "Craftsman",
-    "Sprites": "npc_dwarf",
+    "Sprites": "npc_dwarf_red",
     "Map": "southgate",
     "X": 34.5,
     "Y": 44.5,
@@ -14594,7 +14812,7 @@ window.ROMEL = {
     "Id": "captain",
     "Name": "Captain Aldric",
     "Roles": "Guide",
-    "Sprites": "npc_dwarf",
+    "Sprites": "npc_captain",
     "Map": "highcrest",
     "X": 45.5,
     "Y": 24.5,
@@ -14604,7 +14822,7 @@ window.ROMEL = {
     "Id": "ranger",
     "Name": "Ranger Wyn",
     "Roles": "Guide",
-    "Sprites": "npc_elf",
+    "Sprites": "npc_elf_scarf",
     "Map": "highcrest",
     "X": 43.5,
     "Y": 44.5,
@@ -14624,7 +14842,7 @@ window.ROMEL = {
     "Id": "tool_dealer_highcrest",
     "Name": "Peddler Bram",
     "Roles": "ToolDealer",
-    "Sprites": "npc_halfling",
+    "Sprites": "npc_halfling_explorer",
     "Map": "highcrest",
     "X": 55.5,
     "Y": 37.5,
@@ -14654,7 +14872,7 @@ window.ROMEL = {
     "Id": "craftsman_highcrest",
     "Name": "Craftsman Vera",
     "Roles": "Craftsman",
-    "Sprites": "npc_elf",
+    "Sprites": "npc_elf_green",
     "Map": "highcrest",
     "X": 62.5,
     "Y": 29.5,
@@ -14664,7 +14882,7 @@ window.ROMEL = {
     "Id": "guild_master",
     "Name": "Guild Master Orin",
     "Roles": "JobMaster",
-    "Sprites": "npc_dwarf",
+    "Sprites": "npc_dwarf_gold",
     "Map": "highcrest",
     "X": 23.5,
     "Y": 44.5,
@@ -14734,7 +14952,7 @@ window.ROMEL = {
     "Id": "tool_dealer_camp",
     "Name": "Quartermaster Bram",
     "Roles": "Guide, ToolDealer",
-    "Sprites": "npc_dwarf",
+    "Sprites": "npc_dwarf_explorer",
     "Map": "sunscorch",
     "X": 10.5,
     "Y": 43.5,
@@ -14754,7 +14972,7 @@ window.ROMEL = {
     "Id": "exchange",
     "Name": "Clerk Cream",
     "Roles": "Exchange",
-    "Sprites": "npc_halfling",
+    "Sprites": "npc_halfling_blue",
     "Map": "southgate",
     "X": 51.5,
     "Y": 36.5,
@@ -14764,7 +14982,7 @@ window.ROMEL = {
     "Id": "exchange_highcrest",
     "Name": "Clerk Odette",
     "Roles": "Exchange",
-    "Sprites": "npc_halfling",
+    "Sprites": "npc_halfling_blue",
     "Map": "highcrest",
     "X": 38.5,
     "Y": 20.5,
@@ -14774,7 +14992,7 @@ window.ROMEL = {
     "Id": "exchange_gingerbread",
     "Name": "Clerk Perrin",
     "Roles": "Exchange",
-    "Sprites": "npc_halfling",
+    "Sprites": "npc_halfling_blue",
     "Map": "gingerbread",
     "X": 34.5,
     "Y": 17.5,
@@ -14814,7 +15032,7 @@ window.ROMEL = {
     "Id": "digger_barrow",
     "Name": "Digger Wren",
     "Roles": "Guide",
-    "Sprites": "npc_dwarf",
+    "Sprites": "npc_dwarf_explorer",
     "Map": "barrow1",
     "X": 42.5,
     "Y": 14.5,
@@ -14844,7 +15062,7 @@ window.ROMEL = {
     "Id": "relic_hunter_barrow",
     "Name": "Relic Hunter Sable",
     "Roles": "Guide",
-    "Sprites": "npc_halfling",
+    "Sprites": "npc_halfling_scarf",
     "Map": "barrow3",
     "X": 39.5,
     "Y": 22.5,
@@ -14959,6 +15177,46 @@ window.ROMEL = {
     "X": 43.5,
     "Y": 56.5,
     "Greeting": "Fifty floors. Nobody knows who built it."
+  },
+  {
+    "Id": "stablemaster",
+    "Name": "Stablemaster Hedda",
+    "Roles": "Guide",
+    "Sprites": "npc_furrier",
+    "Map": "highcrest",
+    "X": 48.5,
+    "Y": 17.5,
+    "Greeting": "Why walk?"
+  },
+  {
+    "Id": "kafra_sunscorch",
+    "Name": "Waykeeper Lena",
+    "Roles": "Kafra",
+    "Sprites": "npc_dwarf_yellow",
+    "Map": "sunscorch",
+    "X": 12.5,
+    "Y": 45.5,
+    "Greeting": "Storage or teleport?"
+  },
+  {
+    "Id": "kafra_graveyard",
+    "Name": "Waykeeper Livia",
+    "Roles": "Kafra",
+    "Sprites": "npc_dwarf_yellow",
+    "Map": "graveyard",
+    "X": 49.5,
+    "Y": 43.5,
+    "Greeting": "Storage or teleport?"
+  },
+  {
+    "Id": "kafra_barrow",
+    "Name": "Waykeeper Nora",
+    "Roles": "Kafra",
+    "Sprites": "npc_dwarf_yellow",
+    "Map": "barrow1",
+    "X": 32.5,
+    "Y": 13.5,
+    "Greeting": "Storage or teleport?"
   }
 ],
 "pets": [
@@ -15052,7 +15310,7 @@ window.ROMEL = {
   {
     "Id": "q_stats",
     "Title": "Stronger More",
-    "Description": "You have stat points! Open the Stats menu (S) to spend them. We also recommend where you should put them.",
+    "Description": "Spend all your stat points: Stats (S), Recommended, Confirm.",
     "Type": "SpendStatPoint",
     "GuideMonsterId": "green_slime",
     "Items": [{ "Item": "red_potion", "Count": 3 }]
@@ -15155,7 +15413,7 @@ window.ROMEL = {
   {
     "Id": "q_album",
     "Title": "Monster Album",
-    "Description": "Fill your monster album with cards dropped by monsters. They drop full cards rarely and shards that can be combined into cards more often. Open the Album (C), combine your Green Slime card shards, and deposit it for a permanent bonus.",
+    "Description": "Fill your monster album with cards dropped by monsters. They drop full cards rarely and shards that can be combined into cards more often. Open the Album (C), combine your Green Slime card shards, and deposit it for a bonus.",
     "Type": "DepositCard",
     "GuideMonsterId": "green_slime",
     "BaseExp": 300,
@@ -16697,7 +16955,7 @@ window.ROMEL = {
   {
     "Id": "Weapon3",
     "Rates": [100, 100, 100, 100, 100, 60, 50, 20, 20, 19],
-    "PowerPercent": [4, 8, 12, 16, 20, 25, 30, 33, 36, 40],
+    "PowerPercent": [8, 16, 24, 32, 39, 45, 50, 54, 57, 60],
     "Fee": 5000,
     "Material": "oridecon",
     "SafeMaterials": [0, 0, 0, 0, 0, 10, 15, 25, 50, 85],
@@ -16706,11 +16964,98 @@ window.ROMEL = {
   {
     "Id": "Weapon4",
     "Rates": [100, 100, 100, 100, 60, 40, 40, 20, 20, 9],
-    "PowerPercent": [4, 8, 12, 16, 20, 25, 30, 33, 36, 40],
+    "PowerPercent": [10, 20, 30, 40, 48, 55, 61, 66, 70, 74],
     "Fee": 20000,
     "Material": "oridecon",
     "SafeMaterials": [0, 0, 0, 0, 9, 10, 15, 25, 50, 85],
     "SafeZeny": [0, 0, 0, 0, 200000, 220000, 470000, 910000, 1650000, 2740000]
+  }
+],
+"releases": [
+  {
+    "Version": "0.3.0",
+    "Date": "2026-12-27",
+    "Changes": "New: strong bosses. Normal monsters rarely drop a seal, which opens a fight with the strong version of their map's boss, for you alone. Red on the ground is danger, green is safe.\nA boss always drops its seal until you have beaten its strong version once. After the Orc Warlord, a side quest shows you how.\nWeapons and refining count for much more from level 40 on, and monsters have more HP from level 34 on. The best place to train is no longer the same for every class.\nNew: the job change is a quest as soon as your job level is high enough, with a Go button.\nSecond jobs start stronger: 10 skill points instead of 3 and a +5 weapon. Who has one already gets the missing 7 points.\nThe recommended builds plan every skill point.\nOrbcaller, Cataclyst and Fatedealer: Fire, Cold and Lightning Bolt go to level 15, and there are three new skills: Thick Skull, Weak Spot and Marked Cards. No point has to go into the other elements any more.\nLucky Draw also throws Spirit Bolts where they hurt more. Whoever has used up the free skill reset gets another in these three classes.\nMonsters more than 5 levels below you give less EXP, so your own level is the best place to train. Their loot and cards stay the same.\nThe stat point quest is done when all your points are spent.\nNew: mounts. From level 20 Stablemaster Hedda in Romelstead gives you a horse, and you get on by yourself on longer walks. There are twelve to collect: see Mounts in the Album.\nNew: Waykeepers in the Sunscorch Desert, the Hollow Graveyard and Old Barrow B1.\nNew: side quests from Romelstead on show you the Exchange, crafting, upgrades, cards in gear and pets.\nThe leaderboard and the tower's records of any class say which class everybody is.\nAlbum: cards are sorted by map, those you have not deposited are grey, and there is a search and a filter.\nAlbum: a deposited card can be taken out again. Its bonus goes and the card is back in your bag.\nAlbum: dishes are sorted by cooking station. Search stars=3 for those of 3 stars.\nFixed: an update no longer resets your sound, zoom, keys and other options. Most of what the last one reset comes back by itself.\nFixed: a warg in Grimtusk Hold no longer hides in the trees of the south-west corner.\nFixed: a Map Warp or Town Warp used while walking stops you at once, without pulling you back.\nTrees and the roofs of towns fade while they cover you or your fight, and the quest panel folds to one line.\nBig numbers have commas.\nNew: a yellow arrow points at where you are walking, on the ground, the minimap and the area map, and the World Map shows which map you are going to.\nThe way to another map is a fade to black with its name and a tip.\nCraftsmen show what beats your gear first, how much better it is, and what you can make right now.\nShops and craftsmen have a search box, and craftsmen a button for each kind of gear.\nSell spare gear also sells plain gear 15 or more levels below you, unless it beats what you wear.\nPicking something from a full bag, shop or storage no longer stutters.\nThe townspeople have put some clothes on.\nThe Skills window opens on your latest job, and all skill icons look alike.\nThe cooking window shows your gold.\nNew: this list. The version at the title opens it.\nCoin Blast: the coins fly out of the chest and bounce off the target."
+  },
+  {
+    "Version": "0.2.0",
+    "Date": "2026-12-26",
+    "Changes": "Walls and obstacles now stop every attack, yours and the monsters'. Water can be shot across.\nWith a wall in the way, you and the monsters walk around it. Stand in place leaves monsters behind walls alone.\nTower: every monster attacks once you are within 6 tiles and it sees you.\nTower: the next floor waits until you choose a blessing, on auto too.\nTower: only floors you have cleared can be skipped.\nTower: the green portal where you come in is the way out.\nExchange: with its window closed, a sale can take a minute to show."
+  },
+  { "Version": "0.1.0", "Date": "2026-12-25", "Changes": "Romel is open to everybody." }
+],
+"side_quests": [
+  {
+    "Id": "side_exchange",
+    "Title": "Buy Low, Sell High",
+    "Description": "Trade with other players here: buy from Lv 20, sell from Lv 30.",
+    "Type": "TalkTo",
+    "TargetId": "exchange_highcrest",
+    "TurnInNpcId": "exchange_highcrest",
+    "Town": "highcrest",
+    "BaseExp": 500,
+    "JobExp": 250,
+    "Zeny": 1000
+  },
+  {
+    "Id": "side_craft",
+    "Title": "Made to Order",
+    "Description": "Bring me loot and gold, and I'll make you gear no shop has.",
+    "Type": "Craft",
+    "TargetId": "craftsman_highcrest",
+    "Town": "highcrest",
+    "MinLevel": 20,
+    "Zeny": 2000
+  },
+  {
+    "Id": "side_seal",
+    "Title": "Round Two",
+    "Description": "Use the Warlord's Seal in your bag (I) here in Southgate Fields, and beat the strong Orc Warlord. Best from Lv 20.",
+    "Type": "BeatStrongBoss",
+    "TargetId": "guide",
+    "GuideMonsterId": "orc_warlord",
+    "Town": "southgate",
+    "BaseExp": 500,
+    "JobExp": 250,
+    "Zeny": 2000
+  },
+  {
+    "Id": "side_upgrade",
+    "Title": "Better Than New",
+    "Description": "Upgrade a crafted piece with loot and gold in the Equipment window (E).",
+    "Type": "Upgrade",
+    "Town": "highcrest",
+    "Zeny": 2000
+  },
+  {
+    "Id": "side_card",
+    "Title": "Ace Up Your Sleeve",
+    "Description": "Put a card into a piece with a free slot in the Equipment window (E). It stays in.",
+    "Type": "InsertCard",
+    "Town": "highcrest",
+    "Zeny": 2000
+  },
+  {
+    "Id": "side_pet",
+    "Title": "Good Company",
+    "Description": "Buy a Honey Jar, weaken a Creeperling and press Catch, then use the egg in your bag (I).",
+    "Type": "OwnPet",
+    "TargetId": "tool_dealer_highcrest",
+    "Town": "highcrest",
+    "MinLevel": 20,
+    "Items": [{ "Item": "pet_food", "Count": 5 }]
+  },
+  {
+    "Id": "side_mount",
+    "Title": "Four Legs Are Faster",
+    "Description": "This Horse needs somebody to ride it. On long ways you get on by yourself (R).",
+    "Type": "TalkTo",
+    "TargetId": "stablemaster",
+    "TurnInNpcId": "stablemaster",
+    "Town": "highcrest",
+    "MinLevel": 20,
+    "BaseExp": 500,
+    "JobExp": 250
   }
 ],
 "skills": [
@@ -16875,48 +17220,51 @@ window.ROMEL = {
     "Id": "FireBolt",
     "Name": "Fire Bolt",
     "Job": "Mage",
+    "MaxLevel": 15,
     "Kind": "Magic",
     "Area": "Single",
     "Element": "Fire",
     "Numbers": {
-      "SpCost": [10, 13, 16, 19, 22, 28, 34, 40, 46, 52],
-      "DamagePercent": [100, 200, 300, 400, 500, 600, 700, 800, 900, 1000],
-      "CastSeconds": [0.3, 0.44, 0.59, 0.73, 0.88, 1.02, 1.17, 1.31, 1.46, 1.6],
-      "AfterCastDelaySeconds": [0.4, 0.46, 0.51, 0.57, 0.62, 0.68, 0.73, 0.79, 0.84, 0.9],
+      "SpCost": [10, 13, 16, 19, 22, 28, 34, 40, 46, 52, 54, 56, 58, 60, 62],
+      "DamagePercent": [100, 200, 300, 400, 500, 600, 700, 800, 900, 1000, 1040, 1080, 1120, 1160, 1200],
+      "CastSeconds": [0.3, 0.44, 0.59, 0.73, 0.88, 1.02, 1.17, 1.31, 1.46, 1.6, 1.6, 1.6, 1.6, 1.6, 1.6],
+      "AfterCastDelaySeconds": [0.4, 0.46, 0.51, 0.57, 0.62, 0.68, 0.73, 0.79, 0.84, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9],
       "Range": 9,
-      "FlatDamage": [0, 5, 10, 20, 30, 50, 70, 95, 120, 150]
+      "FlatDamage": [0, 5, 10, 20, 30, 50, 70, 95, 120, 150, 160, 170, 180, 190, 200]
     }
   },
   {
     "Id": "ColdBolt",
     "Name": "Cold Bolt",
     "Job": "Mage",
+    "MaxLevel": 15,
     "Kind": "Magic",
     "Area": "Single",
     "Element": "Water",
     "Numbers": {
-      "SpCost": [10, 13, 16, 19, 22, 28, 34, 40, 46, 52],
-      "DamagePercent": [100, 200, 300, 400, 500, 600, 700, 800, 900, 1000],
-      "CastSeconds": [0.3, 0.44, 0.59, 0.73, 0.88, 1.02, 1.17, 1.31, 1.46, 1.6],
-      "AfterCastDelaySeconds": [0.4, 0.46, 0.51, 0.57, 0.62, 0.68, 0.73, 0.79, 0.84, 0.9],
+      "SpCost": [10, 13, 16, 19, 22, 28, 34, 40, 46, 52, 54, 56, 58, 60, 62],
+      "DamagePercent": [100, 200, 300, 400, 500, 600, 700, 800, 900, 1000, 1040, 1080, 1120, 1160, 1200],
+      "CastSeconds": [0.3, 0.44, 0.59, 0.73, 0.88, 1.02, 1.17, 1.31, 1.46, 1.6, 1.6, 1.6, 1.6, 1.6, 1.6],
+      "AfterCastDelaySeconds": [0.4, 0.46, 0.51, 0.57, 0.62, 0.68, 0.73, 0.79, 0.84, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9],
       "Range": 9,
-      "FlatDamage": [0, 5, 10, 20, 30, 50, 70, 95, 120, 150]
+      "FlatDamage": [0, 5, 10, 20, 30, 50, 70, 95, 120, 150, 160, 170, 180, 190, 200]
     }
   },
   {
     "Id": "LightningBolt",
     "Name": "Lightning Bolt",
     "Job": "Mage",
+    "MaxLevel": 15,
     "Kind": "Magic",
     "Area": "Single",
     "Element": "Wind",
     "Numbers": {
-      "SpCost": [10, 13, 16, 19, 22, 28, 34, 40, 46, 52],
-      "DamagePercent": [100, 200, 300, 400, 500, 600, 700, 800, 900, 1000],
-      "CastSeconds": [0.3, 0.44, 0.59, 0.73, 0.88, 1.02, 1.17, 1.31, 1.46, 1.6],
-      "AfterCastDelaySeconds": [0.4, 0.46, 0.51, 0.57, 0.62, 0.68, 0.73, 0.79, 0.84, 0.9],
+      "SpCost": [10, 13, 16, 19, 22, 28, 34, 40, 46, 52, 54, 56, 58, 60, 62],
+      "DamagePercent": [100, 200, 300, 400, 500, 600, 700, 800, 900, 1000, 1040, 1080, 1120, 1160, 1200],
+      "CastSeconds": [0.3, 0.44, 0.59, 0.73, 0.88, 1.02, 1.17, 1.31, 1.46, 1.6, 1.6, 1.6, 1.6, 1.6, 1.6],
+      "AfterCastDelaySeconds": [0.4, 0.46, 0.51, 0.57, 0.62, 0.68, 0.73, 0.79, 0.84, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9],
       "Range": 9,
-      "FlatDamage": [0, 5, 10, 20, 30, 50, 70, 95, 120, 150],
+      "FlatDamage": [0, 5, 10, 20, 30, 50, 70, 95, 120, 150, 160, 170, 180, 190, 200],
       "BonusVsFrozenPercent": 100
     }
   },
@@ -16974,6 +17322,14 @@ window.ROMEL = {
       "SpRegenShare": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
       "SpRegenPer": 500
     }
+  },
+  {
+    "Id": "ThickSkull",
+    "Name": "Thick Skull",
+    "Job": "Mage",
+    "Kind": "Passive",
+    "Area": "Self",
+    "Numbers": { "MaxHpPercent": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10] }
   },
   {
     "Id": "DoubleStrafe",
@@ -17843,6 +18199,14 @@ window.ROMEL = {
     "BoostsSkill": "SoulStrike"
   },
   {
+    "Id": "WeakSpot",
+    "Name": "Weak Spot",
+    "Job": "Wizard",
+    "Kind": "Passive",
+    "Area": "Self",
+    "Numbers": { "IgnoreMdefPercent": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10] }
+  },
+  {
     "Id": "Earthquake",
     "Name": "Earthquake",
     "Job": "Sage",
@@ -17975,6 +18339,18 @@ window.ROMEL = {
       "SpCost": [70, 80, 90, 100, 110, 120, 130, 140, 150, 160],
       "BuffSeconds": [5, 10, 15, 20, 25, 25, 25, 25, 25, 25]
     }
+  },
+  {
+    "Id": "MarkedCards",
+    "Name": "Marked Cards",
+    "Job": "Sage",
+    "Kind": "Passive",
+    "Area": "Self",
+    "Numbers": {
+      "IgnoreMdefPercent": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+      "SkillDamageBonusPercent": [10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+    },
+    "BoostsSkill": "SoulStrike"
   },
   {
     "Id": "HeavyArrow",
@@ -20459,8 +20835,8 @@ window.ROMEL = {
   {
     "Map": "grimtusk",
     "Monster": "dire_warg",
-    "X": 10.5,
-    "Y": 2.5,
+    "X": 14.5,
+    "Y": 5.5,
     "Radius": 1,
     "Count": 1,
     "RespawnSeconds": 6.5
@@ -21861,6 +22237,120 @@ window.ROMEL = {
     "RespawnSeconds": 600
   }
 ],
+"strong_bosses": [
+  {
+    "Monster": "orc_warlord",
+    "Seal": "seal_orc_warlord",
+    "Trick": "Blow",
+    "AtkPercent": 225,
+    "HeavyPercent": 340
+  },
+  {
+    "Monster": "elder_oak",
+    "Seal": "seal_elder_oak",
+    "Trick": "Saplings",
+    "HpPercent": 230,
+    "AtkPercent": 160
+  },
+  { "Monster": "rat_king", "Seal": "seal_rat_king", "Trick": "Rats", "HpPercent": 330, "AtkPercent": 280 },
+  {
+    "Monster": "centaur_king",
+    "Seal": "seal_centaur_king",
+    "Trick": "Charge",
+    "HpPercent": 330,
+    "AtkPercent": 290,
+    "HeavyPercent": 435
+  },
+  {
+    "Monster": "frost_mother",
+    "Seal": "seal_frost_mother",
+    "Trick": "Split",
+    "HpPercent": 270,
+    "AtkPercent": 470
+  },
+  {
+    "Monster": "barrow_warden",
+    "Seal": "seal_barrow_warden",
+    "Trick": "SafeRing",
+    "HpPercent": 420,
+    "AtkPercent": 400,
+    "HeavyPercent": 600
+  },
+  {
+    "Monster": "grimtusk_warchief",
+    "Seal": "seal_grimtusk_warchief",
+    "Trick": "Banner",
+    "HpPercent": 360,
+    "AtkPercent": 320
+  },
+  {
+    "Monster": "sandworm",
+    "Seal": "seal_sandworm",
+    "Trick": "Dive",
+    "HpPercent": 390,
+    "AtkPercent": 580,
+    "HeavyPercent": 870
+  },
+  {
+    "Monster": "mummy_king",
+    "Seal": "seal_mummy_king",
+    "Trick": "Mirror",
+    "HpPercent": 500,
+    "AtkPercent": 670
+  },
+  {
+    "Monster": "headless_horseman",
+    "Seal": "seal_headless_horseman",
+    "Trick": "Head",
+    "SecondTrick": "Charge",
+    "HpPercent": 500,
+    "AtkPercent": 720
+  },
+  {
+    "Monster": "lich",
+    "Seal": "seal_lich",
+    "Trick": "Sight",
+    "SecondTrick": "Drain",
+    "HpPercent": 950,
+    "AtkPercent": 1200,
+    "HeavyPercent": 1800
+  },
+  {
+    "Monster": "supreme_necromancer",
+    "Seal": "seal_supreme_necromancer",
+    "Trick": "Bones",
+    "SecondTrick": "Chant",
+    "HpPercent": 750,
+    "AtkPercent": 1000,
+    "HeavyPercent": 1500
+  },
+  {
+    "Monster": "garm",
+    "Seal": "seal_garm",
+    "Trick": "Breath",
+    "SecondTrick": "Howl",
+    "HpPercent": 1100,
+    "AtkPercent": 1250,
+    "HeavyPercent": 1900
+  },
+  {
+    "Monster": "krampus",
+    "Seal": "seal_krampus",
+    "Trick": "Presents",
+    "SecondTrick": "Naughty",
+    "HpPercent": 900,
+    "AtkPercent": 1450,
+    "HeavyPercent": 2200
+  },
+  {
+    "Monster": "stormy_knight",
+    "Seal": "seal_stormy_knight",
+    "Trick": "Exam",
+    "HpPercent": 1300,
+    "AtkPercent": 1120,
+    "HeavyPercent": 1700
+  }
+],
 "tasting": [
   { "Dishes": 5, "Bonus": { "Atk": 1, "Matk": 1 } },
   {
@@ -21973,5 +22463,5 @@ window.ROMEL = {
     "Chest": [{ "Item": "oridecon", "Count": 5 }, { "Item": "elunium", "Count": 5 }]
   }
 ],
-"frames": {"followers/Alchemist":[24,12],"followers/Blacksmith":[2,13],"followers/Merchant":[24,12],"homunculi/CallAmistr":[1,9],"homunculi/CallLif":[4,9],"homunculi/CallVanilmirth":[6,13],"jobs/Acolyte":[12,13],"jobs/Alchemist":[16,9],"jobs/Archer":[16,9],"jobs/Assassin":[16,9],"jobs/Bard":[16,18],"jobs/Blacksmith":[16,9],"jobs/Crusader":[12,15],"jobs/Dancer":[16,9],"jobs/Hunter":[16,9],"jobs/Knight":[16,15],"jobs/Mage":[16,11],"jobs/Merchant":[16,9],"jobs/Monk":[16,9],"jobs/Novice":[16,7],"jobs/Priest":[12,13],"jobs/Rogue":[16,9],"jobs/Sage":[16,11],"jobs/Swordsman":[16,15],"jobs/Thief":[16,9],"jobs/Wizard":[16,9],"monsters/alpha_creeper":[8,19],"monsters/ancient_vampire":[24,12],"monsters/barrow_warden":[6,13],"monsters/blue_slime":[8,10],"monsters/brain_slayer":[16,21],"monsters/cactus_slime":[8,10],"monsters/candy_slime":[8,10],"monsters/carat":[6,11],"monsters/centaur":[16,9],"monsters/centaur_king":[16,22],"monsters/christmas_cookie":[16,11],"monsters/cookie":[16,11],"monsters/coyote":[12,11],"monsters/creeperling":[36,12],"monsters/cruiser":[16,27],"monsters/culvert_rat":[13,12],"monsters/dark_priest":[24,18],"monsters/demonologist":[24,19],"monsters/desert_serpent":[12,22],"monsters/dire_warg":[16,16],"monsters/dune_elemental":[6,17],"monsters/elder_oak":[8,21],"monsters/evil_snowman":[16,17],"monsters/familiar":[2,11],"monsters/frost_mother":[8,14],"monsters/frost_werewolf":[23,14],"monsters/fungified_corpse":[21,14],"monsters/garm":[23,14],"monsters/ghost":[6,12],"monsters/giant_rat":[13,12],"monsters/giant_scorpion":[6,20],"monsters/gnoll":[20,14],"monsters/goblin":[16,7],"monsters/grave_giant":[14,18],"monsters/green_slime":[8,10],"monsters/grim_reaper":[42,23],"monsters/grimtusk_berserker":[16,16],"monsters/grimtusk_raider":[16,19],"monsters/grimtusk_scout":[16,12],"monsters/grimtusk_warchief":[11,26],"monsters/headless_horseman":[12,20],"monsters/headless_skeleton":[3,8],"monsters/hyena":[16,11],"monsters/krampus":[12,23],"monsters/lesser_mummy":[18,10],"monsters/lich":[6,26],"monsters/mimic":[2,13],"monsters/mummy_king":[18,11],"monsters/myst_case":[2,11],"monsters/orb_sentinel":[6,11],"monsters/orc":[16,7],"monsters/orc_warlord":[16,7],"monsters/polar_bear":[19,20],"monsters/polar_fox":[16,10],"monsters/predatory_mushroom":[12,16],"monsters/pumpkin_horror":[2,10],"monsters/rat_king":[12,19],"monsters/rat_people":[23,11],"monsters/sandworm":[10,29],"monsters/sewer_gator":[13,26],"monsters/sewer_scorpion":[6,16],"monsters/skeleton":[2,9],"monsters/skeleton_archer":[3,10],"monsters/skeleton_mage":[3,13],"monsters/skeleton_warrior":[3,15],"monsters/snow_wolf":[12,15],"monsters/spectre":[6,25],"monsters/stormy_knight":[16,19],"monsters/supreme_necromancer":[27,23],"monsters/teddy_bear":[6,14],"monsters/tomb_cultist":[16,8],"monsters/tomb_gargoyle":[16,18],"monsters/tomb_scarab":[10,17],"monsters/undead_knight":[16,19],"monsters/wargo":[12,15],"monsters/wild_reindeer":[16,19],"monsters/wraith":[4,15],"monsters/yeti":[16,11],"monsters/zipper_bear":[6,14],"monsters/zombie_bear":[16,20],"monsters/zombie_warrior":[12,13],"npcs/blacksmith":[16,9],"npcs/blacksmith_gingerbread":[16,9],"npcs/blacksmith_highcrest":[16,9],"npcs/brother_crypt":[16,10],"npcs/captain":[16,9],"npcs/cook":[16,9],"npcs/cook_camp":[16,9],"npcs/cook_gingerbread":[16,9],"npcs/cook_highcrest":[16,9],"npcs/craftsman":[16,9],"npcs/craftsman_gingerbread":[16,11],"npcs/craftsman_highcrest":[16,7],"npcs/digger_barrow":[16,9],"npcs/druid_thornwood":[16,14],"npcs/exchange":[16,7],"npcs/exchange_gingerbread":[16,7],"npcs/exchange_highcrest":[16,7],"npcs/fainted_novice":[1,8],"npcs/gravekeeper":[16,9],"npcs/guide":[16,7],"npcs/guild_master":[16,9],"npcs/hunter_winterveil":[16,11],"npcs/job_master":[16,9],"npcs/kafra":[16,9],"npcs/kafra_gingerbread":[16,9],"npcs/kafra_highcrest":[16,9],"npcs/lampkeeper_barrow":[16,9],"npcs/librarian_academy":[16,9],"npcs/ranger":[16,7],"npcs/ratcatcher_culvert":[16,9],"npcs/relic_hunter_barrow":[16,7],"npcs/santa":[16,20],"npcs/scholar_tomb":[16,9],"npcs/scout_frostmere":[16,9],"npcs/sergeant_grimtusk":[16,10],"npcs/sleigh":[16,11],"npcs/sleigh_gingerbread":[16,11],"npcs/tinkerer_factory":[16,9],"npcs/tool_dealer":[16,7],"npcs/tool_dealer_camp":[16,9],"npcs/tool_dealer_gingerbread":[16,11],"npcs/tool_dealer_highcrest":[16,7],"npcs/tower_keeper":[16,14],"npcs/toymaker_factory":[16,9],"npcs/trapper_goldgrass":[16,11],"pets/bee":[6,8],"pets/bulldog":[8,10],"pets/cactus":[6,8],"pets/cherub":[4,11],"pets/chest":[16,13],"pets/skull":[8,9]}
+"frames": {"followers/Alchemist":[24,12],"followers/Blacksmith":[2,13],"followers/Merchant":[24,12],"homunculi/CallAmistr":[1,9],"homunculi/CallLif":[4,9],"homunculi/CallVanilmirth":[6,13],"jobs/Acolyte":[12,13],"jobs/Alchemist":[16,9],"jobs/Archer":[16,9],"jobs/Assassin":[16,9],"jobs/Bard":[16,18],"jobs/Blacksmith":[16,9],"jobs/Crusader":[12,15],"jobs/Dancer":[16,9],"jobs/Hunter":[16,9],"jobs/Knight":[16,15],"jobs/Mage":[16,11],"jobs/Merchant":[16,9],"jobs/Monk":[16,9],"jobs/Novice":[16,7],"jobs/Priest":[12,13],"jobs/Rogue":[16,9],"jobs/Sage":[16,11],"jobs/Swordsman":[16,15],"jobs/Thief":[16,9],"jobs/Wizard":[16,9],"monsters/alpha_creeper":[8,19],"monsters/ancient_vampire":[24,12],"monsters/barrow_warden":[6,13],"monsters/blue_slime":[8,10],"monsters/brain_slayer":[16,21],"monsters/cactus_slime":[8,10],"monsters/candy_slime":[8,10],"monsters/carat":[6,11],"monsters/centaur":[16,9],"monsters/centaur_king":[16,22],"monsters/christmas_cookie":[16,11],"monsters/cookie":[16,11],"monsters/coyote":[12,11],"monsters/creeperling":[36,12],"monsters/cruiser":[16,27],"monsters/culvert_rat":[13,12],"monsters/dark_priest":[24,18],"monsters/demonologist":[24,19],"monsters/desert_serpent":[12,22],"monsters/dire_warg":[16,16],"monsters/dune_elemental":[6,17],"monsters/elder_oak":[8,21],"monsters/evil_snowman":[16,17],"monsters/familiar":[2,11],"monsters/frost_mother":[8,14],"monsters/frost_werewolf":[23,14],"monsters/fungified_corpse":[21,14],"monsters/garm":[23,14],"monsters/ghost":[6,12],"monsters/giant_rat":[13,12],"monsters/giant_scorpion":[6,20],"monsters/gnoll":[20,14],"monsters/goblin":[16,7],"monsters/grave_giant":[14,18],"monsters/green_slime":[8,10],"monsters/grim_reaper":[42,23],"monsters/grimtusk_berserker":[16,16],"monsters/grimtusk_raider":[16,19],"monsters/grimtusk_scout":[16,12],"monsters/grimtusk_warchief":[11,26],"monsters/headless_horseman":[12,20],"monsters/headless_skeleton":[3,8],"monsters/hyena":[16,11],"monsters/krampus":[12,23],"monsters/lesser_mummy":[18,10],"monsters/lich":[6,26],"monsters/mimic":[2,13],"monsters/mummy_king":[18,11],"monsters/myst_case":[2,11],"monsters/orb_sentinel":[6,11],"monsters/orc":[16,7],"monsters/orc_warlord":[16,7],"monsters/polar_bear":[19,20],"monsters/polar_fox":[16,10],"monsters/predatory_mushroom":[12,16],"monsters/pumpkin_horror":[2,10],"monsters/rat_king":[12,19],"monsters/rat_people":[23,11],"monsters/sandworm":[10,29],"monsters/sewer_gator":[13,26],"monsters/sewer_scorpion":[6,16],"monsters/skeleton":[2,9],"monsters/skeleton_archer":[3,10],"monsters/skeleton_mage":[3,13],"monsters/skeleton_warrior":[3,15],"monsters/snow_wolf":[12,15],"monsters/spectre":[6,25],"monsters/stormy_knight":[16,19],"monsters/supreme_necromancer":[27,23],"monsters/teddy_bear":[6,14],"monsters/tomb_cultist":[16,8],"monsters/tomb_gargoyle":[16,18],"monsters/tomb_scarab":[10,17],"monsters/undead_knight":[16,19],"monsters/wargo":[12,15],"monsters/wild_reindeer":[16,19],"monsters/wraith":[4,15],"monsters/yeti":[16,11],"monsters/zipper_bear":[6,14],"monsters/zombie_bear":[16,20],"monsters/zombie_warrior":[12,13],"npcs/blacksmith":[16,9],"npcs/blacksmith_gingerbread":[16,9],"npcs/blacksmith_highcrest":[16,9],"npcs/brother_crypt":[16,10],"npcs/captain":[16,9],"npcs/cook":[16,9],"npcs/cook_camp":[16,9],"npcs/cook_gingerbread":[16,9],"npcs/cook_highcrest":[16,9],"npcs/craftsman":[16,9],"npcs/craftsman_gingerbread":[16,11],"npcs/craftsman_highcrest":[16,9],"npcs/digger_barrow":[16,9],"npcs/druid_thornwood":[16,14],"npcs/exchange":[16,9],"npcs/exchange_gingerbread":[16,9],"npcs/exchange_highcrest":[16,9],"npcs/fainted_novice":[1,8],"npcs/gravekeeper":[16,9],"npcs/guide":[16,9],"npcs/guild_master":[16,9],"npcs/hunter_winterveil":[16,11],"npcs/job_master":[16,9],"npcs/kafra":[16,9],"npcs/kafra_barrow":[16,9],"npcs/kafra_gingerbread":[16,9],"npcs/kafra_graveyard":[16,9],"npcs/kafra_highcrest":[16,9],"npcs/kafra_sunscorch":[16,9],"npcs/lampkeeper_barrow":[16,9],"npcs/librarian_academy":[16,9],"npcs/ranger":[16,7],"npcs/ratcatcher_culvert":[16,9],"npcs/relic_hunter_barrow":[16,7],"npcs/santa":[16,20],"npcs/scholar_tomb":[16,9],"npcs/scout_frostmere":[16,9],"npcs/sergeant_grimtusk":[16,10],"npcs/sleigh":[16,11],"npcs/sleigh_gingerbread":[16,11],"npcs/stablemaster":[16,11],"npcs/tinkerer_factory":[16,9],"npcs/tool_dealer":[16,9],"npcs/tool_dealer_camp":[16,9],"npcs/tool_dealer_gingerbread":[16,11],"npcs/tool_dealer_highcrest":[16,9],"npcs/tower_keeper":[16,14],"npcs/toymaker_factory":[16,9],"npcs/trapper_goldgrass":[16,11],"pets/bee":[6,8],"pets/bulldog":[8,10],"pets/cactus":[6,8],"pets/cherub":[4,11],"pets/chest":[16,13],"pets/skull":[8,9]}
 };
