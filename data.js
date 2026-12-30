@@ -87,11 +87,11 @@ window.ROMEL = {
   {
     "Id": "quests_all",
     "Name": "Nothing Left to Do",
-    "Description": "Finish all 144 main quests.",
+    "Description": "Finish all 145 main quests.",
     "Title": "the Reliable",
     "Group": "Growth",
     "Count": "Quests",
-    "Goal": 144,
+    "Goal": 145,
     "Bonus": { "Str": 1, "Agi": 1, "Vit": 1, "Int": 1, "Dex": 1, "Luk": 1 }
   },
   {
@@ -603,7 +603,7 @@ window.ROMEL = {
   {
     "Id": "sharp",
     "Name": "Sharp",
-    "Description": "Your hits deal 15% more damage.",
+    "Description": "+15% damage.",
     "Effect": "Damage",
     "Percent": 15,
     "Stacks": 5
@@ -611,7 +611,7 @@ window.ROMEL = {
   {
     "Id": "leech",
     "Name": "Leech",
-    "Description": "Your hits heal you for 2% of their damage.",
+    "Description": "2% lifesteal.",
     "Effect": "Leech",
     "Percent": 2,
     "Stacks": 3
@@ -627,7 +627,7 @@ window.ROMEL = {
   {
     "Id": "thick_skin",
     "Name": "Thick Skin",
-    "Description": "You take 10% less damage.",
+    "Description": "-10% damage taken.",
     "Effect": "Guard",
     "Percent": 10,
     "Stacks": 4
@@ -635,7 +635,7 @@ window.ROMEL = {
   {
     "Id": "giant_slayer",
     "Name": "Giant Slayer",
-    "Description": "+30% damage to bosses.",
+    "Description": "+30% damage vs bosses.",
     "Effect": "BossDamage",
     "Percent": 30,
     "Stacks": 3
@@ -643,7 +643,7 @@ window.ROMEL = {
   {
     "Id": "greed",
     "Name": "Greed",
-    "Description": "Double drops, but monsters have 30% more HP.",
+    "Description": "Double drops, but monsters have +30% HP.",
     "Effect": "Greed",
     "Percent": 100,
     "Stacks": 2
@@ -651,7 +651,7 @@ window.ROMEL = {
   {
     "Id": "domino",
     "Name": "Domino",
-    "Description": "What you kill bursts and hits those near it for 20% of its Max HP.",
+    "Description": "Monsters explode on death for 20% of their Max HP.",
     "Effect": "Burst",
     "Percent": 20,
     "Stacks": 2,
@@ -660,7 +660,7 @@ window.ROMEL = {
   {
     "Id": "echo",
     "Name": "Echo",
-    "Description": "Every 5th skill is cast twice. With two of these every 4th.",
+    "Description": "Every 5th skill is cast twice. With 2 stacks every 4th.",
     "Effect": "Echo",
     "Percent": 1,
     "Stacks": 2,
@@ -669,7 +669,7 @@ window.ROMEL = {
   {
     "Id": "last_stand",
     "Name": "Last Stand",
-    "Description": "+50% damage while you are below 30% HP.",
+    "Description": "+50% damage below 30% HP.",
     "Effect": "LastStand",
     "Percent": 50,
     "ChangesFight": true
@@ -685,7 +685,7 @@ window.ROMEL = {
   {
     "Id": "chain_reaction",
     "Name": "Chain Reaction",
-    "Description": "What dies in a Domino burst bursts too.",
+    "Description": "Domino kills explode too.",
     "Effect": "ChainBurst",
     "Percent": 1,
     "ChangesFight": true,
@@ -694,7 +694,7 @@ window.ROMEL = {
   {
     "Id": "overflow",
     "Name": "Overflow",
-    "Description": "HP leeched past full become a shield of up to 20% of your Max HP.",
+    "Description": "Excess lifesteal becomes a shield, up to 20% of Max HP.",
     "Effect": "LeechShield",
     "Percent": 20,
     "ChangesFight": true,
@@ -712,7 +712,7 @@ window.ROMEL = {
   {
     "Id": "short_circle",
     "Name": "Short Circle",
-    "Description": "Your ring is full with one orb less.",
+    "Description": "Full Circle needs 1 orb less.",
     "Effect": "ShortCircle",
     "Percent": 1,
     "ChangesFight": true,
@@ -721,7 +721,7 @@ window.ROMEL = {
   {
     "Id": "afterglow",
     "Name": "Afterglow",
-    "Description": "A spell a full ring makes instant deals 40% more damage.",
+    "Description": "Full Circle: damage +40%.",
     "Effect": "CirclePower",
     "Percent": 40,
     "Stacks": 2,
@@ -731,7 +731,7 @@ window.ROMEL = {
   {
     "Id": "satellites",
     "Name": "Satellites",
-    "Description": "Your hits deal 6% more damage for every orb around you.",
+    "Description": "+6% damage per orb.",
     "Effect": "OrbPower",
     "Percent": 6,
     "Stacks": 2,
@@ -741,7 +741,7 @@ window.ROMEL = {
   {
     "Id": "there_and_back",
     "Name": "There and Back",
-    "Description": "Full Tilt hits a second time on its way back.",
+    "Description": "Full Tilt hits again on its way back.",
     "Effect": "TiltBack",
     "Percent": 1,
     "ChangesFight": true,
@@ -751,7 +751,7 @@ window.ROMEL = {
   {
     "Id": "on_a_roll",
     "Name": "On a Roll",
-    "Description": "After a skill that killed, your next one deals 50% more damage.",
+    "Description": "After a skill kill, your next skill deals +50% damage.",
     "Effect": "Roll",
     "Percent": 50,
     "Stacks": 2,
@@ -761,12 +761,41 @@ window.ROMEL = {
   {
     "Id": "leftovers",
     "Name": "Leftovers",
-    "Description": "Everything you kill heals you for 4% of your Max HP.",
+    "Description": "Heal 4% of Max HP per kill.",
     "Effect": "KillHeal",
     "Percent": 4,
     "Stacks": 2,
     "ChangesFight": true,
     "Class": "Merchant"
+  },
+  {
+    "Id": "house_party",
+    "Name": "House Party",
+    "Description": "+2 max ghosts.",
+    "Effect": "MoreGhosts",
+    "Percent": 2,
+    "Stacks": 2,
+    "ChangesFight": true,
+    "Class": "Acolyte"
+  },
+  {
+    "Id": "unfinished_business",
+    "Name": "Unfinished Business",
+    "Description": "Every kill summons a ghost.",
+    "Effect": "KillGhost",
+    "Percent": 1,
+    "ChangesFight": true,
+    "Class": "Acolyte"
+  },
+  {
+    "Id": "strength_in_numbers",
+    "Name": "Strength in Numbers",
+    "Description": "+5% damage per ghost.",
+    "Effect": "GhostPower",
+    "Percent": 5,
+    "Stacks": 2,
+    "ChangesFight": true,
+    "Class": "Acolyte"
   }
 ],
 "boss_things": [
@@ -881,34 +910,10 @@ window.ROMEL = {
     ]
   },
   {
-    "Id": "AcolyteBattlePriest",
-    "Job": "Acolyte",
-    "Name": "Battle Priest",
-    "Str": 4,
-    "Agi": 1,
-    "Vit": 2,
-    "Int": 1,
-    "Dex": 2,
-    "Weapons": ["Mace"],
-    "Skills": [
-      { "Skill": "MacesMastery", "Level": 5 },
-      { "Skill": "Heal", "Level": 3 },
-      { "Skill": "Blessing", "Level": 3 },
-      { "Skill": "IncreaseAgility", "Level": 5 },
-      { "Skill": "Blessing", "Level": 10 },
-      { "Skill": "MacesMastery", "Level": 10 },
-      { "Skill": "IncreaseAgility", "Level": 10 },
-      { "Skill": "Heal", "Level": 5 },
-      { "Skill": "KyrieEleison", "Level": 10 },
-      { "Skill": "LightShield", "Level": 5 },
-      { "Skill": "Heal", "Level": 7 }
-    ]
-  },
-  {
     "Id": "AcolyteSupportPriest",
     "Job": "Acolyte",
-    "Name": "Support Priest",
-    "Str": 1,
+    "Name": "Medium",
+    "Description": "The holy caster: Ghostly Light from range, heals and buffs.",
     "Vit": 2,
     "Int": 4,
     "Dex": 2,
@@ -924,6 +929,31 @@ window.ROMEL = {
       { "Skill": "KyrieEleison", "Level": 10 },
       { "Skill": "HolyLightStrike", "Level": 10 },
       { "Skill": "LightShield", "Level": 2 }
+    ]
+  },
+  {
+    "Id": "AcolyteBattlePriest",
+    "Job": "Acolyte",
+    "Name": "Brawler",
+    "Description": "Swings a mace and casts only buffs. Strong against one monster.",
+    "Str": 4,
+    "Agi": 3,
+    "Vit": 1,
+    "Dex": 1,
+    "Luk": 1,
+    "Weapons": ["Mace"],
+    "Skills": [
+      { "Skill": "MacesMastery", "Level": 5 },
+      { "Skill": "Heal", "Level": 3 },
+      { "Skill": "Blessing", "Level": 3 },
+      { "Skill": "IncreaseAgility", "Level": 5 },
+      { "Skill": "Blessing", "Level": 10 },
+      { "Skill": "MacesMastery", "Level": 10 },
+      { "Skill": "IncreaseAgility", "Level": 10 },
+      { "Skill": "Heal", "Level": 5 },
+      { "Skill": "KyrieEleison", "Level": 10 },
+      { "Skill": "LightShield", "Level": 5 },
+      { "Skill": "Heal", "Level": 7 }
     ]
   },
   {
@@ -1035,34 +1065,10 @@ window.ROMEL = {
     ]
   },
   {
-    "Id": "PriestBattlePriest",
-    "Job": "Priest",
-    "Name": "Battle Priest",
-    "After": "AcolyteBattlePriest",
-    "Str": 4,
-    "Agi": 2,
-    "Vit": 2,
-    "Int": 1,
-    "Dex": 1,
-    "Weapons": ["Mace"],
-    "Skills": [
-      { "Skill": "ImpositioManus", "Level": 5 },
-      { "Skill": "Magnificat", "Level": 3 },
-      { "Skill": "Gloria", "Level": 5 },
-      { "Skill": "ImpositioManus", "Level": 10 },
-      { "Skill": "PriestSpiritualRecovery", "Level": 10 },
-      { "Skill": "Magnificat", "Level": 5 },
-      { "Skill": "Aspersio", "Level": 2 },
-      { "Skill": "Sanctuary", "Level": 10 },
-      { "Skill": "Heal", "Level": 10 },
-      { "Skill": "HolyLightStrike", "Level": 3 },
-      { "Skill": "TurnUndead", "Level": 4 }
-    ]
-  },
-  {
     "Id": "PriestExorcist",
     "Job": "Priest",
-    "Name": "Exorcist",
+    "Name": "Medium",
+    "Description": "The holy caster: Haunting on groups, Ghostly Light on what is left.",
     "After": "AcolyteSupportPriest",
     "Vit": 2,
     "Int": 4,
@@ -1076,7 +1082,36 @@ window.ROMEL = {
       { "Skill": "Magnificat", "Level": 5 },
       { "Skill": "TurnUndead", "Level": 10 },
       { "Skill": "Sanctuary", "Level": 10 },
-      { "Skill": "LightShield", "Level": 4 }
+      { "Skill": "LightShield", "Level": 5 },
+      { "Skill": "Gloria", "Level": 5 },
+      { "Skill": "Ruwach", "Level": 1 }
+    ]
+  },
+  {
+    "Id": "PriestBattlePriest",
+    "Job": "Priest",
+    "Name": "Brawler",
+    "Description": "Swings a mace and casts only buffs. Best against one monster, slow on groups.",
+    "After": "AcolyteBattlePriest",
+    "Str": 4,
+    "Agi": 3,
+    "Vit": 1,
+    "Dex": 1,
+    "Luk": 1,
+    "Weapons": ["Mace"],
+    "Skills": [
+      { "Skill": "ImpositioManus", "Level": 5 },
+      { "Skill": "Magnificat", "Level": 3 },
+      { "Skill": "Gloria", "Level": 5 },
+      { "Skill": "ImpositioManus", "Level": 10 },
+      { "Skill": "PriestSpiritualRecovery", "Level": 10 },
+      { "Skill": "Magnificat", "Level": 5 },
+      { "Skill": "Aspersio", "Level": 2 },
+      { "Skill": "Sanctuary", "Level": 10 },
+      { "Skill": "Heal", "Level": 10 },
+      { "Skill": "HolyLightStrike", "Level": 3 },
+      { "Skill": "Ruwach", "Level": 1 },
+      { "Skill": "TurnUndead", "Level": 10 }
     ]
   },
   {
@@ -1297,12 +1332,12 @@ window.ROMEL = {
   {
     "Id": "MonkComboMonk",
     "Job": "Monk",
-    "Name": "Combo Monk",
+    "Name": "Quickcount",
+    "Description": "Fast fists: Jab starts a combo, Uppercut ends it.",
     "After": "AcolyteBattlePriest",
     "Str": 4,
     "Agi": 3,
     "Vit": 1,
-    "Int": 1,
     "Dex": 2,
     "Weapons": ["Knuckle"],
     "Skills": [
@@ -1315,16 +1350,18 @@ window.ROMEL = {
       { "Skill": "ChainCombo", "Level": 5 },
       { "Skill": "CallSpirits", "Level": 5 },
       { "Skill": "SpiritsRecovery", "Level": 5 },
-      { "Skill": "Investigate", "Level": 7 }
+      { "Skill": "Investigate", "Level": 7 },
+      { "Skill": "CriticalExplosion", "Level": 5 },
+      { "Skill": "Investigate", "Level": 9 }
     ]
   },
   {
     "Id": "MonkAsuraMonk",
     "Job": "Monk",
-    "Name": "Asura Monk",
+    "Name": "One Punch Left",
+    "Description": "Saves everything for one punch: Haymaker spends all SP.",
     "After": "AcolyteBattlePriest",
     "Str": 4,
-    "Agi": 1,
     "Vit": 1,
     "Int": 3,
     "Dex": 2,
@@ -1339,7 +1376,8 @@ window.ROMEL = {
       { "Skill": "SpiritsRecovery", "Level": 5 },
       { "Skill": "IronFist", "Level": 10 },
       { "Skill": "TripleAttack", "Level": 5 },
-      { "Skill": "SteelBody", "Level": 2 }
+      { "Skill": "ChainCombo", "Level": 3 },
+      { "Skill": "ComboFinish", "Level": 6 }
     ]
   },
   {
@@ -2365,7 +2403,7 @@ window.ROMEL = {
   {
     "Id": "long_arms",
     "Name": "Long Arms",
-    "Description": "Chest Slam pulls from 6 tiles, damage -10%.",
+    "Description": "Chest Slam: pull range 6 tiles, damage -10%.",
     "Job": "Blacksmith",
     "Level": 60,
     "Changes": [
@@ -2375,7 +2413,7 @@ window.ROMEL = {
   {
     "Id": "grudge",
     "Name": "Grudge",
-    "Description": "Chest Slam's targets take 25% more damage, but it stuns nobody.",
+    "Description": "Chest Slam: targets take +25% damage, but no stun.",
     "Job": "Blacksmith",
     "Level": 60,
     "Changes": [
@@ -2385,7 +2423,7 @@ window.ROMEL = {
   {
     "Id": "light_lid",
     "Name": "Light Lid",
-    "Description": "The next skill comes sooner after Chest Slam, its targets take only 5% more damage.",
+    "Description": "Chest Slam: shorter skill delay, but targets take only +5% damage.",
     "Job": "Blacksmith",
     "Level": 60,
     "Changes": [
@@ -2395,7 +2433,7 @@ window.ROMEL = {
   {
     "Id": "overbite",
     "Name": "Overbite",
-    "Description": "Sharpened Teeth gives 35% ATK, but you take 15% more damage.",
+    "Description": "Sharpened Teeth: ATK +35%, but damage taken +15%.",
     "Job": "Blacksmith",
     "Level": 70,
     "Changes": [
@@ -2405,7 +2443,7 @@ window.ROMEL = {
   {
     "Id": "clean_bite",
     "Name": "Clean Bite",
-    "Description": "Sharpened Teeth ignores 40% DEF, but lasts half as long.",
+    "Description": "Sharpened Teeth: ignores 40% DEF, duration -50%.",
     "Job": "Blacksmith",
     "Level": 70,
     "Changes": [
@@ -2415,7 +2453,7 @@ window.ROMEL = {
   {
     "Id": "chest_first",
     "Name": "Chest First",
-    "Description": "Chest Slam, Full Tilt and Feeding Frenzy hit 25% harder, but Sharpened Teeth gives only 10% ATK.",
+    "Description": "Chest Slam, Full Tilt and Feeding Frenzy: damage +25%. Sharpened Teeth: only ATK +10%.",
     "Job": "Blacksmith",
     "Level": 70,
     "Changes": [
@@ -2426,7 +2464,7 @@ window.ROMEL = {
   {
     "Id": "quick_chewer",
     "Name": "Quick Chewer",
-    "Description": "Feeding Time gives twice the attack speed, but fewer free Full Tilts.",
+    "Description": "Feeding Time: double attack speed bonus, 20% fewer free Full Tilts.",
     "Job": "Blacksmith",
     "Level": 80,
     "Changes": [
@@ -2439,7 +2477,7 @@ window.ROMEL = {
   {
     "Id": "snack_break",
     "Name": "Snack Break",
-    "Description": "Feeding Time: far more free Full Tilts, but a third of the attack speed.",
+    "Description": "Feeding Time: 75% more free Full Tilts, attack speed bonus -66%.",
     "Job": "Blacksmith",
     "Level": 80,
     "Changes": [
@@ -2452,7 +2490,7 @@ window.ROMEL = {
   {
     "Id": "big_appetite",
     "Name": "Big Appetite",
-    "Description": "Feeding Time gives 30 Haste, but a third of the attack speed.",
+    "Description": "Feeding Time: +30 Haste, attack speed bonus -66%.",
     "Job": "Blacksmith",
     "Level": 80,
     "Changes": [
@@ -2466,7 +2504,7 @@ window.ROMEL = {
   {
     "Id": "long_run",
     "Name": "Long Run",
-    "Description": "Full Tilt goes 6 tiles and 3 wide, damage -10%.",
+    "Description": "Full Tilt: 6x3 tiles, damage -10%.",
     "Job": "Blacksmith",
     "Level": 90,
     "Changes": [
@@ -2480,7 +2518,7 @@ window.ROMEL = {
   {
     "Id": "coin_shower",
     "Name": "Coin Shower",
-    "Description": "Coin Blast hits everything within 2 tiles of the target, for twice the gold.",
+    "Description": "Coin Blast: AoE within 2 tiles of the target, gold cost x2.",
     "Job": "Blacksmith",
     "Level": 90,
     "Changes": [
@@ -2495,7 +2533,7 @@ window.ROMEL = {
   {
     "Id": "big_mouth",
     "Name": "Big Mouth",
-    "Description": "Feeding Frenzy reaches 4 tiles and hits 10.",
+    "Description": "Feeding Frenzy: radius 4 tiles, max 10 targets.",
     "Job": "Blacksmith",
     "Level": 90,
     "Changes": [
@@ -2505,7 +2543,7 @@ window.ROMEL = {
   {
     "Id": "deep_breath",
     "Name": "Deep Breath",
-    "Description": "Second Wind gives 70 MATK, but no SP for a kill.",
+    "Description": "Second Wind: +70 MATK, but no SP on kill.",
     "Job": "Wizard",
     "Level": 60,
     "Changes": [
@@ -2519,7 +2557,7 @@ window.ROMEL = {
   {
     "Id": "sharp_bolts",
     "Name": "Sharp Bolts",
-    "Description": "Second Wind raises Spirit Bolts by 375%, but gives a third of the SP for a kill.",
+    "Description": "Second Wind: Spirit Bolts damage +375%, SP on kill -66%.",
     "Job": "Wizard",
     "Level": 60,
     "Changes": [
@@ -2529,7 +2567,7 @@ window.ROMEL = {
   {
     "Id": "restless",
     "Name": "Restless",
-    "Description": "Second Wind gives 20 Haste, but a third of the SP for a kill.",
+    "Description": "Second Wind: +20 Haste, SP on kill -66%.",
     "Job": "Wizard",
     "Level": 60,
     "Changes": [
@@ -2543,7 +2581,7 @@ window.ROMEL = {
   {
     "Id": "short_fuse",
     "Name": "Short Fuse",
-    "Description": "Area spells cool down 25% sooner, damage -5%.",
+    "Description": "AoE spells: cooldown -25%, damage -5%.",
     "Job": "Wizard",
     "Level": 70,
     "Changes": [
@@ -2556,7 +2594,7 @@ window.ROMEL = {
   {
     "Id": "long_fuse",
     "Name": "Long Fuse",
-    "Description": "Area spells hit 20% harder, but cool down 25% longer.",
+    "Description": "AoE spells: damage +20%, cooldown +25%.",
     "Job": "Wizard",
     "Level": 70,
     "Changes": [
@@ -2569,7 +2607,7 @@ window.ROMEL = {
   {
     "Id": "steady_hands",
     "Name": "Steady Hands",
-    "Description": "Area spells cast in half the time, damage -5%.",
+    "Description": "AoE spells: cast time -50%, damage -5%.",
     "Job": "Wizard",
     "Level": 70,
     "Changes": [
@@ -2582,7 +2620,7 @@ window.ROMEL = {
   {
     "Id": "small_circle",
     "Name": "Small Circle",
-    "Description": "Full Circle needs one orb less, its spell deals 15% more.",
+    "Description": "Full Circle: needs 1 orb less, damage +15%.",
     "Job": "Wizard",
     "Level": 80,
     "Effect": "SmallCircle",
@@ -2591,7 +2629,7 @@ window.ROMEL = {
   {
     "Id": "big_finish",
     "Name": "Big Finish",
-    "Description": "Full Circle's spell deals 70% more, but isn't instant.",
+    "Description": "Full Circle: damage +70%, but no instant cast.",
     "Job": "Wizard",
     "Level": 80,
     "Effect": "BigFinish",
@@ -2600,7 +2638,7 @@ window.ROMEL = {
   {
     "Id": "once_more",
     "Name": "Once More",
-    "Description": "Full Circle's spell deals 40% more and has no cooldown, but isn't instant.",
+    "Description": "Full Circle: damage +40% and no cooldown, but no instant cast.",
     "Job": "Wizard",
     "Level": 80,
     "Effect": "OnceMore",
@@ -2609,7 +2647,7 @@ window.ROMEL = {
   {
     "Id": "wide_weather",
     "Name": "Wide Weather",
-    "Description": "Area spells reach 1 tile further and hit 10, damage -5%.",
+    "Description": "AoE spells: radius +1 tile, max 10 targets, damage -5%.",
     "Job": "Wizard",
     "Level": 90,
     "Changes": [
@@ -2633,7 +2671,7 @@ window.ROMEL = {
   {
     "Id": "few_and_big",
     "Name": "Few and Big",
-    "Description": "Area spells hit 3 instead of 6, damage +25%.",
+    "Description": "AoE spells: damage +25%, max 3 targets.",
     "Job": "Wizard",
     "Level": 90,
     "Changes": [
@@ -2647,7 +2685,7 @@ window.ROMEL = {
   {
     "Id": "slow_burn",
     "Name": "Slow Burn",
-    "Description": "Fire Ball and Thunderstorm stay twice as long and hurt twice as much, their first hit deals 25% less.",
+    "Description": "Fire Ball and Thunderstorm: ground damage and duration x2, first hit -25%.",
     "Job": "Wizard",
     "Level": 90,
     "Changes": [
@@ -2661,7 +2699,7 @@ window.ROMEL = {
   {
     "Id": "slow_simmer",
     "Name": "Slow Simmer",
-    "Description": "Boilover burns twice as long and hotter, its first hit deals 25% less.",
+    "Description": "Boilover: burn damage and duration x2, first hit -25%.",
     "Job": "Alchemist",
     "Level": 60,
     "Changes": [
@@ -2675,7 +2713,7 @@ window.ROMEL = {
   {
     "Id": "sticky_sauce",
     "Name": "Sticky Sauce",
-    "Description": "Boilover's targets take 30% more damage, but the ground doesn't burn.",
+    "Description": "Boilover: targets take +30% damage, but no burn.",
     "Job": "Alchemist",
     "Level": 60,
     "Changes": [
@@ -2694,7 +2732,7 @@ window.ROMEL = {
   {
     "Id": "big_pot",
     "Name": "Big Pot",
-    "Description": "Boilover reaches 4 tiles and hits 10, its targets take only 10% more damage.",
+    "Description": "Boilover: radius 4 tiles, max 10 targets, but targets take only +10% damage.",
     "Job": "Alchemist",
     "Level": 60,
     "Changes": [
@@ -2707,7 +2745,7 @@ window.ROMEL = {
   {
     "Id": "cheerleader",
     "Name": "Cheerleader",
-    "Description": "Your brew cheers you on: 10 Haste, but it acts half as often.",
+    "Description": "Your brew: +10 Haste, but it acts half as often.",
     "Job": "Alchemist",
     "Level": 70,
     "Changes": [
@@ -2722,7 +2760,7 @@ window.ROMEL = {
   {
     "Id": "bad_temper",
     "Name": "Bad Temper",
-    "Description": "Your brew makes you angry: 8% ATK, but you take 10% more damage.",
+    "Description": "Your brew: ATK +8%, but damage taken +10%.",
     "Job": "Alchemist",
     "Level": 70,
     "Changes": [
@@ -2733,7 +2771,7 @@ window.ROMEL = {
   {
     "Id": "double_portion",
     "Name": "Double Portion",
-    "Description": "Spitter and Mender act twice as often, Guardling gives 5% ATK.",
+    "Description": "Spitter and Mender: act twice as often. Guardling: ATK +5%.",
     "Job": "Alchemist",
     "Level": 70,
     "Changes": [
@@ -2745,7 +2783,7 @@ window.ROMEL = {
   {
     "Id": "wide_spit",
     "Name": "Wide Spit",
-    "Description": "Corrosive Spit hits everything within 2 tiles of the target, damage -55%.",
+    "Description": "Corrosive Spit: AoE within 2 tiles of the target, damage -55%.",
     "Job": "Alchemist",
     "Level": 80,
     "Changes": [
@@ -2760,7 +2798,7 @@ window.ROMEL = {
   {
     "Id": "thick_spit",
     "Name": "Thick Spit",
-    "Description": "Corrosive Spit hits 40% harder, but cools down twice as long.",
+    "Description": "Corrosive Spit: damage +40%, cooldown x2.",
     "Job": "Alchemist",
     "Level": 80,
     "Changes": [
@@ -2773,7 +2811,7 @@ window.ROMEL = {
   {
     "Id": "loose_lids",
     "Name": "Loose Lids",
-    "Description": "The next bottle comes 0.3 s sooner, all of them deal 5% less.",
+    "Description": "Bottles: skill delay -0.3 s, damage -5%.",
     "Job": "Alchemist",
     "Level": 80,
     "Changes": [
@@ -2787,7 +2825,7 @@ window.ROMEL = {
   {
     "Id": "big_litter",
     "Name": "Big Litter",
-    "Description": "Hatchlings burst within 3.5 tiles on 10.",
+    "Description": "Hatchlings: radius 3.5 tiles, max 10 targets.",
     "Job": "Alchemist",
     "Level": 90,
     "Changes": [
@@ -2797,7 +2835,7 @@ window.ROMEL = {
   {
     "Id": "few_eggs",
     "Name": "Few Eggs",
-    "Description": "Hatchlings hit 2 instead of 6, damage +30%.",
+    "Description": "Hatchlings: damage +30%, max 2 targets.",
     "Job": "Alchemist",
     "Level": 90,
     "Changes": [
@@ -2811,7 +2849,7 @@ window.ROMEL = {
   {
     "Id": "early_birds",
     "Name": "Early Birds",
-    "Description": "Hatchlings cool down in 2.5 s instead of 4, damage -15%.",
+    "Description": "Hatchlings: cooldown 2.5 s, damage -15%.",
     "Job": "Alchemist",
     "Level": 90,
     "Changes": [
@@ -2825,7 +2863,7 @@ window.ROMEL = {
   {
     "Id": "marked_cards",
     "Name": "Marked Cards",
-    "Description": "Stacked Deck gives 110 MATK, but nothing for normal attacks.",
+    "Description": "Stacked Deck: +110 MATK, but no auto-attack damage.",
     "Job": "Sage",
     "Level": 60,
     "Changes": [
@@ -2844,7 +2882,7 @@ window.ROMEL = {
   {
     "Id": "sharp_edges",
     "Name": "Sharp Edges",
-    "Description": "Stacked Deck adds five times the damage to normal attacks, but no MATK.",
+    "Description": "Stacked Deck: auto-attack damage x5, but no MATK.",
     "Job": "Sage",
     "Level": 60,
     "Changes": [
@@ -2863,7 +2901,7 @@ window.ROMEL = {
   {
     "Id": "fan_of_cards",
     "Name": "Fan of Cards",
-    "Description": "Bolts hit everything within 2 tiles of the target, damage -20%.",
+    "Description": "Bolts: AoE within 2 tiles of the target, damage -20%.",
     "Job": "Sage",
     "Level": 60,
     "Changes": [
@@ -2878,7 +2916,7 @@ window.ROMEL = {
   {
     "Id": "lucky_streak",
     "Name": "Lucky Streak",
-    "Description": "Lucky Draw comes half as often again, bolts deal 20% less.",
+    "Description": "Lucky Draw: chance +50%. Bolts: damage -20%.",
     "Job": "Sage",
     "Level": 70,
     "Changes": [
@@ -2892,7 +2930,7 @@ window.ROMEL = {
   {
     "Id": "rare_card",
     "Name": "Rare Card",
-    "Description": "Bolts deal 40% more, but Lucky Draw comes a third less often.",
+    "Description": "Bolts: damage +40%. Lucky Draw: chance -33%.",
     "Job": "Sage",
     "Level": 70,
     "Changes": [
@@ -2906,7 +2944,7 @@ window.ROMEL = {
   {
     "Id": "quick_deal",
     "Name": "Quick Deal",
-    "Description": "Bolts cast in half the time.",
+    "Description": "Bolts: cast time -50%.",
     "Job": "Sage",
     "Level": 70,
     "Changes": [
@@ -2916,7 +2954,7 @@ window.ROMEL = {
   {
     "Id": "short_hand",
     "Name": "Short Hand",
-    "Description": "Full Circle needs one card less, its spell deals 15% more.",
+    "Description": "Full Circle: needs 1 card less, damage +15%.",
     "Job": "Sage",
     "Level": 80,
     "Effect": "SmallCircle",
@@ -2925,7 +2963,7 @@ window.ROMEL = {
   {
     "Id": "high_card",
     "Name": "High Card",
-    "Description": "Full Circle's spell deals 70% more, but isn't instant.",
+    "Description": "Full Circle: damage +70%, but no instant cast.",
     "Job": "Sage",
     "Level": 80,
     "Effect": "BigFinish",
@@ -2934,7 +2972,7 @@ window.ROMEL = {
   {
     "Id": "second_deal",
     "Name": "Second Deal",
-    "Description": "Full Circle's spell deals 40% more and has no cooldown, but isn't instant.",
+    "Description": "Full Circle: damage +40% and no cooldown, but no instant cast.",
     "Job": "Sage",
     "Level": 80,
     "Effect": "OnceMore",
@@ -2943,7 +2981,7 @@ window.ROMEL = {
   {
     "Id": "aftershock",
     "Name": "Aftershock",
-    "Description": "Earthquake shakes on for 3 s, its first hit deals 20% less.",
+    "Description": "Earthquake: 3 s of aftershocks, first hit -20%.",
     "Job": "Sage",
     "Level": 90,
     "Changes": [
@@ -2957,7 +2995,7 @@ window.ROMEL = {
   {
     "Id": "epicentre",
     "Name": "Epicentre",
-    "Description": "Earthquake hits 3 instead of 6, damage +30%.",
+    "Description": "Earthquake: damage +30%, max 3 targets.",
     "Job": "Sage",
     "Level": 90,
     "Changes": [
@@ -2971,12 +3009,340 @@ window.ROMEL = {
   {
     "Id": "fault_line",
     "Name": "Fault Line",
-    "Description": "Earthquake reaches 4 tiles and hits 10.",
+    "Description": "Earthquake: radius 4 tiles, max 10 targets.",
     "Job": "Sage",
     "Level": 90,
     "Changes": [
       { "Skills": ["Earthquake"], "Set": { "AreaRadius": 4, "MaxTargets": 10 } }
     ]
+  },
+  {
+    "Id": "crowded_house",
+    "Name": "Crowded House",
+    "Description": "Max 4 ghosts, +14% damage each.",
+    "Job": "Priest",
+    "Level": 60,
+    "Changes": [
+      { "Skills": ["Heal"], "Set": { "MoreGhosts": 1, "GhostPercent": 14 } }
+    ]
+  },
+  {
+    "Id": "favourite_ghost",
+    "Name": "Favourite Ghost",
+    "Description": "Max 1 ghost, but +60% damage.",
+    "Job": "Priest",
+    "Level": 60,
+    "Changes": [
+      { "Skills": ["Heal"], "Set": { "MoreGhosts": -2, "GhostPercent": 60 } }
+    ]
+  },
+  {
+    "Id": "restless_spirits",
+    "Name": "Restless Spirits",
+    "Description": "Per ghost: +5 Haste, +5% attack speed, but only +12% damage.",
+    "Job": "Priest",
+    "Level": 60,
+    "Changes": [
+      { "Skills": ["Heal"], "Set": { "GhostHaste": 5, "GhostPercent": 12 } }
+    ]
+  },
+  {
+    "Id": "do_it_yourself",
+    "Name": "Do It Yourself",
+    "Description": "Spells and auto-attacks: damage +20%. Ghosts: damage -33%.",
+    "Job": "Priest",
+    "Level": 70,
+    "SwingDamagePercent": 20,
+    "Changes": [
+      { "Skills": ["HolyLightStrike", "TurnUndead", "MagnusExorcismus"], "Percent": { "DamagePercent": 20 } },
+      { "Skills": ["Heal"], "Set": { "GhostPercent": 10 } }
+    ]
+  },
+  {
+    "Id": "rush_job",
+    "Name": "Rush Job",
+    "Description": "Spells: cooldown -25%, damage -5%. Auto-attacks: speed +15%, damage -5%.",
+    "Job": "Priest",
+    "Level": 70,
+    "SwingDamagePercent": -5,
+    "SwingSpeedPercent": 15,
+    "Changes": [
+      {
+        "Skills": ["HolyLightStrike", "TurnUndead", "MagnusExorcismus"],
+        "Percent": { "CooldownSeconds": -25, "AfterCastDelaySeconds": -25, "DamagePercent": -5 }
+      }
+    ]
+  },
+  {
+    "Id": "cold_spot",
+    "Name": "Cold Spot",
+    "Description": "Ghosts: targets take +15% damage, but ghost damage -33%.",
+    "Job": "Priest",
+    "Level": 70,
+    "Changes": [
+      {
+        "Skills": ["Heal"],
+        "Set": { "DebuffSeconds": 5, "TargetDamageTakenPercent": 15, "GhostPercent": 10 }
+      }
+    ]
+  },
+  {
+    "Id": "bad_omen",
+    "Name": "Bad Omen",
+    "Description": "Omen: +30 STR, INT and DEX, but no AGI.",
+    "Job": "Priest",
+    "Level": 80,
+    "Changes": [
+      {
+        "Skills": ["Blessing"],
+        "Buff": [
+          {
+            "Stat": "Str",
+            "Levels": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+          },
+          {
+            "Stat": "Int",
+            "Levels": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+          },
+          {
+            "Stat": "Dex",
+            "Levels": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+          }
+        ]
+      },
+      { "Skills": ["IncreaseAgility"], "Set": { "BlessingAgi": 0 } }
+    ]
+  },
+  {
+    "Id": "rabbits_foot",
+    "Name": "Rabbit's Foot",
+    "Description": "Lucky Charm: +40 ATK and MATK, but no LUK.",
+    "Job": "Priest",
+    "Level": 80,
+    "Changes": [
+      {
+        "Skills": ["Gloria"],
+        "Buff": [
+          { "Stat": "Atk", "Levels": [8, 16, 24, 32, 40] },
+          { "Stat": "Matk", "Levels": [8, 16, 24, 32, 40] },
+          { "Stat": "Luk", "Levels": [-6, -12, -18, -24, -30] }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "good_nights_sleep",
+    "Name": "Good Night's Sleep",
+    "Description": "Easy Breathing: +20 Haste, +10% attack speed, SP regen bonus -67%.",
+    "Job": "Priest",
+    "Level": 80,
+    "Changes": [
+      {
+        "Skills": ["Magnificat"],
+        "Set": { "AspdPercent": 10 },
+        "Percent": { "SpRegenPercent": -67 },
+        "Buff": [{ "Stat": "Haste", "Levels": 20 }]
+      }
+    ]
+  },
+  {
+    "Id": "wide_swing",
+    "Name": "Wide Swing",
+    "Description": "Haunting: radius +1 tile. Auto-attacks: 50% splash damage to 1 more target.",
+    "Job": "Priest",
+    "Level": 90,
+    "Effect": "Cleave",
+    "EffectPercent": 50,
+    "Changes": [
+      { "Skills": ["MagnusExorcismus"], "Set": { "AreaRadius": 3.5 } }
+    ]
+  },
+  {
+    "Id": "personal_attention",
+    "Name": "Personal Attention",
+    "Description": "Haunting: damage +30%, max 3 targets. Auto-attacks: +15% vs bosses.",
+    "Job": "Priest",
+    "Level": 90,
+    "Effect": "BossSwings",
+    "EffectPercent": 15,
+    "Changes": [
+      { "Skills": ["MagnusExorcismus"], "Set": { "MaxTargets": 3 }, "Percent": { "DamagePercent": 30 } }
+    ]
+  },
+  {
+    "Id": "night_shift",
+    "Name": "Night Shift",
+    "Description": "Haunting: duration x2, damage per hit -40%. Holy Water: auto-attacks +10%.",
+    "Job": "Priest",
+    "Level": 90,
+    "Changes": [
+      {
+        "Skills": ["MagnusExorcismus"],
+        "Percent": { "ZoneSeconds": 100, "ZoneHits": 100, "DamagePercent": -40 }
+      },
+      { "Skills": ["Aspersio"], "Set": { "AutoAttackPercent": 10 } }
+    ]
+  },
+  {
+    "Id": "corner_men",
+    "Name": "Corner Men",
+    "Description": "Per ghost: +20 ATK, but no DEF ignore.",
+    "Job": "Monk",
+    "Level": 60,
+    "Changes": [
+      { "Skills": ["CallSpirits"], "Set": { "GhostAtk": 20, "GhostIgnoreDefPercent": 0 } }
+    ]
+  },
+  {
+    "Id": "footwork",
+    "Name": "Footwork",
+    "Description": "Per ghost: +4 Haste, +4% attack speed, but no ATK.",
+    "Job": "Monk",
+    "Level": 60,
+    "Changes": [
+      { "Skills": ["CallSpirits"], "Set": { "GhostHaste": 4, "GhostAtk": 0 } }
+    ]
+  },
+  {
+    "Id": "sixth_man",
+    "Name": "Sixth Man",
+    "Description": "Max 6 ghosts. Haymaker: damage +20% with all 6.",
+    "Job": "Monk",
+    "Level": 60,
+    "Effect": "FullHouse",
+    "EffectPercent": 20,
+    "Changes": [
+      {
+        "Skills": ["CallSpirits"],
+        "Set": { "MoreGhosts": 1, "CallsGhosts": [2, 3, 4, 5, 6] }
+      }
+    ]
+  },
+  {
+    "Id": "southpaw",
+    "Name": "Southpaw",
+    "Description": "Jab: 30% chance. Jab, Body Kick and Uppercut: damage -15%.",
+    "Job": "Monk",
+    "Level": 70,
+    "Changes": [
+      { "Skills": ["TripleAttack"], "Set": { "ProcChancePercent": 30 } },
+      { "Skills": ["TripleAttack", "ChainCombo", "ComboFinish"], "Percent": { "DamagePercent": -15 } }
+    ]
+  },
+  {
+    "Id": "sore_spot",
+    "Name": "Sore Spot",
+    "Description": "Pressure Point: damage +40%, cooldown 5 s.",
+    "Job": "Monk",
+    "Level": 70,
+    "Changes": [
+      {
+        "Skills": ["Investigate"],
+        "Set": { "CooldownSeconds": 5 },
+        "Percent": { "DamagePercent": 40, "DefScalingPercent": 40 }
+      }
+    ]
+  },
+  {
+    "Id": "opening",
+    "Name": "Opening",
+    "Description": "Uppercut: resets Pressure Point's cooldown, damage -10%.",
+    "Job": "Monk",
+    "Level": 70,
+    "Effect": "Opening",
+    "Changes": [
+      { "Skills": ["ComboFinish"], "Percent": { "DamagePercent": -10 } }
+    ]
+  },
+  {
+    "Id": "brass_knuckles",
+    "Name": "Brass Knuckles",
+    "Description": "Hard Knuckles: +300 auto-attack damage, but no ATK.",
+    "Job": "Monk",
+    "Level": 80,
+    "Changes": [
+      {
+        "Skills": ["IronFist"],
+        "Percent": { "AutoAttackFlat": 50 },
+        "Passive": [
+          {
+            "Stat": "Atk",
+            "Levels": [-4, -8, -12, -16, -20, -24, -28, -32, -36, -40]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "cheap_shots",
+    "Name": "Cheap Shots",
+    "Description": "Hard Knuckles: +15 CRIT, ATK bonus -50%.",
+    "Job": "Monk",
+    "Level": 80,
+    "Changes": [
+      {
+        "Skills": ["IronFist"],
+        "Passive": [
+          { "Stat": "Crit", "Levels": 15 },
+          {
+            "Stat": "Atk",
+            "Levels": [-2, -4, -6, -8, -10, -12, -14, -16, -18, -20]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "breathing_room",
+    "Name": "Breathing Room",
+    "Description": "Second Breath: +20 Haste, +10% attack speed, but no HP or SP regen.",
+    "Job": "Monk",
+    "Level": 80,
+    "SwingSpeedPercent": 10,
+    "Changes": [
+      {
+        "Skills": ["SpiritsRecovery"],
+        "Set": { "HpRegen": 0, "HpRegenShare": 0, "SpRegen": 0, "SpRegenShare": 0 },
+        "Passive": [{ "Stat": "Haste", "Levels": 20 }]
+      }
+    ]
+  },
+  {
+    "Id": "split_decision",
+    "Name": "Split Decision",
+    "Description": "Uppercut and Haymaker: 50% splash damage within 2 tiles, damage -10%.",
+    "Job": "Monk",
+    "Level": 90,
+    "Changes": [
+      {
+        "Skills": ["ComboFinish", "AsuraStrike"],
+        "Set": { "AreaRadius": 2, "SplashPercent": 50 },
+        "Percent": { "DamagePercent": -10, "FlatDamage": -10 },
+        "Area": "AroundTarget"
+      }
+    ]
+  },
+  {
+    "Id": "main_event",
+    "Name": "Main Event",
+    "Description": "Uppercut and Haymaker: +25% vs bosses, -10% vs everything else.",
+    "Job": "Monk",
+    "Level": 90,
+    "Changes": [
+      {
+        "Skills": ["ComboFinish", "AsuraStrike"],
+        "Set": { "BonusVsBossPercent": 122 },
+        "Percent": { "DamagePercent": -10, "FlatDamage": -10 }
+      }
+    ]
+  },
+  {
+    "Id": "rematch",
+    "Name": "Rematch",
+    "Description": "Uppercut or Haymaker kills: +2 ghosts and your next hit is a Jab.",
+    "Job": "Monk",
+    "Level": 90,
+    "Effect": "Rematch"
   }
 ],
 "cooking": [
@@ -3455,6 +3821,30 @@ window.ROMEL = {
     "CrafterNpcId": "craftsman_highcrest",
     "Materials": [{ "Item": "dire_claw", "Count": 5 }, { "Item": "grimtusk_banner", "Count": 5 }],
     "Zeny": 12000
+  },
+  {
+    "Item": "borrowed_badge",
+    "CrafterNpcId": "craftsman",
+    "Materials": [{ "Item": "warlord_badge" }, { "Item": "orc_tusk", "Count": 15 }],
+    "Zeny": 3000
+  },
+  {
+    "Item": "pinky_ring",
+    "CrafterNpcId": "craftsman_highcrest",
+    "Materials": [{ "Item": "rat_crown" }, { "Item": "rat_tail", "Count": 15 }],
+    "Zeny": 6000
+  },
+  {
+    "Item": "participation_medal",
+    "CrafterNpcId": "craftsman_highcrest",
+    "Materials": [{ "Item": "warchief_medal" }, { "Item": "grimtusk_banner", "Count": 10 }],
+    "Zeny": 15000
+  },
+  {
+    "Item": "wormskin_belt",
+    "CrafterNpcId": "craftsman_highcrest",
+    "Materials": [{ "Item": "sandworm_skin" }, { "Item": "serpent_scale", "Count": 15 }],
+    "Zeny": 25000
   }
 ],
 "exp": [
@@ -9693,6 +10083,132 @@ window.ROMEL = {
     "EquipBonus": { "Str": 3, "Int": 3, "Dex": 5, "Atk": 20, "Matk": 20, "MaxHp": 900 }
   },
   {
+    "Id": "borrowed_badge",
+    "DisplayName": "Borrowed Badge [1]",
+    "Kind": "Equipment",
+    "SellPrice": 2500,
+    "SoldBy": "blacksmith",
+    "Part": "Accessory",
+    "CardSlots": 1,
+    "RequiredLevel": 20,
+    "EquipBonus": { "Atk": 6, "Matk": 6, "MaxHp": 50 },
+    "PlayersChoice": true
+  },
+  {
+    "Id": "pinky_ring",
+    "DisplayName": "Pinky Ring [1]",
+    "Kind": "Equipment",
+    "SellPrice": 5000,
+    "SoldBy": "blacksmith",
+    "Part": "Accessory",
+    "CardSlots": 1,
+    "RequiredLevel": 30,
+    "EquipBonus": { "Luk": 2, "Crit": 3 },
+    "PlayersChoice": true,
+    "UpgradesInto": "lucky_beetle",
+    "EndMaterials": [{ "Item": "pharaohs_scarab" }, { "Item": "scarab_gear", "Count": 15 }],
+    "EndZeny": 40000
+  },
+  {
+    "Id": "lucky_beetle",
+    "DisplayName": "Lucky Beetle [1]",
+    "Kind": "Equipment",
+    "SellPrice": 20000,
+    "SoldBy": "blacksmith",
+    "Part": "Accessory",
+    "CardSlots": 1,
+    "RequiredLevel": 70,
+    "EquipBonus": { "Luk": 3, "Atk": 5, "Crit": 6 },
+    "PlayersChoice": true,
+    "UpgradesInto": "loaded_dice",
+    "EndMaterials": [{ "Item": "krampus_horn" }, { "Item": "box_wrapper", "Count": 15 }],
+    "EndZeny": 80000
+  },
+  {
+    "Id": "loaded_dice",
+    "DisplayName": "Loaded Dice [1]",
+    "Kind": "Equipment",
+    "SellPrice": 50000,
+    "SoldBy": "blacksmith",
+    "Part": "Accessory",
+    "CardSlots": 1,
+    "RequiredLevel": 90,
+    "EquipBonus": { "Luk": 4, "Atk": 5, "Crit": 8 },
+    "PlayersChoice": true
+  },
+  {
+    "Id": "participation_medal",
+    "DisplayName": "Participation Medal [1]",
+    "Kind": "Equipment",
+    "SellPrice": 10000,
+    "SoldBy": "blacksmith",
+    "Part": "Accessory",
+    "Def": 2,
+    "CardSlots": 1,
+    "RequiredLevel": 50,
+    "EquipBonus": { "MaxHp": 300 },
+    "PlayersChoice": true,
+    "UpgradesInto": "second_place",
+    "EndMaterials": [{ "Item": "phylactery" }, { "Item": "vampire_fang", "Count": 15 }],
+    "EndZeny": 40000
+  },
+  {
+    "Id": "second_place",
+    "DisplayName": "Second Place [1]",
+    "Kind": "Equipment",
+    "SellPrice": 25000,
+    "SoldBy": "blacksmith",
+    "Part": "Accessory",
+    "Def": 5,
+    "CardSlots": 1,
+    "RequiredLevel": 75,
+    "EquipBonus": { "Vit": 2, "MaxHp": 700 },
+    "PlayersChoice": true,
+    "UpgradesInto": "first_place",
+    "EndMaterials": [{ "Item": "ice_powder" }, { "Item": "curved_antler", "Count": 15 }],
+    "EndZeny": 80000
+  },
+  {
+    "Id": "first_place",
+    "DisplayName": "First Place [1]",
+    "Kind": "Equipment",
+    "SellPrice": 60000,
+    "SoldBy": "blacksmith",
+    "Part": "Accessory",
+    "Def": 10,
+    "CardSlots": 1,
+    "RequiredLevel": 90,
+    "EquipBonus": { "Vit": 3, "MaxHp": 1500 },
+    "PlayersChoice": true
+  },
+  {
+    "Id": "wormskin_belt",
+    "DisplayName": "Wormskin Belt [1]",
+    "Kind": "Equipment",
+    "SellPrice": 15000,
+    "SoldBy": "blacksmith",
+    "Part": "Accessory",
+    "CardSlots": 1,
+    "RequiredLevel": 60,
+    "EquipBonus": { "Agi": 1, "Flee": 9 },
+    "PlayersChoice": true,
+    "UpgradesInto": "slippery_belt",
+    "EndMaterials": [{ "Item": "fang_of_garm" }, { "Item": "frost_tail", "Count": 15 }],
+    "EndZeny": 80000
+  },
+  {
+    "Id": "slippery_belt",
+    "DisplayName": "Slippery Belt [1]",
+    "Kind": "Equipment",
+    "SellPrice": 50000,
+    "SoldBy": "blacksmith",
+    "Part": "Accessory",
+    "CardSlots": 1,
+    "RequiredLevel": 90,
+    "EquipBonus": { "Agi": 2, "Flee": 17 },
+    "PlayersChoice": true
+  },
+  {
     "Id": "honey_jar",
     "DisplayName": "Honey Jar",
     "Kind": "Taming",
@@ -9885,9 +10401,9 @@ window.ROMEL = {
   },
   {
     "Job": "Acolyte",
-    "Name": "Acolyte",
+    "Name": "Clairvoyant",
+    "Description": "Heals, and hits with holy light or a mace.",
     "Tier": 1,
-    "ComingSoon": true,
     "HpBase": 35,
     "HpIncrease": 500,
     "HpFactor": 60,
@@ -9904,6 +10420,8 @@ window.ROMEL = {
       "Luk": [2, 18, 38, 50]
     },
     "Sprites": "Acolyte",
+    "Ghosts": 1,
+    "GhostSkill": "Heal",
     "AttackAnimationSeconds": 0.48,
     "StarterWeapon": "mace",
     "GrowthWeapon20": "morning_star",
@@ -10005,9 +10523,9 @@ window.ROMEL = {
   },
   {
     "Job": "Priest",
-    "Name": "Priest",
+    "Name": "Undertaker",
+    "Description": "Holy magic for groups, or a mace and strong buffs.",
     "Tier": 2,
-    "ComingSoon": true,
     "FirstJob": "Acolyte",
     "HpBase": 35,
     "HpIncrease": 500,
@@ -10029,6 +10547,10 @@ window.ROMEL = {
       "Luk": [1, 3, 10, 21, 31, 39, 50]
     },
     "Sprites": "Priest",
+    "Ghosts": 3,
+    "GhostSkill": "Heal",
+    "AccountBonus": "MaxHp",
+    "AccountBonusStep": 1,
     "AttackAnimationSeconds": 0.48,
     "StarterWeapon": "spiked_mace"
   },
@@ -10055,6 +10577,8 @@ window.ROMEL = {
     },
     "Sprites": "Wizard",
     "Orbs": 4,
+    "AccountBonus": "SkillDamage",
+    "AccountBonusStep": 1,
     "AttackAnimationSeconds": 0.48,
     "StarterWeapon": "bone_wand"
   },
@@ -10087,6 +10611,8 @@ window.ROMEL = {
     },
     "Sprites": "BlacksmithJob",
     "Follower": "MawChest",
+    "AccountBonus": "Power",
+    "AccountBonusStep": 3,
     "AttackAnimationSeconds": 0.32,
     "StarterWeapon": "great_axe"
   },
@@ -10180,8 +10706,8 @@ window.ROMEL = {
   {
     "Job": "Monk",
     "Name": "Monk",
+    "Description": "Bare fists, quick combos and one very big punch.",
     "Tier": 2,
-    "ComingSoon": true,
     "FirstJob": "Acolyte",
     "HpBase": 35,
     "HpIncrease": 650,
@@ -10203,6 +10729,10 @@ window.ROMEL = {
       "Luk": [15, 32, 40]
     },
     "Sprites": "Monk",
+    "Ghosts": 5,
+    "GhostSkill": "CallSpirits",
+    "AccountBonus": "Flee",
+    "AccountBonusStep": 2,
     "AttackAnimationSeconds": 0.48,
     "StarterWeapon": "waghnak"
   },
@@ -10234,6 +10764,8 @@ window.ROMEL = {
     "Sprites": "Sage",
     "Orbs": 4,
     "OrbsAreCards": true,
+    "AccountBonus": "Haste",
+    "AccountBonusStep": 1,
     "AttackAnimationSeconds": 0.48,
     "StarterWeapon": "tome"
   },
@@ -10293,6 +10825,8 @@ window.ROMEL = {
     },
     "Sprites": "Alchemist",
     "Follower": "MerchantChest",
+    "AccountBonus": "ItemHealing",
+    "AccountBonusStep": 2,
     "AttackAnimationSeconds": 0.32,
     "StarterWeapon": "cleaver"
   },
@@ -13925,7 +14459,7 @@ window.ROMEL = {
     "Id": "orb_sentinel",
     "DisplayName": "Orb Sentinel",
     "Level": 77,
-    "MaxHp": 16128,
+    "MaxHp": 17741,
     "Atk": 210,
     "Hit": 187,
     "Flee": 85,
@@ -15014,8 +15548,8 @@ window.ROMEL = {
     "Roles": "Guide",
     "Sprites": "npc_butcher",
     "Map": "culvert",
-    "X": 48.5,
-    "Y": 22.5,
+    "X": 33.5,
+    "Y": 17.5,
     "Greeting": "Mind your step. And your ankles."
   },
   {
@@ -15559,44 +16093,26 @@ window.ROMEL = {
     "Items": [{ "Item": "green_herb", "Count": 5 }]
   },
   {
+    "Id": "q_mushrooms",
+    "Title": "Mushroom Season",
+    "Type": "Kill",
+    "TargetId": "predatory_mushroom",
+    "RequiredCount": 15,
+    "TurnInNpcId": "druid_thornwood",
+    "GuideMonsterId": "predatory_mushroom",
+    "BaseExp": 7500,
+    "JobExp": 5000,
+    "Zeny": 1500,
+    "Items": [{ "Item": "green_herb", "Count": 5 }]
+  },
+  {
     "Id": "q_level20",
     "Title": "Seasoned Adventurer",
     "Type": "ReachBaseLevel",
     "RequiredCount": 20,
     "GuideMonsterId": "predatory_mushroom",
     "Zeny": 2000,
-    "Items": [{ "Item": "yellow_potion", "Count": 5 }, { "Item": "butterfly_wing", "Count": 3 }]
-  },
-  {
-    "Id": "q_butterfly_wing",
-    "Title": "The Quick Way Home",
-    "Description": "Use a Town Warp (bag, I) to get back to town.",
-    "Type": "UseItem",
-    "TargetId": "butterfly_wing",
-    "BaseExp": 900,
-    "JobExp": 600
-  },
-  {
-    "Id": "q_meet_culvert",
-    "Title": "Down the Drain",
-    "Type": "TalkTo",
-    "TargetId": "ratcatcher_culvert",
-    "TurnInNpcId": "ratcatcher_culvert",
-    "BaseExp": 900,
-    "JobExp": 600
-  },
-  {
-    "Id": "q_culvert",
-    "Title": "Beneath the Capital",
-    "Type": "Kill",
-    "TargetId": "culvert_rat",
-    "RequiredCount": 15,
-    "TurnInNpcId": "ratcatcher_culvert",
-    "GuideMonsterId": "culvert_rat",
-    "BaseExp": 9000,
-    "JobExp": 6000,
-    "Zeny": 2000,
-    "Items": [{ "Item": "green_potion", "Count": 5 }]
+    "Items": [{ "Item": "yellow_potion", "Count": 5 }]
   },
   {
     "Id": "q_corpses",
@@ -15633,6 +16149,49 @@ window.ROMEL = {
     "BaseExp": 30000,
     "JobExp": 20000,
     "Zeny": 5000,
+    "Items": [{ "Item": "white_potion", "Count": 3 }, { "Item": "butterfly_wing", "Count": 3 }]
+  },
+  {
+    "Id": "q_butterfly_wing",
+    "Title": "The Quick Way Home",
+    "Description": "Use a Town Warp (bag, I) to get back to town.",
+    "Type": "UseItem",
+    "TargetId": "butterfly_wing",
+    "BaseExp": 900,
+    "JobExp": 600
+  },
+  {
+    "Id": "q_meet_culvert",
+    "Title": "Down the Drain",
+    "Type": "TalkTo",
+    "TargetId": "ratcatcher_culvert",
+    "TurnInNpcId": "ratcatcher_culvert",
+    "BaseExp": 900,
+    "JobExp": 600
+  },
+  {
+    "Id": "q_culvert",
+    "Title": "Beneath the Capital",
+    "Type": "Kill",
+    "TargetId": "culvert_rat",
+    "RequiredCount": 15,
+    "TurnInNpcId": "ratcatcher_culvert",
+    "GuideMonsterId": "culvert_rat",
+    "BaseExp": 9000,
+    "JobExp": 6000,
+    "Zeny": 2000,
+    "Items": [{ "Item": "green_potion", "Count": 5 }]
+  },
+  {
+    "Id": "q_rat_king",
+    "Title": "The Rat King",
+    "Type": "Kill",
+    "TargetId": "rat_king",
+    "TurnInNpcId": "ratcatcher_culvert",
+    "GuideMonsterId": "rat_king",
+    "BaseExp": 40000,
+    "JobExp": 27000,
+    "Zeny": 6000,
     "Items": [{ "Item": "white_potion", "Count": 3 }]
   },
   {
@@ -15658,25 +16217,38 @@ window.ROMEL = {
     "Items": [{ "Item": "yellow_potion", "Count": 10 }]
   },
   {
-    "Id": "q_rat_king",
-    "Title": "The Rat King",
-    "Type": "Kill",
-    "TargetId": "rat_king",
-    "TurnInNpcId": "ratcatcher_culvert",
-    "GuideMonsterId": "rat_king",
-    "BaseExp": 40000,
-    "JobExp": 27000,
-    "Zeny": 6000,
-    "Items": [{ "Item": "white_potion", "Count": 3 }]
-  },
-  {
     "Id": "q_level25",
-    "Title": "Ready for the Barrow",
+    "Title": "Ready for the Herd",
     "Type": "ReachBaseLevel",
     "RequiredCount": 25,
     "GuideMonsterId": "hyena",
     "Zeny": 3000,
     "Items": [{ "Item": "yellow_potion", "Count": 10 }]
+  },
+  {
+    "Id": "q_centaurs",
+    "Title": "Herd of the Steppe",
+    "Type": "Kill",
+    "TargetId": "centaur",
+    "RequiredCount": 12,
+    "TurnInNpcId": "trapper_goldgrass",
+    "GuideMonsterId": "centaur",
+    "BaseExp": 45000,
+    "JobExp": 31000,
+    "Zeny": 4500,
+    "Items": [{ "Item": "yellow_potion", "Count": 10 }]
+  },
+  {
+    "Id": "q_centaur_king",
+    "Title": "The Centaur King",
+    "Type": "Kill",
+    "TargetId": "centaur_king",
+    "TurnInNpcId": "trapper_goldgrass",
+    "GuideMonsterId": "centaur_king",
+    "BaseExp": 80000,
+    "JobExp": 55000,
+    "Zeny": 10000,
+    "Items": [{ "Item": "white_potion", "Count": 5 }]
   },
   {
     "Id": "q_meet_barrow1",
@@ -15711,31 +16283,6 @@ window.ROMEL = {
     "BaseExp": 38000,
     "JobExp": 26000,
     "Zeny": 4000
-  },
-  {
-    "Id": "q_centaurs",
-    "Title": "Herd of the Steppe",
-    "Type": "Kill",
-    "TargetId": "centaur",
-    "RequiredCount": 12,
-    "TurnInNpcId": "trapper_goldgrass",
-    "GuideMonsterId": "centaur",
-    "BaseExp": 45000,
-    "JobExp": 31000,
-    "Zeny": 4500,
-    "Items": [{ "Item": "yellow_potion", "Count": 10 }]
-  },
-  {
-    "Id": "q_centaur_king",
-    "Title": "The Centaur King",
-    "Type": "Kill",
-    "TargetId": "centaur_king",
-    "TurnInNpcId": "trapper_goldgrass",
-    "GuideMonsterId": "centaur_king",
-    "BaseExp": 80000,
-    "JobExp": 55000,
-    "Zeny": 10000,
-    "Items": [{ "Item": "white_potion", "Count": 5 }]
   },
   {
     "Id": "q_level30",
@@ -15812,6 +16359,27 @@ window.ROMEL = {
     "Items": [{ "Item": "white_potion", "Count": 5 }]
   },
   {
+    "Id": "q_level38",
+    "Title": "Elite",
+    "Type": "ReachBaseLevel",
+    "RequiredCount": 38,
+    "GuideMonsterId": "yeti",
+    "Zeny": 10000,
+    "Items": [{ "Item": "white_potion", "Count": 10 }]
+  },
+  {
+    "Id": "q_frost_mother",
+    "Title": "The Frost Mother",
+    "Type": "Kill",
+    "TargetId": "frost_mother",
+    "TurnInNpcId": "scout_frostmere",
+    "GuideMonsterId": "frost_mother",
+    "BaseExp": 160000,
+    "JobExp": 110000,
+    "Zeny": 15000,
+    "Items": [{ "Item": "white_potion", "Count": 10 }]
+  },
+  {
     "Id": "q_meet_barrow3",
     "Title": "The Last Lamp",
     "Type": "TalkTo",
@@ -15832,27 +16400,6 @@ window.ROMEL = {
     "JobExp": 85000,
     "Zeny": 8000,
     "Items": [{ "Item": "green_potion", "Count": 10 }]
-  },
-  {
-    "Id": "q_frost_mother",
-    "Title": "The Frost Mother",
-    "Type": "Kill",
-    "TargetId": "frost_mother",
-    "TurnInNpcId": "scout_frostmere",
-    "GuideMonsterId": "frost_mother",
-    "BaseExp": 160000,
-    "JobExp": 110000,
-    "Zeny": 15000,
-    "Items": [{ "Item": "white_potion", "Count": 10 }]
-  },
-  {
-    "Id": "q_level38",
-    "Title": "Elite",
-    "Type": "ReachBaseLevel",
-    "RequiredCount": 38,
-    "GuideMonsterId": "yeti",
-    "Zeny": 10000,
-    "Items": [{ "Item": "white_potion", "Count": 10 }]
   },
   {
     "Id": "q_warden",
@@ -16973,6 +17520,11 @@ window.ROMEL = {
 ],
 "releases": [
   {
+    "Version": "0.4.0",
+    "Date": "2026-12-30",
+    "Changes": "New: the Clairvoyant, and from Job 40 the Undertaker and the Monk. Healing summons ghosts that hit along with you. The Undertaker is a caster or swings a mace, the Monk fights with bare fists or knuckles.\nNew: second jobs help the whole account. At Base Lv 40, 60, 80 and 100 each gives all your characters a bonus, for as long as you keep it: see Classes in the Album.\nNew: nine accessories made of what bosses leave: for crit, for HP and DEF, or for AVD. After the Orc Warlord, a side quest from Craftsman Robin leads to the first.\nNew: parties of up to three. Click a player to invite them, or open Party (T) for parties anybody can join. Everybody nearby gets EXP and their own loot, monsters come back faster, and you can follow somebody. A side quest from Lv 5 on shows you the window. /p talks to the party.\nHeals and buffs of the Clairvoyant, Undertaker, Maw Tamer and Brewkeeper help the others of your party within 8 tiles, on auto too.\nStrong bosses can be fought together: open a seal, and your party in the same map is asked along. The boss has more HP then, and only whoever has a seal of their own gets loot.\nThe Tower can be climbed together, from Lv 20 on: whoever leads the party picks the floor. There are more and tougher monsters, each of you earns more, the blessings are for all, and whoever falls gets up when the floor is cleared. Parties of two and three have record lists of their own.\nNew: Pay Waykeepers. Walking to another map teleports you at Waykeepers on the way where that saves two maps or more, for their usual fee. It works for quests, hunts and bounties too. It is on from the start: turn it off on the World Map.\nMonsters that are knocked back or pulled in slide there instead of jumping.\nPotions, food, wings and other usable items can go on the hotbar: drag them out of the bag, or pick one and press To hotbar.\nFixed: on a MacBook the zoom went out until the whole map was in view, and hardly in. It now shows as much as on other computers.\nDotted words can be tapped: they explain Warded and Armored, and what an upgrade needs says where to get it.\nThe Album tells more of a monster the more you have beaten: first its drops, then its HP, ATK, DEF and MDEF, then its ACC and AVD. A drop you never had is ???.\nPets are a tab of the Album now, with those you have not caught yet. P still opens them.\nSecond Wind says how much SP a kill gives you.\nAuto-battle keeps Mana Shell up, not only when you are hurt, and the auto-skill bar shows your buffs first.\nThe mount key works at once, and a blow while you walk no longer pulls you back.\nSeals stay in your bag: they can no longer be put into storage. Those in storage can be taken out.\nFixed: catching one of the strong Elder Oak's saplings made it unbeatable. They can no longer be caught.\nNew characters have First Aid and Roundhouse on the auto-skill bar, and so do Novices whose bar was empty.\nBounties start at Base Lv 10, on three different monsters.\nThe Album's search box is wide again, and the item picked in your bag stands out more.\nThe Skills window names the build you follow.\nNew: Track at a craftsman puts a recipe into the quest panel, with what you still need. Its Go hunts the monster that drops it. The Upgrade window has a Track too.\nNew: a side quest from Lv 10 on, The Right Tool, leads to your first crafted weapon.\nA strong boss's room closes a minute after you win, with a countdown.\nMain quests up to Job 40 finish one place before the next, without going back and forth. Predatory Mushrooms have a quest too.\nWeapons list the jobs that can use them. Skill, choice and blessing texts are shorter.\nThe chat keeps the last 100 system messages too. A button hides them.\nMissing a catch holds your attack, so you no longer kill what you want to tame. Taming items work without a target.\nA new level shows a burst of light, other players' too, and has a new sound.\nTower: the way up to the next floor is a quick fade to black.\nTower: monsters there can no longer be caught.\nThe damage of ghosts shows a moment after your own, beside it.\nCards show their monster in the bag. From there you can deposit them, find them in the Album, or insert them: a window lists the gear they fit and asks before a card goes in for good.\nWith Light Step and Omen on the auto-skill bar, Omen is also cast on longer walks, for the speed. It does not stop you or get you off a mount.\nGear that can't be upgraded says so.\nFixed: the way to another map could get stuck on a black screen when the server was busy.\nFixed: a short stall of the server could leave your game stuck, or stop saving your character."
+  },
+  {
     "Version": "0.3.0",
     "Date": "2026-12-27",
     "Changes": "New: strong bosses. Normal monsters rarely drop a seal, which opens a fight with the strong version of their map's boss, for you alone. Red on the ground is danger, green is safe.\nA boss always drops its seal until you have beaten its strong version once. After the Orc Warlord, a side quest shows you how.\nWeapons and refining count for much more from level 40 on, and monsters have more HP from level 34 on. The best place to train is no longer the same for every class.\nNew: the job change is a quest as soon as your job level is high enough, with a Go button.\nSecond jobs start stronger: 10 skill points instead of 3 and a +5 weapon. Who has one already gets the missing 7 points.\nThe recommended builds plan every skill point.\nOrbcaller, Cataclyst and Fatedealer: Fire, Cold and Lightning Bolt go to level 15, and there are three new skills: Thick Skull, Weak Spot and Marked Cards. No point has to go into the other elements any more.\nLucky Draw also throws Spirit Bolts where they hurt more. Whoever has used up the free skill reset gets another in these three classes.\nMonsters more than 5 levels below you give less EXP, so your own level is the best place to train. Their loot and cards stay the same.\nThe stat point quest is done when all your points are spent.\nNew: mounts. From level 20 Stablemaster Hedda in Romelstead gives you a horse, and you get on by yourself on longer walks. There are twelve to collect: see Mounts in the Album.\nNew: Waykeepers in the Sunscorch Desert, the Hollow Graveyard and Old Barrow B1.\nNew: side quests from Romelstead on show you the Exchange, crafting, upgrades, cards in gear and pets.\nThe leaderboard and the tower's records of any class say which class everybody is.\nAlbum: cards are sorted by map, those you have not deposited are grey, and there is a search and a filter.\nAlbum: a deposited card can be taken out again. Its bonus goes and the card is back in your bag.\nAlbum: dishes are sorted by cooking station. Search stars=3 for those of 3 stars.\nFixed: an update no longer resets your sound, zoom, keys and other options. Most of what the last one reset comes back by itself.\nFixed: a warg in Grimtusk Hold no longer hides in the trees of the south-west corner.\nFixed: a Map Warp or Town Warp used while walking stops you at once, without pulling you back.\nTrees and the roofs of towns fade while they cover you or your fight, and the quest panel folds to one line.\nBig numbers have commas.\nNew: a yellow arrow points at where you are walking, on the ground, the minimap and the area map, and the World Map shows which map you are going to.\nThe way to another map is a fade to black with its name and a tip.\nCraftsmen show what beats your gear first, how much better it is, and what you can make right now.\nShops and craftsmen have a search box, and craftsmen a button for each kind of gear.\nSell spare gear also sells plain gear 15 or more levels below you, unless it beats what you wear.\nPicking something from a full bag, shop or storage no longer stutters.\nThe townspeople have put some clothes on.\nThe Skills window opens on your latest job, and all skill icons look alike.\nThe cooking window shows your gold.\nNew: this list. The version at the title opens it.\nCoin Blast: the coins fly out of the chest and bounce off the target."
@@ -16985,6 +17537,16 @@ window.ROMEL = {
   { "Version": "0.1.0", "Date": "2026-12-25", "Changes": "Romel is open to everybody." }
 ],
 "side_quests": [
+  {
+    "Id": "side_weapon",
+    "Title": "The Right Tool",
+    "Description": "A better weapon makes the biggest difference. Bring me what yours takes, and I'll make it.",
+    "Type": "CraftWeapon",
+    "TargetId": "craftsman",
+    "Town": "southgate",
+    "MinLevel": 10,
+    "Zeny": 1000
+  },
   {
     "Id": "side_exchange",
     "Title": "Buy Low, Sell High",
@@ -17020,6 +17582,17 @@ window.ROMEL = {
     "Zeny": 2000
   },
   {
+    "Id": "side_accessory",
+    "Title": "Finders Keepers",
+    "Description": "Bring me the Warlord's Badge and 15 Orc Tusk, and I'll make you something to wear.",
+    "Type": "CraftAccessory",
+    "TargetId": "craftsman",
+    "GuideMonsterId": "orc_warlord",
+    "Town": "southgate",
+    "MinLevel": 20,
+    "Zeny": 2000
+  },
+  {
     "Id": "side_upgrade",
     "Title": "Better Than New",
     "Description": "Upgrade a crafted piece with loot and gold in the Equipment window (E).",
@@ -17038,7 +17611,7 @@ window.ROMEL = {
   {
     "Id": "side_pet",
     "Title": "Good Company",
-    "Description": "Buy a Honey Jar, weaken a Creeperling and press Catch, then use the egg in your bag (I).",
+    "Description": "Buy a few Honey Jars: each has a 20% to 40% chance, more the weaker the Creeperling. Press Catch, then use the egg in your bag (I).",
     "Type": "OwnPet",
     "TargetId": "tool_dealer_highcrest",
     "Town": "highcrest",
@@ -17056,6 +17629,15 @@ window.ROMEL = {
     "MinLevel": 20,
     "BaseExp": 500,
     "JobExp": 250
+  },
+  {
+    "Id": "side_party",
+    "Title": "The More the Merrier",
+    "Description": "In the Party window (T), join an open party or press Open to all, so that others can join you.",
+    "Type": "BeInParty",
+    "Town": "southgate",
+    "MinLevel": 5,
+    "Zeny": 500
   }
 ],
 "skills": [
@@ -17444,7 +18026,11 @@ window.ROMEL = {
     "Job": "Acolyte",
     "Kind": "Heal",
     "Area": "Self",
+    "Traits": "ReachesParty",
     "Numbers": {
+      "CallsGhosts": 1,
+      "GhostPercent": 15,
+      "GhostSeconds": 20,
       "SpCost": [13, 16, 19, 22, 25, 28, 31, 34, 37, 40],
       "AfterCastDelaySeconds": 1,
       "HealPower": [12, 20, 28, 36, 44, 52, 60, 68, 76, 84]
@@ -17452,7 +18038,7 @@ window.ROMEL = {
   },
   {
     "Id": "HolyLightStrike",
-    "Name": "Holy Light Strike",
+    "Name": "Ghostly Light",
     "Job": "Acolyte",
     "Kind": "Magic",
     "Area": "Single",
@@ -17467,10 +18053,11 @@ window.ROMEL = {
   },
   {
     "Id": "Blessing",
-    "Name": "Blessing",
+    "Name": "Omen",
     "Job": "Acolyte",
     "Kind": "Buff",
     "Area": "Self",
+    "Traits": "ReachesParty",
     "Numbers": {
       "SpCost": [28, 32, 36, 40, 44, 48, 52, 56, 60, 64],
       "BuffSeconds": [120, 140, 160, 180, 200, 220, 240, 260, 280, 300],
@@ -17493,7 +18080,7 @@ window.ROMEL = {
   },
   {
     "Id": "IncreaseAgility",
-    "Name": "Increase Agility",
+    "Name": "Light Step",
     "Job": "Acolyte",
     "Kind": "Passive",
     "Area": "Self",
@@ -17505,10 +18092,11 @@ window.ROMEL = {
   },
   {
     "Id": "KyrieEleison",
-    "Name": "Kyrie Eleison",
+    "Name": "Shroud",
     "Job": "Acolyte",
     "Kind": "Buff",
     "Area": "Self",
+    "Traits": "ReachesParty",
     "Requires": [{ "Skill": "Heal", "Level": 5 }],
     "Numbers": {
       "SpCost": [22, 24, 26, 28, 30, 32, 34, 36, 38, 40],
@@ -17521,7 +18109,7 @@ window.ROMEL = {
   },
   {
     "Id": "LightShield",
-    "Name": "Light Shield",
+    "Name": "Sixth Sense",
     "Job": "Acolyte",
     "MaxLevel": 5,
     "Kind": "Buff",
@@ -17537,10 +18125,10 @@ window.ROMEL = {
   },
   {
     "Id": "Ruwach",
-    "Name": "Ruwach",
+    "Name": "Third Eye",
     "Job": "Acolyte",
     "MaxLevel": 1,
-    "Kind": "Reveal",
+    "Kind": "Magic",
     "Area": "AroundCaster",
     "Traits": "ManualOnly",
     "Element": "Holy",
@@ -17549,16 +18137,21 @@ window.ROMEL = {
       "DamagePercent": 150,
       "CooldownSeconds": 0.5,
       "AreaRadius": 5,
-      "AfterCastDelaySeconds": 1
+      "AfterCastDelaySeconds": 1,
+      "DebuffSeconds": 10,
+      "TargetDamageTakenPercent": 10
     }
   },
   {
     "Id": "MacesMastery",
-    "Name": "Maces Mastery",
+    "Name": "Blunt Answer",
     "Job": "Acolyte",
     "Kind": "Passive",
     "Area": "Self",
-    "Numbers": { "AutoAttackFlat": [20, 40, 60, 80, 100, 120, 140, 160, 180, 200] },
+    "Numbers": {
+      "GhostEveryHits": 5,
+      "AutoAttackFlat": [20, 40, 60, 80, 100, 120, 140, 160, 180, 200]
+    },
     "PassiveWeapons": ["Mace", "Knuckle"],
     "Passive": [
       {
@@ -18174,7 +18767,6 @@ window.ROMEL = {
     "Job": "Wizard",
     "Kind": "Buff",
     "Area": "Self",
-    "Traits": "AutoWhenHurt",
     "Requires": [{ "Skill": "SoulDrain", "Level": 3 }],
     "Numbers": {
       "MatkPercent": 10,
@@ -18330,7 +18922,6 @@ window.ROMEL = {
     "Job": "Sage",
     "Kind": "Buff",
     "Area": "Self",
-    "Traits": "AutoWhenHurt",
     "Requires": [{ "Skill": "Earthquake", "Level": 3 }],
     "Numbers": {
       "MatkPercent": 10,
@@ -18731,21 +19322,21 @@ window.ROMEL = {
   },
   {
     "Id": "MagnusExorcismus",
-    "Name": "Magnus Exorcismus",
+    "Name": "Haunting",
     "Job": "Priest",
     "Kind": "Ground",
     "Area": "AroundTarget",
-    "Traits": "OnlyVsUndeadDemon",
     "Requires": [{ "Skill": "TurnUndead", "Level": 3 }],
     "Element": "Holy",
     "Numbers": {
+      "BonusVsUndeadDemonPercent": 50,
       "SpCost": [44, 48, 52, 56, 60, 64, 68, 72, 76, 80],
-      "DamagePercent": [100, 200, 300, 400, 500, 600, 700, 800, 900, 1000],
-      "CastSeconds": 4,
+      "DamagePercent": [120, 240, 360, 480, 600, 720, 840, 960, 1080, 1200],
+      "CastSeconds": 3,
       "AfterCastDelaySeconds": 2,
       "CooldownSeconds": 8,
-      "ZoneSeconds": 8,
-      "ZoneHits": [3, 3, 4, 4, 5, 5, 6, 6, 7, 7],
+      "ZoneSeconds": 5,
+      "ZoneHits": [2, 2, 2, 3, 3, 3, 3, 4, 4, 4],
       "Range": 9,
       "AreaRadius": 2.5,
       "ZoneInterval": 1
@@ -18753,14 +19344,14 @@ window.ROMEL = {
   },
   {
     "Id": "TurnUndead",
-    "Name": "Turn Undead",
+    "Name": "Nail in the Coffin",
     "Job": "Priest",
     "Kind": "Magic",
     "Area": "Single",
-    "Traits": "OnlyVsUndeadDemon",
     "Requires": [{ "Skill": "HolyLightStrike", "Level": 3 }],
     "Element": "Holy",
     "Numbers": {
+      "BonusVsWeakPercent": 100,
       "InstantKillPercent": [2, 4, 6, 8, 10, 12, 14, 16, 18, 20],
       "SpCost": [20, 20, 20, 20, 20, 40, 40, 40, 40, 40],
       "DamagePercent": [60, 120, 180, 240, 300, 360, 420, 480, 540, 600],
@@ -18771,11 +19362,11 @@ window.ROMEL = {
   },
   {
     "Id": "Sanctuary",
-    "Name": "Sanctuary",
+    "Name": "Resting Place",
     "Job": "Priest",
     "Kind": "Ground",
     "Area": "Self",
-    "Traits": "AutoWhenHurt",
+    "Traits": "AutoWhenHurt, ReachesParty",
     "Requires": [{ "Skill": "Heal", "Level": 5 }],
     "Element": "Holy",
     "Numbers": {
@@ -18792,11 +19383,13 @@ window.ROMEL = {
   },
   {
     "Id": "ImpositioManus",
-    "Name": "Impositio Manus",
+    "Name": "Steady Hand",
     "Job": "Priest",
     "Kind": "Buff",
     "Area": "Self",
+    "Traits": "ReachesParty",
     "Numbers": {
+      "AutoAttackPercent": [1, 2, 3, 5, 6, 7, 8, 10, 11, 12],
       "AutoIgnoreDefPercent": [10, 20, 30, 40, 50, 60, 70, 80, 90, 100],
       "AutoSizeCorrectionPercent": [10, 20, 30, 40, 50, 60, 70, 80, 90, 100],
       "SpCost": [24, 28, 32, 36, 40, 44, 48, 52, 56, 60],
@@ -18812,11 +19405,12 @@ window.ROMEL = {
   },
   {
     "Id": "Magnificat",
-    "Name": "Magnificat",
+    "Name": "Easy Breathing",
     "Job": "Priest",
     "MaxLevel": 5,
     "Kind": "Buff",
     "Area": "Self",
+    "Traits": "ReachesParty",
     "Numbers": {
       "SpRegenPercent": [40, 80, 120, 160, 200],
       "SpCost": [25, 30, 35, 40, 45],
@@ -18826,15 +19420,16 @@ window.ROMEL = {
   },
   {
     "Id": "Gloria",
-    "Name": "Gloria",
+    "Name": "Lucky Charm",
     "Job": "Priest",
     "MaxLevel": 5,
     "Kind": "Buff",
     "Area": "Self",
+    "Traits": "ReachesParty",
     "Requires": [{ "Skill": "Magnificat", "Level": 3 }],
     "Numbers": {
       "SpCost": [23, 26, 29, 32, 35],
-      "BuffSeconds": 30,
+      "BuffSeconds": 120,
       "AfterCastDelaySeconds": 2
     },
     "Buff": [
@@ -18843,7 +19438,7 @@ window.ROMEL = {
   },
   {
     "Id": "Aspersio",
-    "Name": "Aspersio",
+    "Name": "Holy Water",
     "Job": "Priest",
     "MaxLevel": 2,
     "Kind": "Buff",
@@ -18854,7 +19449,7 @@ window.ROMEL = {
   },
   {
     "Id": "HolyBooster",
-    "Name": "Holy Booster",
+    "Name": "Brighter Light",
     "Job": "Priest",
     "MaxLevel": 5,
     "Kind": "Passive",
@@ -18868,7 +19463,7 @@ window.ROMEL = {
   },
   {
     "Id": "PriestSpiritualRecovery",
-    "Name": "Increase Spiritual Recovery",
+    "Name": "Clear Mind",
     "Job": "Priest",
     "Kind": "Passive",
     "Area": "Self",
@@ -18881,11 +19476,12 @@ window.ROMEL = {
   },
   {
     "Id": "TripleAttack",
-    "Name": "Triple Attack",
+    "Name": "Jab",
     "Job": "Monk",
     "Kind": "Passive",
     "Area": "Self",
     "Numbers": {
+      "CallsGhosts": 1,
       "DamagePercent": [120, 140, 160, 180, 200, 220, 240, 260, 280, 300],
       "ProcChancePercent": 20
     },
@@ -18893,7 +19489,7 @@ window.ROMEL = {
   },
   {
     "Id": "ChainCombo",
-    "Name": "Chain Combo",
+    "Name": "Body Kick",
     "Job": "Monk",
     "MaxLevel": 5,
     "Kind": "Physical",
@@ -18901,6 +19497,7 @@ window.ROMEL = {
     "Traits": "ManualOnly",
     "Requires": [{ "Skill": "TripleAttack", "Level": 5 }],
     "Numbers": {
+      "CallsGhosts": 1,
       "SpCost": [10, 14, 17, 21, 26],
       "DamagePercent": [400, 480, 560, 640, 720],
       "AfterCastDelaySeconds": 1.1
@@ -18909,13 +19506,15 @@ window.ROMEL = {
   },
   {
     "Id": "ComboFinish",
-    "Name": "Combo Finish",
+    "Name": "Uppercut",
     "Job": "Monk",
     "Kind": "Physical",
     "Area": "Single",
     "Traits": "ManualOnly",
     "Requires": [{ "Skill": "ChainCombo", "Level": 3 }],
     "Numbers": {
+      "BonusVsBossPercent": 60,
+      "CallsGhosts": 1,
       "SpCost": [15, 19, 24, 29, 35, 37, 39, 41, 43, 45],
       "DamagePercent": [560, 640, 720, 800, 880, 1000, 1120, 1240, 1360, 1480],
       "AfterCastDelaySeconds": 1
@@ -18924,57 +19523,55 @@ window.ROMEL = {
   },
   {
     "Id": "CallSpirits",
-    "Name": "Call Spirits",
+    "Name": "Gather Round",
     "Job": "Monk",
     "MaxLevel": 5,
-    "Kind": "Buff",
+    "Kind": "Call",
     "Area": "Self",
     "Numbers": {
-      "IgnoreDefPercent": [2, 4, 6, 8, 10],
+      "CallsGhosts": [1, 2, 3, 4, 5],
+      "GhostSeconds": 300,
+      "GhostAtk": 10,
+      "GhostIgnoreDefPercent": 2,
       "SpCost": 8,
-      "BuffSeconds": 300,
       "AfterCastDelaySeconds": 1
-    },
-    "Buff": [
-      { "Stat": "Atk", "Levels": [10, 20, 30, 40, 50] }
-    ]
+    }
   },
   {
     "Id": "Investigate",
-    "Name": "Investigate",
+    "Name": "Pressure Point",
     "Job": "Monk",
     "Kind": "Physical",
     "Area": "Single",
     "Traits": "IgnoresFlee, IgnoresDef",
     "Requires": [{ "Skill": "CallSpirits", "Level": 3 }],
     "Numbers": {
+      "NeedsGhosts": 1,
       "DefScalingPercent": 100,
       "SpCost": [12, 15, 18, 21, 24, 24, 24, 24, 24, 24],
       "DamagePercent": [350, 500, 650, 800, 950, 1010, 1070, 1130, 1190, 1250],
       "CooldownSeconds": 3,
       "Range": 1.5
-    },
-    "RequiresBuff": "CallSpirits"
+    }
   },
   {
     "Id": "CriticalExplosion",
-    "Name": "Critical Explosion",
+    "Name": "Short Temper",
     "Job": "Monk",
     "MaxLevel": 5,
     "Kind": "Buff",
     "Area": "Self",
     "Traits": "StopsRegen",
     "Requires": [{ "Skill": "CallSpirits", "Level": 5 }],
-    "Numbers": { "SpCost": 15, "BuffSeconds": 180, "AfterCastDelaySeconds": 1 },
+    "Numbers": { "NeedsGhosts": 1, "SpCost": 15, "BuffSeconds": 180, "AfterCastDelaySeconds": 1 },
     "Buff": [
       { "Stat": "Atk", "Levels": [10, 20, 30, 40, 50] },
       { "Stat": "Crit", "Levels": [10, 12, 15, 17, 20] }
-    ],
-    "RequiresBuff": "CallSpirits"
+    ]
   },
   {
     "Id": "AsuraStrike",
-    "Name": "Asura Strike",
+    "Name": "Haymaker",
     "Job": "Monk",
     "Kind": "Physical",
     "Area": "Single",
@@ -18982,19 +19579,21 @@ window.ROMEL = {
     "Requires": [{ "Skill": "CriticalExplosion", "Level": 3 }, { "Skill": "Investigate", "Level": 3 }],
     "Element": "Neutral",
     "Numbers": {
-      "DamagePercent": [400, 800, 1200, 1600, 2000, 2400, 2800, 3200, 3600, 4000],
+      "BonusVsBossPercent": 60,
+      "SpendsGhosts": 5,
+      "SpendsGhostsAfterCombo": 3,
+      "DamagePercent": [750, 1500, 2250, 3000, 3750, 4500, 5250, 6000, 6750, 7500],
       "FlatDamage": [1000, 1500, 2000, 2500, 3000, 3500, 4000, 4500, 5000, 5500],
       "CastSeconds": 1,
       "CooldownSeconds": [10, 10, 10, 10, 10, 9, 8, 7, 6, 5],
       "Range": 3,
       "AfterCastDelaySeconds": 1
     },
-    "RequiresBuff": "CriticalExplosion",
-    "ConsumesBuff": "CallSpirits"
+    "RequiresBuff": "CriticalExplosion"
   },
   {
     "Id": "SteelBody",
-    "Name": "Steel Body",
+    "Name": "Stone Stance",
     "Job": "Monk",
     "MaxLevel": 5,
     "Kind": "Buff",
@@ -19012,7 +19611,7 @@ window.ROMEL = {
   },
   {
     "Id": "IronFist",
-    "Name": "Iron Fist",
+    "Name": "Hard Knuckles",
     "Job": "Monk",
     "Kind": "Passive",
     "Area": "Self",
@@ -19027,7 +19626,7 @@ window.ROMEL = {
   },
   {
     "Id": "SpiritsRecovery",
-    "Name": "Spirits Recovery",
+    "Name": "Second Breath",
     "Job": "Monk",
     "MaxLevel": 5,
     "Kind": "Passive",
@@ -19043,7 +19642,7 @@ window.ROMEL = {
   },
   {
     "Id": "MonkFlee",
-    "Name": "Flee",
+    "Name": "Sway",
     "Job": "Monk",
     "Kind": "Passive",
     "Area": "Self",
@@ -19096,6 +19695,7 @@ window.ROMEL = {
     "Job": "Blacksmith",
     "Kind": "Buff",
     "Area": "Self",
+    "Traits": "ReachesParty",
     "Requires": [{ "Skill": "Hammerfall", "Level": 2 }],
     "Numbers": {
       "SpCost": [11, 12, 13, 14, 15, 16, 17, 18, 19, 20],
@@ -19115,9 +19715,11 @@ window.ROMEL = {
     "MaxLevel": 5,
     "Kind": "Buff",
     "Area": "Self",
+    "Traits": "ReachesParty",
     "Requires": [{ "Skill": "AdrenalineRush", "Level": 3 }],
     "Numbers": {
       "AtkPercent": [5, 10, 15, 20, 25],
+      "AtkPercentOthers": [1, 2, 3, 4, 5],
       "SpCost": [12, 16, 20, 24, 28],
       "BuffSeconds": [110, 120, 130, 140, 150],
       "AfterCastDelaySeconds": 1.5
@@ -19146,6 +19748,7 @@ window.ROMEL = {
     "Job": "Blacksmith",
     "Kind": "Buff",
     "Area": "Self",
+    "Traits": "ReachesParty",
     "Requires": [{ "Skill": "WeaponryResearch", "Level": 3 }],
     "Numbers": {
       "SizeCorrectionPercent": [10, 20, 30, 40, 50, 60, 70, 80, 90, 100],
@@ -19308,6 +19911,7 @@ window.ROMEL = {
     "MaxLevel": 5,
     "Kind": "Buff",
     "Area": "Self",
+    "Traits": "ReachesParty",
     "Numbers": {
       "SpCost": 40,
       "AfterCastDelaySeconds": 1,

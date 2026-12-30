@@ -40,7 +40,7 @@ for (const q of D.quests) { for (const i of q.Items || []) (rewardOf[i.Item] ??=
 const petOfMonster = by(D.pets, 'Monster');
 const upgradeFrom = group(D.items, i => i.UpgradesInto);
 // First jobs in the order they came out, then those still to come. Add each one here when it opens.
-const released = ['Merchant', 'Mage'], releasedAs = j => released.includes(j.Job) ? released.indexOf(j.Job) : released.length;
+const released = ['Merchant', 'Mage', 'Acolyte'], releasedAs = j => released.includes(j.Job) ? released.indexOf(j.Job) : released.length;
 const firstJobs = D.jobs.filter(j => j.Tier === 1).sort((a, b) => releasedAs(a) - releasedAs(b)), secondJobs = group(D.jobs, j => j.Tier === 2 ? j.FirstJob ?? j.Parent : null);
 
 function url(k, id) { return `#/${k}/${encodeURIComponent(id)}`; }
@@ -142,7 +142,9 @@ function tree(nodes, needs, { w = 200, h = 54, gapX = 44, gapY = 12, draw }) {
   const inside = new Set(nodes), depth = new Map(), row = new Map(), taken = {};
   const deep = n => { if (!depth.has(n)) { depth.set(n, 0); depth.set(n, Math.max(0, ...needs(n).filter(p => inside.has(p)).map(p => deep(p) + 1))); } return depth.get(n); };
   nodes.forEach(deep);
-  const kids = n => nodes.filter(k => needs(k).includes(n) && depth.get(k) === depth.get(n) + 1);
+  // Whoever needs a second one as well comes last, next to the row that one gets: fewer lines cross.
+  const parents = n => needs(n).filter(p => inside.has(p)).length;
+  const kids = n => nodes.filter(k => needs(k).includes(n) && depth.get(k) === depth.get(n) + 1).sort((a, b) => parents(a) - parents(b));
   let next = 0;
   const free = (d, r) => !(taken[d] ??= new Set()).has(r);
   const place = (n, r) => {
@@ -165,7 +167,9 @@ function tree(nodes, needs, { w = 200, h = 54, gapX = 44, gapY = 12, draw }) {
 const KindColor = s => s.Kind === 'Passive' ? '#8b8260' : s.Kind === 'Physical' ? '#d9536b' : s.Kind === 'Magic' ? '#7fb2e8' : ['Heal', 'Cure'].includes(s.Kind) ? '#8fc14f' : '#e9b872';
 const maxLevel = s => s.MaxLevel ?? 10;
 const at = (v, lv) => Array.isArray(v) ? v[Math.min(lv, v.length) - 1] : v;
-const NumberNames = { SpCost: 'SP', ZenyCost: 'Gold', DamagePercent: 'Damage %', CooldownSeconds: 'Cooldown s', CastSeconds: 'Cast s', AfterCastDelaySeconds: 'Delay s', AreaRadius: 'Radius', BuffSeconds: 'Lasts s', MaxTargets: 'Targets', StatusChancePercent: 'Ailment %', StatusSeconds: 'Ailment s', MatkPartPercent: '+ MATK %', FlatDamage: '+ Damage', AspdPercent: 'ASPD %', AspdPercentOther: 'ASPD %, other weapons', LineLength: 'Length', LineWidth: 'Width', ZoneDamagePercent: 'Burning ground, % of the hit', ZoneSeconds: 'Ground lasts s', HomunculusSeconds: 'Acts every s', HealMaxHpPercent: 'Heals % of Max HP' };
+const NumberNames = { SpCost: 'SP', ZenyCost: 'Gold', DamagePercent: 'Damage %', CooldownSeconds: 'Cooldown s', CastSeconds: 'Cast s', AfterCastDelaySeconds: 'Delay s', AreaRadius: 'Radius', BuffSeconds: 'Lasts s', MaxTargets: 'Targets', StatusChancePercent: 'Ailment %', FleePercent: 'AVD %', TargetAspdSlowPercent: 'Target ASPD -%', StatusSeconds: 'Ailment s', MatkPartPercent: '+ MATK %', FlatDamage: '+ Damage', AspdPercent: 'ASPD %', AspdPercentOther: 'ASPD %, other weapons', LineLength: 'Length', LineWidth: 'Width', ZoneDamagePercent: 'Burning ground, % of the hit', ZoneSeconds: 'Ground lasts s', HomunculusSeconds: 'Acts every s', HealMaxHpPercent: 'Heals % of Max HP', AtkPercentOthers: 'ATK %, your party', CallsGhosts: 'Ghosts called', GhostPercent: 'Ghost hit %', GhostSeconds: 'Ghosts stay s', NeedsGhosts: 'Ghosts needed', SpendsGhosts: 'Ghosts spent', SpendsGhostsAfterCombo: 'Ghosts spent after a combo', GhostEveryHits: 'A ghost every hits', GhostAtk: 'ATK per ghost', GhostIgnoreDefPercent: 'Ignores DEF % per ghost', BonusVsUndeadDemonPercent: '+ % on Undead, Demon', BonusVsWeakPercent: '+ % on the badly hurt', BonusVsBossPercent: '+ % on bosses', HitLimit: 'Hits taken', ZoneHeal: 'Heals each time' };
+// What a second job gives every character of the account, at each of four levels.
+const AccountBonusText = { MaxHp: n => `+${n}% Max HP`, SkillDamage: n => `+${n}% skill damage`, Power: n => `+${n} ATK and MATK`, Flee: n => `+${n} AVD`, Haste: n => `+${n} Haste`, ItemHealing: n => `+${n}% healing from items` };
 const FirstNumbers = ['DamagePercent', 'MatkPartPercent', 'FlatDamage', 'Hits', 'SpCost', 'ZenyCost', 'CooldownSeconds', 'CastSeconds', 'AfterCastDelaySeconds', 'Range', 'AreaRadius', 'MaxTargets'];
 function skillColumns(s) {
   const cols = Object.entries(s.Numbers || {}).sort((a, b) => (FirstNumbers.indexOf(a[0]) + 1 || 99) - (FirstNumbers.indexOf(b[0]) + 1 || 99)).map(([k, v]) => [NumberNames[k] ?? words(k).replace(/ Percent$/, ' %').replace(/ Seconds$/, ' s'), v]);
@@ -388,7 +392,7 @@ const pages = {
   }, one(id) {
     const j = Job[id]; if (!j || !canPlay(id)) return missing();
     const line = [j, Job[j.FirstJob], id === 'Novice' ? null : Job.Novice].filter(Boolean), next = (secondJobs[id] || []).filter(k => canPlay(k.Job));
-    page.innerHTML = `<div class="head">${sprite('jobs/' + id, 96)}${j.Follower ? sprite('followers/' + id, 72) : ''}<div><h1>${esc(j.Name)}</h1>${j.FirstJob ? `from <a href="${url('classes', j.FirstJob)}">${esc(Job[j.FirstJob].Name)}</a>` : ''}${next.length ? `becomes ${next.map(k => `<a href="${url('classes', k.Job)}">${esc(k.Name)}</a>`).join(' or ')}` : ''}<p>${esc(j.Description).replace(/\n/g, '<br>')}</p></div></div>
+    page.innerHTML = `<div class="head">${sprite('jobs/' + id, 96)}${j.Follower ? sprite('followers/' + id, 72) : ''}<div><h1>${esc(j.Name)}</h1>${j.FirstJob ? `from <a href="${url('classes', j.FirstJob)}">${esc(Job[j.FirstJob].Name)}</a>` : ''}${next.length ? `becomes ${next.map(k => `<a href="${url('classes', k.Job)}">${esc(k.Name)}</a>`).join(' or ')}` : ''}<p>${esc(j.Description).replace(/\n/g, '<br>')}</p>${j.Ghosts ? `<p>Up to ${j.Ghosts} ghost${j.Ghosts > 1 ? 's' : ''} hit along.</p>` : ''}${j.AccountBonus ? `<p>All characters of the account: ${AccountBonusText[j.AccountBonus](j.AccountBonusStep)} at Base Lv 40, 60, 80 and 100 each.</p>` : ''}</div></div>
       <div class="split"><div>${line.map(skillTree).join('')}</div><aside class="panel side" id="side"></aside></div>
       <h2>Builds</h2><div class="cols">${(buildsOfJob[id] || []).map(b => box(esc(b.Name), `<p>${esc(b.Description)}</p>${tags(['Str', 'Agi', 'Vit', 'Int', 'Dex', 'Luk'].filter(s => b[s]).map(s => stat(s) + ' ' + b[s]))}${tags([...(b.Weapons || []).map(words), ...(b.Ranged ? ['Fights from range'] : [])])}<ol>${(b.Skills || []).map(s => `<li>${skillLink(s.Skill, s.Level)}</li>`).join('')}</ol>${j.Tier ? `<p><a href="${buildLink(b)}">Open in the planner</a></p>` : ''}`)).join('')}</div>
       ${(D.choices || []).some(c => c.Job === id) ? `<h2>Skill choices</h2><p class="dim">One of three at each level. The Job Master takes them back for gold.</p><div class="cols">${Object.entries(group(D.choices.filter(c => c.Job === id), c => c.Level)).map(([lv, l]) => box('Lv ' + lv, l.map(c => `<p><b>${esc(c.Name)}</b><br><small>${esc(c.Description)}</small></p>`).join(''))).join('')}</div>` : ''}
