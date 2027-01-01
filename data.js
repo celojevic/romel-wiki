@@ -17535,8 +17535,8 @@ window.ROMEL = {
 "releases": [
   {
     "Version": "0.5.0",
-    "Date": "2026-12-31",
-    "Changes": "New: the Fatedealer builds a deck of five monster cards. It replaces the orbs: every attack spell draws, Spirit Bolts too, and after four the next spell is instant and plays a card. Its monster comes and attacks. 10 shards are enough to play a card, and you keep them. In the Album a card deals 50% more. Each race has an effect of its own, stronger with three of it.\nThe deck: press Deck in the Skills window, or click your hand on the screen. Five cards are yours from the start, there are two decks to switch between, and three side quests show you how.\nFatedealer: Fire, Water and Wind Field and Mana Shell look different, so only cards circle you. The Cataclyst's Mana Shell changed too: only orbs circle them.\nFatedealer: everything but the cards deals 16% less damage. With a deck you are as strong as before. Their fire spells deal 30% less to bosses.\nCasting shows on your character: a book opens, a staff goes up, others raise their arms.\nYour food shows its HP and its SP, and a message says when its SP runs out.\nWhile you play dead, words over your character say so.\nLarge monsters like the Sandworm are no longer cut off on their cards.\nThe Job Master gives back single points: refund one stat or skill point at a time, for a little gold.\nStrong bosses: with a seal or a try left, press Again to fight on in the same room, after a win or a loss.\nThe Album is a card binder: a page per map, gold frames for bosses, and a finer finish the more of a monster you have beaten.\nBosses from Lv 42 on have more HP, and monsters from Lv 47 on hit harder: bring food and refine your gear. The Tower and the strong bosses stay as they were.\nThe Album button turns gold when a card can be made or deposited. Press it to go right there."
+    "Date": "2027-01-01",
+    "Changes": "New: the Fatedealer builds a deck of five monster cards. It replaces the orbs: every attack spell draws, Spirit Bolts too, and after four the next spell is instant and plays a card. Its monster comes and attacks. 10 shards are enough to play a card, and you keep them. In the Album a card deals 50% more. Each race has an effect of its own, stronger with three of it.\nThe deck: press Deck in the Skills window, or click your hand on the screen. Five cards are yours from the start, there are two decks to switch between, and three side quests show you how.\nFatedealer: Fire, Water and Wind Field and Mana Shell look different, so only cards circle you. The Cataclyst's Mana Shell changed too: only orbs circle them.\nFatedealer: Earthquake breaks the ground open and stone comes up, as wide as it hits. With Fault Line the cracks are larger too.\nSkills that a choice makes wider look so to other players too.\nFatedealer: everything but the cards deals 16% less damage. With a deck you are as strong as before. Their fire spells deal 30% less to bosses.\nCasting shows on your character: a book opens, a staff goes up, others raise their arms.\nYour food shows its HP and its SP, and a message says when its SP runs out.\nWhile you play dead, words over your character say so.\nLarge monsters like the Sandworm are no longer cut off on their cards.\nThe Job Master gives back single points: refund one stat or skill point at a time, for a little gold.\nStrong bosses: with a seal or a try left, press Again to fight on in the same room, after a win or a loss.\nThe Album is a card binder: a page per map, gold frames for bosses, and a finer finish the more of a monster you have beaten.\nBosses from Lv 42 on have more HP, and monsters from Lv 47 on hit harder: bring food and refine your gear. The Tower's monsters got harder with them; your records stay. The strong bosses are as before.\nThe Album button turns gold when a card can be made or deposited. Press it to go right there."
   },
   {
     "Version": "0.4.0",
@@ -23168,79 +23168,66 @@ window.ROMEL = {
   {
     "Floor": 20,
     "Monsters": ["frost_mother"],
-    "HpPercent": 50,
     "Boss": true,
     "Chest": [{ "Item": "emveretarcon", "Count": 5 }, { "Item": "elunium", "Count": 2 }]
   },
   { "Floor": 21, "Monsters": ["grimtusk_scout", "grimtusk_raider"] },
   { "Floor": 22, "Monsters": ["grimtusk_raider", "dire_warg"] },
-  { "Floor": 23, "Monsters": ["dire_warg", "grimtusk_berserker"], "AtkPercent": 97 },
-  { "Floor": 24, "Monsters": ["grimtusk_berserker", "cactus_slime"], "AtkPercent": 93 },
+  { "Floor": 23, "Monsters": ["dire_warg", "grimtusk_berserker"] },
+  { "Floor": 24, "Monsters": ["grimtusk_berserker", "cactus_slime"] },
   {
     "Floor": 25,
     "Monsters": ["grimtusk_warchief"],
-    "HpPercent": 29,
-    "AtkPercent": 85,
     "Boss": true,
     "Chest": [{ "Item": "oridecon", "Count": 2 }, { "Item": "elunium", "Count": 2 }]
   },
-  { "Floor": 26, "Monsters": ["coyote", "desert_serpent"], "AtkPercent": 83 },
-  { "Floor": 27, "Monsters": ["desert_serpent", "dune_elemental"], "AtkPercent": 79 },
-  { "Floor": 28, "Monsters": ["dune_elemental", "tomb_scarab"], "AtkPercent": 76 },
-  { "Floor": 29, "Monsters": ["tomb_scarab", "lesser_mummy"], "AtkPercent": 73 },
+  { "Floor": 26, "Monsters": ["coyote", "desert_serpent"] },
+  { "Floor": 27, "Monsters": ["desert_serpent", "dune_elemental"] },
+  { "Floor": 28, "Monsters": ["dune_elemental", "tomb_scarab"] },
+  { "Floor": 29, "Monsters": ["tomb_scarab", "lesser_mummy"] },
   {
     "Floor": 30,
     "Monsters": ["sandworm"],
-    "HpPercent": 26,
-    "AtkPercent": 73,
     "Boss": true,
     "Chest": [{ "Item": "oridecon", "Count": 2 }, { "Item": "elunium", "Count": 2 }]
   },
-  { "Floor": 31, "Monsters": ["tomb_cultist", "tomb_gargoyle"], "AtkPercent": 67 },
-  { "Floor": 32, "Monsters": ["tomb_gargoyle", "pumpkin_horror"], "AtkPercent": 65 },
-  { "Floor": 33, "Monsters": ["pumpkin_horror", "grave_giant"], "AtkPercent": 63 },
-  { "Floor": 34, "Monsters": ["grave_giant", "wraith"], "AtkPercent": 61 },
+  { "Floor": 31, "Monsters": ["tomb_cultist", "tomb_gargoyle"] },
+  { "Floor": 32, "Monsters": ["tomb_gargoyle", "pumpkin_horror"] },
+  { "Floor": 33, "Monsters": ["pumpkin_horror", "grave_giant"] },
+  { "Floor": 34, "Monsters": ["grave_giant", "wraith"] },
   {
     "Floor": 35,
     "Monsters": ["headless_horseman"],
-    "HpPercent": 23,
-    "AtkPercent": 56,
     "Boss": true,
     "Chest": [{ "Item": "oridecon", "Count": 3 }, { "Item": "elunium", "Count": 3 }]
   },
-  { "Floor": 36, "Monsters": ["spectre", "headless_skeleton"], "AtkPercent": 56 },
-  { "Floor": 37, "Monsters": ["headless_skeleton", "ancient_vampire"], "AtkPercent": 54 },
-  { "Floor": 38, "Monsters": ["ancient_vampire", "grim_reaper"], "AtkPercent": 53 },
-  { "Floor": 39, "Monsters": ["grim_reaper", "orb_sentinel"], "AtkPercent": 52 },
+  { "Floor": 36, "Monsters": ["spectre", "headless_skeleton"] },
+  { "Floor": 37, "Monsters": ["headless_skeleton", "ancient_vampire"] },
+  { "Floor": 38, "Monsters": ["ancient_vampire", "grim_reaper"] },
+  { "Floor": 39, "Monsters": ["grim_reaper", "orb_sentinel"] },
   {
     "Floor": 40,
     "Monsters": ["lich"],
-    "HpPercent": 16,
-    "AtkPercent": 50,
     "Boss": true,
     "Chest": [{ "Item": "oridecon", "Count": 3 }, { "Item": "elunium", "Count": 3 }]
   },
-  { "Floor": 41, "Monsters": ["demonologist", "dark_priest"], "AtkPercent": 48 },
-  { "Floor": 42, "Monsters": ["dark_priest", "brain_slayer"], "AtkPercent": 47 },
-  { "Floor": 43, "Monsters": ["brain_slayer", "snow_wolf"], "AtkPercent": 46 },
-  { "Floor": 44, "Monsters": ["evil_snowman", "wild_reindeer"], "AtkPercent": 45 },
+  { "Floor": 41, "Monsters": ["demonologist", "dark_priest"] },
+  { "Floor": 42, "Monsters": ["dark_priest", "brain_slayer"] },
+  { "Floor": 43, "Monsters": ["brain_slayer", "snow_wolf"] },
+  { "Floor": 44, "Monsters": ["evil_snowman", "wild_reindeer"] },
   {
     "Floor": 45,
     "Monsters": ["garm"],
-    "HpPercent": 19,
-    "AtkPercent": 42,
     "Boss": true,
     "Chest": [{ "Item": "oridecon", "Count": 4 }, { "Item": "elunium", "Count": 4 }]
   },
-  { "Floor": 46, "Monsters": ["teddy_bear", "cruiser"], "AtkPercent": 43 },
-  { "Floor": 47, "Monsters": ["zipper_bear", "christmas_cookie"], "AtkPercent": 42 },
-  { "Floor": 48, "Monsters": ["candy_slime", "carat"], "AtkPercent": 41 },
-  { "Floor": 49, "Monsters": ["candy_slime", "carat"], "AtkPercent": 41 },
+  { "Floor": 46, "Monsters": ["teddy_bear", "cruiser"] },
+  { "Floor": 47, "Monsters": ["zipper_bear", "christmas_cookie"] },
+  { "Floor": 48, "Monsters": ["candy_slime", "carat"] },
+  { "Floor": 49, "Monsters": ["candy_slime", "carat"] },
   {
     "Floor": 50,
     "Monsters": ["stormy_knight"],
-    "HpPercent": 17,
-    "AtkPercent": 39,
     "Boss": true,
     "Chest": [{ "Item": "oridecon", "Count": 5 }, { "Item": "elunium", "Count": 5 }]
   }
