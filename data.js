@@ -712,7 +712,7 @@ window.ROMEL = {
   {
     "Id": "short_circle",
     "Name": "Short Circle",
-    "Description": "Full Circle needs 1 orb less.",
+    "Description": "Full Circle needs 1 spell less.",
     "Effect": "ShortCircle",
     "Percent": 1,
     "ChangesFight": true,
@@ -731,7 +731,7 @@ window.ROMEL = {
   {
     "Id": "satellites",
     "Name": "Satellites",
-    "Description": "+6% damage per orb.",
+    "Description": "+6% damage per orb or card around you.",
     "Effect": "OrbPower",
     "Percent": 6,
     "Stacks": 2,
@@ -1578,7 +1578,7 @@ window.ROMEL = {
   { "Race": "Insect", "Effect": "Weakens", "Amount": 10, "Seconds": 6 },
   { "Race": "Demon", "Effect": "Heals", "Amount": 10, "DamagePercent": 100 },
   { "Race": "DemiHuman", "Effect": "Boosts", "Amount": 50 },
-  { "Race": "Formless", "Effect": "GivesOrbs", "Amount": 1 }
+  { "Race": "Formless", "Effect": "Draws", "Amount": 1 }
 ],
 "cards": [
   {
@@ -1616,7 +1616,6 @@ window.ROMEL = {
     "DisplayName": "Orc Card",
     "MonsterId": "orc",
     "DepositBonus": { "HardDef": 2 },
-    "Starter": true,
     "Part": "Shield",
     "EquipBonus": {
       "MaxHp": 100,
@@ -1684,6 +1683,7 @@ window.ROMEL = {
     "DisplayName": "Gnoll Card",
     "MonsterId": "gnoll",
     "DepositBonus": { "Atk": 3 },
+    "Starter": true,
     "Part": "Weapon",
     "EquipBonus": { "Atk": 12 }
   },
@@ -2968,7 +2968,7 @@ window.ROMEL = {
   {
     "Id": "short_hand",
     "Name": "Short Hand",
-    "Description": "Full Circle: needs 1 card less, damage +15%.",
+    "Description": "Full Circle: needs 1 spell less, damage +15%.",
     "Job": "Sage",
     "Level": 80,
     "Effect": "SmallCircle",
@@ -10753,7 +10753,7 @@ window.ROMEL = {
   {
     "Job": "Sage",
     "Name": "Fatedealer",
-    "Description": "Swings a book that casts bolts.\nFour cards make the next spell instant.",
+    "Description": "Swings a book that casts bolts.\nEvery fifth spell is instant and plays a monster card.",
     "Tier": 2,
     "FirstJob": "Mage",
     "HpBase": 35,
@@ -17536,7 +17536,7 @@ window.ROMEL = {
   {
     "Version": "0.5.0",
     "Date": "2026-12-31",
-    "Changes": "New: the Fatedealer builds a deck of five monster cards. Every Full Circle also plays the next one: its monster comes and attacks. 10 shards are enough to play a card, and you keep them. In the Album a card deals 50% more. Each race has an effect of its own, stronger with three of it.\nThe deck: press Deck in the Skills window, or click your hand on the screen. Five cards are yours from the start, there are two decks to switch between, and three side quests show you how.\nFatedealer: everything but the cards deals 13% less damage. With a deck you are as strong as before.\nWhile you play dead, words over your character say so.\nLarge monsters like the Sandworm are no longer cut off on their cards.\nThe Job Master gives back single points: refund one stat or skill point at a time, for a little gold.\nStrong bosses: with a seal or a try left, press Again to fight on in the same room, after a win or a loss.\nThe Album is a card binder: a page per map, gold frames for bosses, and a finer finish the more of a monster you have beaten.\nBosses from Lv 42 on have more HP, and monsters from Lv 47 on hit harder: bring food and refine your gear. The Tower and the strong bosses stay as they were.\nThe Album button turns gold when a card can be made or deposited. Press it to go right there."
+    "Changes": "New: the Fatedealer builds a deck of five monster cards. It replaces the orbs: every attack spell draws, Spirit Bolts too, and after four the next spell is instant and plays a card. Its monster comes and attacks. 10 shards are enough to play a card, and you keep them. In the Album a card deals 50% more. Each race has an effect of its own, stronger with three of it.\nThe deck: press Deck in the Skills window, or click your hand on the screen. Five cards are yours from the start, there are two decks to switch between, and three side quests show you how.\nFatedealer: everything but the cards deals 16% less damage. With a deck you are as strong as before.\nWhile you play dead, words over your character say so.\nLarge monsters like the Sandworm are no longer cut off on their cards.\nThe Job Master gives back single points: refund one stat or skill point at a time, for a little gold.\nStrong bosses: with a seal or a try left, press Again to fight on in the same room, after a win or a loss.\nThe Album is a card binder: a page per map, gold frames for bosses, and a finer finish the more of a monster you have beaten.\nBosses from Lv 42 on have more HP, and monsters from Lv 47 on hit harder: bring food and refine your gear. The Tower and the strong bosses stay as they were.\nThe Album button turns gold when a card can be made or deposited. Press it to go right there."
   },
   {
     "Version": "0.4.0",
@@ -17578,7 +17578,7 @@ window.ROMEL = {
   {
     "Id": "side_deck_play",
     "Title": "Play Your Cards Right",
-    "Description": "Cast elemental spells until the cards around you make a Full Circle: the next spell plays a card of your deck too.",
+    "Description": "Every attack spell draws: after 4 the next one is instant and plays a card of your deck.",
     "Type": "PlayCard",
     "Town": "highcrest",
     "After": "side_deck",
@@ -17587,7 +17587,7 @@ window.ROMEL = {
   {
     "Id": "side_deck_album",
     "Title": "Collector's Edition",
-    "Description": "Deposit a card of your deck in the Album (C): it deals +100% damage. 30 shards make one.",
+    "Description": "Deposit a card of your deck in the Album (C): it deals +50% damage. 30 shards make one.",
     "Type": "DeckFromAlbum",
     "Town": "highcrest",
     "After": "side_deck_play",
@@ -20414,7 +20414,7 @@ window.ROMEL = {
     "Area": "Single",
     "Traits": "OfRecipe",
     "Element": "Neutral",
-    "Numbers": { "DamagePercent": 2250 }
+    "Numbers": { "DamagePercent": 1700 }
   },
   {
     "Id": "MediumCard",
@@ -20425,7 +20425,7 @@ window.ROMEL = {
     "Area": "Single",
     "Traits": "OfRecipe",
     "Element": "Neutral",
-    "Numbers": { "DamagePercent": 1750, "ChainTargets": 3, "ChainTiles": 3 }
+    "Numbers": { "DamagePercent": 1300, "ChainTargets": 3, "ChainTiles": 3 }
   },
   {
     "Id": "LargeCard",
@@ -20436,7 +20436,7 @@ window.ROMEL = {
     "Area": "AroundTarget",
     "Traits": "OfRecipe",
     "Element": "Neutral",
-    "Numbers": { "DamagePercent": 1500, "AreaRadius": 2.5, "MaxTargets": 8 }
+    "Numbers": { "DamagePercent": 1125, "AreaRadius": 2.5, "MaxTargets": 8 }
   }
 ],
 "spawns": [
