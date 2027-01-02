@@ -514,8 +514,8 @@ const shard = id => id.endsWith('_shard') && Card[id.slice(0, -6)] ? { Id: id, D
 for (const c of D.cards) Item[c.Id + '_shard'] ??= shard(c.Id + '_shard');
 const missing = () => { page.innerHTML = '<h1>Not found</h1><p>It may have been renamed or removed. Try the search.</p>'; };
 function levels(id) { const l = (spawnsOfMap[id] || []).map(s => Monster[s.Monster].Level); return l.length ? `Lv ${Math.min(...l)} to ${Math.max(...l)}` : 'No monsters'; }
-function goalText(q) { const n = q.RequiredCount ?? 1; return ({ Kill: `Defeat ${n} `, Collect: `Collect ${n} `, TalkTo: 'Talk to ', UseItem: 'Use ', Cook: `Cook ${n} `, ReachBaseLevel: 'Base level ' + n, ReachJobLevel: 'Job level ' + n })[q.Type] ?? words(q.Type); }
-function goal(q) { return goalText(q) + (q.Type === 'Kill' ? monsterLink(q.TargetId) : q.Type === 'Collect' || q.Type === 'UseItem' || q.Type === 'Cook' ? itemLink(q.TargetId) : q.Type === 'TalkTo' ? npcLink(q.TargetId) : ''); }
+function goalText(q) { const n = q.RequiredCount ?? 1; return ({ Kill: `Defeat ${n} `, KillOnAuto: `With Auto on, defeat ${n} `, Collect: `Collect ${n} `, TalkTo: 'Talk to ', UseItem: 'Use ', Cook: `Cook ${n} `, ReachBaseLevel: 'Base level ' + n, ReachJobLevel: 'Job level ' + n })[q.Type] ?? words(q.Type); }
+function goal(q) { return goalText(q) + (q.Type === 'Kill' || q.Type === 'KillOnAuto' ? monsterLink(q.TargetId) : q.Type === 'Collect' || q.Type === 'UseItem' || q.Type === 'Cook' ? itemLink(q.TargetId) : q.Type === 'TalkTo' ? npcLink(q.TargetId) : ''); }
 function worldTree() {
   const from = { southgate: [] }, queue = ['southgate'];
   for (const id of queue) for (const w of MapOf[id].Warps || []) if (!from[w.To]) { from[w.To] = [id]; queue.push(w.To); }
